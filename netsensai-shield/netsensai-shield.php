@@ -5,7 +5,7 @@
  * Plugin Name: NETSENSAI Shield
  * Plugin URI: https://www.netsensai.pl/store/
  * Description: NETSENSAI Shield is a security plugin designed to enhance WordPress site protection by offering essential security features based on best practice principles.
- * Version: 1.4.9
+ * Version: 1.6.0
  * Author: Rafał Gierlicki
  * Author URI: https://www.netsensai.pl
  * Text Domain: netsensai-shield
@@ -18,6 +18,8 @@
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
+
+define( 'NS_SHIELD_VERSION', '1.6.0' );
 
 /**
  * Filter admin title so it's never null.
@@ -47,6 +49,7 @@ if ( ! function_exists( 'ns_shield_get_login_url_tooltip' ) ) {
  */
 require_once plugin_dir_path( __FILE__ ) . 'includes/login_url_functions.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/disable_wp_api_json.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/disable_username_enumeration.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/disable_xml_rpc.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/disable_app_passwords.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/disable_file_editor.php';
@@ -56,12 +59,16 @@ require_once plugin_dir_path( __FILE__ ) . 'includes/disable_default_admin.php';
 require_once plugin_dir_path( __FILE__ ) . 'includes/apply_hsts_header.php';
 //require_once plugin_dir_path( __FILE__ ) . 'includes/integrations/class-ns-shield-cache-integrator.php';
 // Wczytaj integracje
-$integration_dir = plugin_dir_path( __FILE__ ) . 'includes/integrations/';
-if ( is_dir( $integration_dir ) ) {
-    foreach ( glob( $integration_dir . '*.php' ) as $integration_file ) {
-        require_once $integration_file;
+function ns_shield_load_integrations() {
+    $ns_shield_integration_dir = plugin_dir_path( __FILE__ ) . 'includes/integrations/';
+
+    if ( is_dir( $ns_shield_integration_dir ) ) {
+        foreach ( glob( $ns_shield_integration_dir . '*.php' ) as $ns_shield_integration_file ) {
+            require_once $ns_shield_integration_file;
+        }
     }
 }
+ns_shield_load_integrations();
 
 // Inicjalizacja integratora cache
 function ns_shield_init_cache_integrator() {
@@ -171,7 +178,18 @@ function ns_shield_secure_options_page() {
             <?php
                 settings_fields( 'ns_shield_options_group' );
                 do_settings_sections( 'secure-options' );
-                submit_button();
+            ?>
+            <div class="ns-shield-settings-actions">
+                <?php
+                // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Core function returns complete escaped button markup.
+                echo get_submit_button( __( 'Save Changes', 'netsensai-shield' ), 'primary', 'submit', false );
+                if ( function_exists( 'ns_shield_access_details_current_guide_button' ) ) {
+                    // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Helper returns fixed, internally escaped button markup.
+                    echo ns_shield_access_details_current_guide_button();
+                }
+                ?>
+            </div>
+            <?php
             ?>
         </form>
 
@@ -208,6 +226,15 @@ function ns_shield_secure_options_settings() {
     register_setting( 'ns_shield_options_group', 'ns_shield_login_url', 'sanitize_text_field' );
     register_setting( 'ns_shield_options_group', 'ns_shield_login_url_enabled', 'sanitize_text_field' );
     register_setting( 'ns_shield_options_group', 'ns_shield_wp_api_json', 'sanitize_text_field' );
+    register_setting(
+        'ns_shield_options_group',
+        'ns_shield_username_protection',
+        array(
+            'type'              => 'boolean',
+            'sanitize_callback' => 'ns_shield_sanitize_username_protection',
+            'default'           => false,
+        )
+    );
     register_setting( 'ns_shield_options_group', 'ns_shield_xml_rpc', 'sanitize_text_field' );
     register_setting( 'ns_shield_options_group', 'ns_shield_file_editor', 'sanitize_text_field' );
     register_setting( 'ns_shield_options_group', 'ns_shield_app_passwords', 'absint' );
@@ -215,7 +242,6 @@ function ns_shield_secure_options_settings() {
     register_setting( 'ns_shield_options_group', 'ns_shield_directory_indexing', 'sanitize_text_field' );
     register_setting( 'ns_shield_options_group', 'ns_shield_default_admin', 'absint' );
     register_setting( 'ns_shield_options_group', 'ns_shield_new_admin_login', 'sanitize_text_field' );
-    register_setting( 'ns_shield_options_group', 'ns_shield_hsts', 'sanitize_text_field' );
     register_setting( 'ns_shield_options_group', 'ns_shield_debug', 'sanitize_text_field' );
     // Register new settings for CSP headers.
     register_setting( 'ns_shield_options_group', 'ns_shield_csp_header_light', 'intval' );
@@ -236,7 +262,7 @@ function ns_shield_secure_options_settings() {
     // Level 3: Advanced Security
     add_settings_section( 'ns_shield_level_3', esc_html__( 'Level 3: Advanced Security', 'netsensai-shield' ), null, 'secure-options' );
     add_settings_field( 'ns_shield_directory_indexing', esc_html__( 'Disable Directory Indexing', 'netsensai-shield' ), 'ns_shield_field_directory_indexing', 'secure-options', 'ns_shield_level_3' );
-    add_settings_field( 'ns_shield_hsts', esc_html__( 'Enable HSTS', 'netsensai-shield' ), 'ns_shield_field_hsts', 'secure-options', 'ns_shield_level_3' );
+    add_settings_field( 'ns_shield_username_protection', esc_html__( 'Protect Usernames', 'netsensai-shield' ), 'ns_shield_field_username_protection', 'secure-options', 'ns_shield_level_3' );
     add_settings_field( 'ns_shield_security_headers', esc_html__( 'Apply Security Headers', 'netsensai-shield' ), 'ns_shield_field_security_headers', 'secure-options', 'ns_shield_level_3' );
 }
 add_action( 'admin_init', 'ns_shield_secure_options_settings' );
@@ -308,7 +334,7 @@ function ns_shield_field_security_headers() {
     echo '<span class="slider round"></span>';
     echo '<div class="tooltip">' .
          esc_html__(
-            'Applying security headers can protect your site from XSS attacks and other threats. Without them, your site could be vulnerable to cross-site scripting (XSS) attacks or clickjacking, allowing attackers to steal sensitive data or trick users into executing malicious actions.',
+            'Applying security headers can protect your site from XSS attacks and other threats. On HTTPS pages, this also enables basic HSTS for the current domain only. Without these headers, your site could be vulnerable to cross-site scripting (XSS) attacks or clickjacking, allowing attackers to steal sensitive data or trick users into executing malicious actions.',
             'netsensai-shield'
          ) .
          '</div>';
@@ -333,36 +359,26 @@ function ns_shield_field_directory_indexing() {
 }
 
 /**
- * FIELD CALLBACK: HSTS.
+ * FIELD CALLBACK: Username protection.
+ *
+ * @return void
  */
-function ns_shield_field_hsts() {
-    $checked = get_option( 'ns_shield_hsts', 0 ) ? 'checked' : '';
+function ns_shield_field_username_protection() {
+    $checked = ns_shield_username_protection_is_enabled() ? 'checked' : '';
+
     echo '<label class="switch">';
-    echo '<input type="checkbox" name="ns_shield_hsts" value="1" ' . esc_attr( $checked ) . '>';
+    echo '<input type="checkbox" name="ns_shield_username_protection" value="1" ' . esc_attr( $checked ) . '>';
     echo '<span class="slider round"></span>';
-    echo '<div class="tooltip">' .
-         esc_html__(
-            'HTTP Strict Transport Security (HSTS) enforces HTTPS, ensuring that all communication between the browser and the server is encrypted. This is critical for protecting sensitive user data and preventing man-in-the-middle attacks.',
-            'netsensai-shield'
-         ) .
-         '</div>';
+    echo '<div class="tooltip">' . esc_html__( 'Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website.', 'netsensai-shield' ) . '</div>';
     echo '</label>';
 }
-
-/**
- * Flush rewrite rules after settings update.
- */
-function ns_shield_flush_rewrite_rules_on_settings_update() {
-    if ( is_admin() && isset( $_GET['settings-updated'] ) && 'true' === $_GET['settings-updated'] ) {
-        flush_rewrite_rules();
-    }
-}
-add_action( 'admin_init', 'ns_shield_flush_rewrite_rules_on_settings_update', 20 );
 
 /**
  * Flush rewrite rules on plugin activation.
  */
 function ns_shield_activation_flush() {
+    ns_shield_migrate_legacy_hsts();
+
     if ( function_exists( 'ns_shield_add_rewrite_rule' ) ) {
         ns_shield_add_rewrite_rule();
     }

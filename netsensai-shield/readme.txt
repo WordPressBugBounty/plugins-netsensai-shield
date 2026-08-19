@@ -2,8 +2,8 @@
 Contributors: rgierlicki
 Tags: security, cybersecurity, hardening, wordpress-security, protection
 Requires at least: 5.6
-Tested up to: 6.8
-Stable tag: 1.4.9
+Tested up to: 7.1
+Stable tag: 1.6.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -107,7 +107,15 @@ W3TC Integration Panel – view synchronization status with W3 Total Cache.
 
 == Changelog ==
 
-== Changelog ==
+= 1.6.0 =
+* Added optional protection against username enumeration through author archives and WordPress REST user endpoints.
+* Improved .htaccess management with isolated NETSENSAI Shield marker sections and deferred, safe updates.
+* Improved the custom login URL flow and rewrite-rule refresh behavior.
+* New configurations use basic HSTS on HTTPS for the current domain only, without includeSubDomains or preload; older advanced HSTS settings are temporarily preserved through a one-time legacy migration.
+* Added WordPress 7.1 compatibility updates and Plugin Check standards improvements.
+
+= 1.5.0 =
+Fixed custom login URL flow behind reverse proxy. The default wp-login.php endpoint remains protected, while valid login POST requests from the configured custom login URL are now handled correctly.
 
 = 1.4.9 =
 Security: Fixed potential access to the default password reset endpoint (`wp-login.php?action=lostpassword`) by enforcing redirect to the custom login URL.
@@ -197,3 +205,8 @@ Restored Level 3: Advanced Security features in free version. Improved popup beh
 = 1.2 =
 
 Level 3 features were temporarily moved to PRO; version 1.3 restores them.
+
+== Upgrade Notice ==
+
+= 1.6.0 =
+New Security Headers configurations use basic HSTS on HTTPS for the current domain only. Administrators with older includeSubDomains and preload settings should move that advanced configuration to the web server, Cloudflare, or another managed solution.

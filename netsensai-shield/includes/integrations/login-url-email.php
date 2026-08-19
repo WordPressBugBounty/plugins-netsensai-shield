@@ -1,96 +1,315 @@
 <?php
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) {
-    exit;
+	exit;
+}
+
+function ns_shield_access_details_meta_key() {
+	return '_ns_shield_access_details_pending';
 }
 
 /**
- * Send a personalized email notification when the custom login URL changes.
+ * Determines whether an account email can receive operational mail.
  *
- * This function is hooked to the `update_option_ns_shield_login_url` action, which
- * fires after the value of the `ns_shield_login_url` option has been updated in
- * the WordPress database【573449036948430†L325-L336】. It checks whether the
- * custom login feature is enabled, normalizes the old and new slugs, and
- * constructs an HTML email. The language of the email is determined
- * dynamically based on the current locale (Polish for `pl*` locales, English
- * otherwise). A logo from the plugin’s `assets` directory is included via
- * a remote URL.
- *
- * @param string $old_value   Previous slug saved in the option.
- * @param string $new_value   New slug saved in the option.
- * @param string $option_name Name of the option being updated (unused).
+ * @param string $email Account email.
+ * @return bool
  */
-function ns_shield_send_login_url_change_email( $old_value, $new_value, $option_name ) {
-    // Only send if the custom login feature is enabled.
-    if ( ! get_option( 'ns_shield_login_url_enabled', false ) ) {
-        return;
-    }
+function ns_shield_access_details_has_deliverable_email( $email ) {
+	if ( ! is_email( $email ) ) {
+		return false;
+	}
 
-    // Normalize slugs: remove leading/trailing slashes and convert to lowercase.
-    $old_slug = untrailingslashit( strtolower( ltrim( $old_value, '/' ) ) );
-    $new_slug = untrailingslashit( strtolower( ltrim( $new_value, '/' ) ) );
-
-    // Bail out if the slug hasn't actually changed.
-    if ( $old_slug === $new_slug ) {
-        return;
-    }
-
-    // Construct full URLs for the old and new login endpoints.
-    $old_login_url = home_url( '/' . $old_slug . '/' );
-    $new_login_url = home_url( '/' . $new_slug . '/' );
-
-    // Email recipient: default to the site administrator's email.
-    $to = get_option( 'admin_email' );
-    $blogname = wp_specialchars_decode( get_option( 'blogname' ), ENT_QUOTES );
-
-    // Determine locale – favour determine_locale() for user context; fallback to get_locale().
-    $locale    = function_exists( 'determine_locale' ) ? determine_locale() : get_locale();
-    $is_polish = ( strpos( $locale, 'pl' ) === 0 );
-
-    // Build URL to the logo: two levels up from this file to reach plugin root, then assets/ns_logo.png.
-    $logo_url = plugins_url( '../../assets/ns_logo.png', __FILE__ );
-
-    // Prepare subject and message depending on locale.
-    if ( $is_polish ) {
-        // Polish subject line.
-        $subject = sprintf( '[%s] Zmiana niestandardowego adresu logowania', $blogname );
-
-        /*
-         * Polish message body (HTML).
-         * Logo umieszczamy na górze i zmniejszamy jego szerokość, aby wizualnie nie dominował.
-         * Tekst jest bardziej przyjazny i jasny: informujemy użytkownika o zmianie,
-         * podajemy nowy i poprzedni link, datę zmiany oraz konkretne zalecenia.
-         */
-        $message  = '<p style="text-align:center;"><img src="' . esc_url( $logo_url ) . '" alt="NETSENSAI‑SHIELD Logo" style="max-width:120px;height:auto;margin-bottom:10px;" /></p>';
-        $message .= '<p>Cześć! Jako Twój wirtualny agent <strong>NETSENSAI‑SHIELD</strong> informuję, że właśnie zmieniłeś adres logowania do panelu WordPress.</p>';
-        $message .= '<p><strong>Nowy link do logowania:</strong> ' . esc_url( $new_login_url ) . '<br />';
-        $message .= '<strong>Poprzedni link:</strong> ' . esc_url( $old_login_url ) . '<br />';
-        $message .= '<strong>Data zmiany:</strong> ' . date_i18n( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ) ) . '</p>';
-        $message .= '<p>Zaktualizuj proszę swoje zakładki i zapisz nowy link w bezpiecznym miejscu, aby uniknąć problemów z logowaniem w przyszłości.</p>';
-    } else {
-        // English subject line.
-        $subject = sprintf( '[%s] Custom login URL changed', $blogname );
-
-        /*
-         * English message body (HTML).
-         * The logo appears at the top in a smaller size. The wording is friendly and clear,
-         * letting the user know what changed, providing both URLs and the change date,
-         * and advising them on what to do next.
-         */
-        $message  = '<p style="text-align:center;"><img src="' . esc_url( $logo_url ) . '" alt="NETSENSAI‑SHIELD Logo" style="max-width:120px;height:auto;margin-bottom:10px;" /></p>';
-        $message .= '<p>Hi there! As your <strong>NETSENSAI‑SHIELD</strong> assistant, I wanted to let you know that you&#8217;ve just changed your WordPress login address.</p>';
-        $message .= '<p><strong>New login link:</strong> ' . esc_url( $new_login_url ) . '<br />';
-        $message .= '<strong>Previous link:</strong> ' . esc_url( $old_login_url ) . '<br />';
-        $message .= '<strong>Change date:</strong> ' . date_i18n( get_option( 'date_format' ) . ' ' . get_option( 'time_format' ) ) . '</p>';
-        $message .= '<p>Please update your bookmarks and keep this new link in a safe place to avoid any login issues in the future.</p>';
-    }
-
-    // Use HTML headers so email clients render the markup correctly.
-    $headers = array( 'Content-Type: text/html; charset=UTF-8' );
-
-    // Send the email using wp_mail()【14522541485779†L120-L132】.
-    wp_mail( $to, $subject, $message, $headers );
+	$domain = strtolower( (string) substr( strrchr( $email, '@' ), 1 ) );
+	return ! preg_match( '/\.(?:test|invalid|example|localhost)$/', $domain );
 }
 
-// Hook the function to run after the custom login URL option is updated.
-add_action( 'update_option_ns_shield_login_url', 'ns_shield_send_login_url_change_email', 10, 3 );
+/**
+ * Builds the localized HTML access-details message shared by both send paths.
+ *
+ * @param WP_User $user Recipient and current user.
+ * @return array{subject:string,message:string,headers:array<int,string>}
+ */
+function ns_shield_build_access_details_email( $user ) {
+	$locale = function_exists( 'determine_locale' ) ? determine_locale() : '';
+	$locale = $locale ? $locale : get_locale();
+	$polish = 0 === strpos( strtolower( $locale ), 'pl' );
+	$slug = ns_shield_get_custom_slug();
+	$login_url = ns_shield_login_url_is_enabled() && $slug ? home_url( '/' . $slug . '/' ) : wp_login_url();
+	$site_name = wp_specialchars_decode( get_bloginfo( 'name' ), ENT_QUOTES );
+	$site_url = home_url( '/' );
+	$recovery_url = wp_lostpassword_url();
+	$shield_logo = plugins_url( '../../assets/ns_logo.png', __FILE__ );
+	$company_logo = plugins_url( '../../assets/netsensai.pl_logo.png', __FILE__ );
+	$text = $polish ? array(
+		'title' => 'Twoje dane dostępowe', 'intro' => 'Poniżej znajdują się aktualne dane potrzebne do zalogowania się do panelu WordPress.', 'site' => 'Witryna', 'site_url' => 'Adres witryny', 'user' => 'Nazwa użytkownika', 'login' => 'Adres logowania', 'recovery' => 'Odzyskiwanie hasła', 'go' => 'Przejdź do logowania', 'recover' => 'Odzyskaj hasło', 'security' => 'Twoje hasło nie zostało dołączone do tej wiadomości. Netsensai Shield nigdy nie wysyła haseł, tokenów ani danych sesji.', 'warning' => 'Zachowaj tę wiadomość w bezpiecznym miejscu i nie udostępniaj jej osobom trzecim.', 'footer' => 'Wiadomość została wygenerowana przez Netsensai Shield na prośbę administratora witryny.', 'subject' => '[%s] Dane dostępowe do witryny',
+	) : array(
+		'title' => 'Your access details', 'intro' => 'Below are the current details required to sign in to your WordPress dashboard.', 'site' => 'Website', 'site_url' => 'Website address', 'user' => 'Username', 'login' => 'Login address', 'recovery' => 'Password recovery', 'go' => 'Go to login', 'recover' => 'Recover password', 'security' => 'Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data.', 'warning' => 'Keep this message in a secure place and do not share it with third parties.', 'footer' => 'This message was generated by Netsensai Shield at the request of a website administrator.', 'subject' => '[%s] Website access details',
+	);
+	$row = static function( $label, $value ) { return '<tr><td style="padding:8px 0;color:#526070;font-weight:700;width:42%;">' . esc_html( $label ) . '</td><td style="padding:8px 0;color:#17243b;word-break:break-word;">' . esc_html( $value ) . '</td></tr>'; };
+	$message = '<!doctype html><html><body style="margin:0;padding:24px;background:#f1f3f6;font-family:Arial,sans-serif;color:#fff;"><table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"><tr><td align="center"><table role="presentation" width="640" border="0" cellspacing="0" cellpadding="0" style="max-width:640px;width:100%;background:#0b1f46;border-radius:12px;overflow:hidden;"><tr><td style="padding:28px 30px 20px;background:#0b1f46;background:linear-gradient(135deg,#0b1f46,#152f63);"><table role="presentation" width="100%" border="0" cellspacing="0" cellpadding="0"><tr><td valign="middle" style="vertical-align:middle;text-align:left;width:40%;"><img src="' . esc_url( $shield_logo ) . '" width="82" alt="Netsensai Shield" style="display:block;width:82px;max-width:100%;height:auto;" /></td><td valign="middle" style="vertical-align:middle;text-align:right;width:60%;"><img src="' . esc_url( $company_logo ) . '" width="210" alt="NETSENSAI" style="display:inline-block;width:210px;max-width:100%;height:auto;" /></td></tr></table><h1 style="margin:22px 0 8px;font-size:26px;line-height:1.25;color:#fff;">' . esc_html( $text['title'] ) . '</h1><p style="margin:0;color:#fff;line-height:1.5;">' . esc_html( $text['intro'] ) . '</p></td></tr><tr><td style="padding:24px 30px 12px;"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background:#fff;border-radius:8px;padding:18px;">' . $row( $text['site'], $site_name ) . $row( $text['site_url'], $site_url ) . $row( $text['user'], $user->user_login ) . $row( $text['login'], $login_url ) . $row( $text['recovery'], $recovery_url ) . '</table></td></tr><tr><td style="padding:12px 30px 10px;"><a href="' . esc_url( $login_url ) . '" style="display:inline-block;background:#f6df00;color:#081a33;padding:12px 18px;border-radius:5px;font-weight:700;text-decoration:none;">' . esc_html( $text['go'] ) . '</a> <a href="' . esc_url( $recovery_url ) . '" style="display:inline-block;color:#fff;padding:12px 8px;font-weight:700;">' . esc_html( $text['recover'] ) . '</a></td></tr><tr><td style="padding:10px 30px 28px;color:#fff;font-size:13px;line-height:1.5;"><p style="margin:0 0 8px;">' . esc_html( $text['security'] ) . '</p><p style="margin:0 0 14px;color:#f6df00;">' . esc_html( $text['warning'] ) . '</p><p style="margin:0;color:#dce5f5;">' . esc_html( $text['footer'] ) . '</p></td></tr></table></td></tr></table></body></html>';
+	return array( 'subject' => sprintf( $text['subject'], $site_name ), 'message' => $message, 'headers' => array( 'Content-Type: text/html; charset=UTF-8' ) );
+}
+
+/**
+ * Uses the same safe slug rules as the runtime custom-login route.
+ *
+ * @param string $raw_slug Raw slug.
+ * @return string
+ */
+function ns_shield_normalize_access_details_slug( $raw_slug ) {
+	$slug = is_string( $raw_slug ) ? strtolower( trim( $raw_slug ) ) : '';
+	$slug = sanitize_title_with_dashes( ltrim( untrailingslashit( $slug ), '/' ) );
+
+	if ( in_array( $slug, array( '', 'login', 'wp-login', 'login.php', 'wp-login.php', 'wp-admin' ), true ) ) {
+		return 'mysecurelogin';
+	}
+
+	return $slug;
+}
+
+/**
+ * Authenticated validation used before a local browser download.
+ */
+function ns_shield_validate_access_guide_request() {
+	check_ajax_referer( 'ns_shield_access_guide', 'nonce' );
+	if ( ! current_user_can( 'manage_options' ) ) {
+		wp_send_json_error( array( 'message' => __( 'You do not have permission to create an access guide.', 'netsensai-shield' ) ), 403 );
+	}
+
+	$user = wp_get_current_user();
+	if ( ! $user || ! $user->ID ) {
+		wp_send_json_error( array( 'message' => __( 'Your account is not available.', 'netsensai-shield' ) ), 400 );
+	}
+
+	$change_login = isset( $_POST['changeLogin'] ) && '1' === sanitize_text_field( wp_unslash( $_POST['changeLogin'] ) );
+	$raw_login    = $change_login && isset( $_POST['login'] ) ? sanitize_text_field( wp_unslash( $_POST['login'] ) ) : '';
+	$login     = sanitize_user( $raw_login, true );
+	if ( '' !== $raw_login && '' === $login ) {
+		wp_send_json_error( array( 'message' => __( 'Enter a valid username before downloading the access guide.', 'netsensai-shield' ) ), 400 );
+	}
+
+	if ( '' !== $login ) {
+		$existing_user = get_user_by( 'login', $login );
+		if ( $existing_user && (int) $existing_user->ID !== (int) $user->ID ) {
+			wp_send_json_error( array( 'message' => __( 'That username is already in use. Choose a different username before downloading the access guide.', 'netsensai-shield' ) ), 400 );
+		}
+	}
+
+	$raw_slug = isset( $_POST['slug'] ) ? sanitize_text_field( wp_unslash( $_POST['slug'] ) ) : '';
+	$enabled  = isset( $_POST['enabled'] ) && '1' === sanitize_text_field( wp_unslash( $_POST['enabled'] ) );
+	wp_send_json_success(
+		array(
+			'login'   => '' !== $login ? $login : $user->user_login,
+			'slug'    => ns_shield_normalize_access_details_slug( $raw_slug ),
+			'enabled' => $enabled,
+			'changeLogin' => $change_login,
+		)
+	);
+}
+add_action( 'wp_ajax_ns_shield_validate_access_guide', 'ns_shield_validate_access_guide_request' );
+
+/**
+ * Stores a one-time, user-owned request before Settings API processing.
+ */
+function ns_shield_access_details_store_intent() {
+	if ( ! is_admin() || ! current_user_can( 'manage_options' ) || empty( $_POST['ns_shield_access_details_consent'] ) ) {
+		return;
+	}
+
+	check_admin_referer( 'ns_shield_options_group-options' );
+	if ( empty( $_POST['ns_shield_access_details_nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['ns_shield_access_details_nonce'] ) ), 'ns_shield_access_details_consent' ) ) {
+		return;
+	}
+
+	$user = wp_get_current_user();
+	if ( ! $user || ! $user->ID || ! is_email( $user->user_email ) ) {
+		return;
+	}
+
+	$raw_slug     = isset( $_POST['ns_shield_login_url'] ) ? sanitize_text_field( wp_unslash( $_POST['ns_shield_login_url'] ) ) : ns_shield_get_custom_slug();
+	$change_login = isset( $_POST['ns_shield_default_admin'] ) && '1' === sanitize_text_field( wp_unslash( $_POST['ns_shield_default_admin'] ) );
+	$raw_login    = $change_login && isset( $_POST['ns_shield_new_admin_login'] ) ? sanitize_text_field( wp_unslash( $_POST['ns_shield_new_admin_login'] ) ) : '';
+	$login     = sanitize_user( $raw_login, true );
+
+	update_user_meta(
+		$user->ID,
+		ns_shield_access_details_meta_key(),
+		array(
+			'id'             => wp_generate_uuid4(),
+			'created'        => time(),
+			'slug'           => ns_shield_normalize_access_details_slug( $raw_slug ),
+			'login'          => $login,
+			'wait_for_login' => '' !== $login,
+		)
+	);
+}
+add_action( 'admin_init', 'ns_shield_access_details_store_intent', 99 );
+
+/**
+ * Sends an approved email only once its expected data is active.
+ *
+ * @param int $user_id Approving user ID.
+ * @return bool
+ */
+function ns_shield_access_details_send( $user_id ) {
+	$pending = get_user_meta( $user_id, ns_shield_access_details_meta_key(), true );
+	if ( ! is_array( $pending ) || empty( $pending['id'] ) || time() - absint( $pending['created'] ) > DAY_IN_SECONDS ) {
+		delete_user_meta( $user_id, ns_shield_access_details_meta_key() );
+		return false;
+	}
+
+	$user = get_user_by( 'id', $user_id );
+	if ( ! $user || ! is_email( $user->user_email ) ) {
+		return false;
+	}
+	if ( ! empty( $pending['wait_for_login'] ) && $pending['login'] !== $user->user_login ) {
+		return false;
+	}
+
+	$email = ns_shield_build_access_details_email( $user );
+	$sent  = wp_mail( $user->user_email, $email['subject'], $email['message'], $email['headers'] );
+
+	delete_user_meta( $user_id, ns_shield_access_details_meta_key() );
+	update_user_meta( $user_id, '_ns_shield_access_details_result', $sent ? 'success' : 'error' );
+	return $sent;
+}
+
+/**
+ * Sends current access details through an authenticated AJAX request.
+ */
+function ns_shield_send_access_details_ajax() {
+	check_ajax_referer( 'ns_shield_send_access_details', 'nonce' );
+	if ( ! current_user_can( 'manage_options' ) ) {
+		wp_send_json_error( array( 'message' => __( 'You do not have permission to send access details.', 'netsensai-shield' ) ), 403 );
+	}
+
+	$user = wp_get_current_user();
+	if ( ! $user || ! $user->ID || ! ns_shield_access_details_has_deliverable_email( $user->user_email ) ) {
+		wp_send_json_error( array( 'message' => __( 'Email delivery is unavailable because your account does not have a deliverable email address. Update and confirm your WordPress profile email, or download the access guide instead.', 'netsensai-shield' ) ), 400 );
+	}
+
+	$email = ns_shield_build_access_details_email( $user );
+	if ( ! wp_mail( $user->user_email, $email['subject'], $email['message'], $email['headers'] ) ) {
+		wp_send_json_error( array( 'message' => __( 'WordPress could not send the email. Download the access guide or check your mail configuration.', 'netsensai-shield' ) ), 500 );
+	}
+
+	delete_user_meta( $user->ID, ns_shield_access_details_meta_key() );
+	wp_send_json_success( array( 'message' => __( 'Access details were handed to WordPress for delivery.', 'netsensai-shield' ) ) );
+}
+add_action( 'wp_ajax_ns_shield_send_access_details', 'ns_shield_send_access_details_ajax' );
+
+function ns_shield_access_details_after_settings_save() {
+	// The settings nonce was verified before this same request stored the intent.
+	// phpcs:ignore WordPress.Security.NonceVerification.Missing -- This only gates a previously verified, same-request consent flag.
+	if ( empty( $_POST['ns_shield_access_details_consent'] ) || ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+	$user_id = get_current_user_id();
+	$pending = get_user_meta( $user_id, ns_shield_access_details_meta_key(), true );
+	if ( is_array( $pending ) && empty( $pending['wait_for_login'] ) ) {
+		ns_shield_access_details_send( $user_id );
+	}
+}
+add_action( 'shutdown', 'ns_shield_access_details_after_settings_save' );
+
+/**
+ * Runs after the existing logout callback applies the delayed username change.
+ *
+ * @param int $user_id User being logged out.
+ */
+function ns_shield_access_details_after_login_change( $user_id ) {
+	ns_shield_access_details_send( $user_id );
+}
+add_action( 'wp_logout', 'ns_shield_access_details_after_login_change', 20 );
+
+function ns_shield_access_details_notice() {
+	if ( ! current_user_can( 'manage_options' ) ) {
+		return;
+	}
+	$result = get_user_meta( get_current_user_id(), '_ns_shield_access_details_result', true );
+	if ( ! $result ) {
+		return;
+	}
+	delete_user_meta( get_current_user_id(), '_ns_shield_access_details_result' );
+	$text = 'success' === $result ? __( 'Access details were queued for delivery to your account email address.', 'netsensai-shield' ) : __( 'WordPress could not send the access details email. Check your website email configuration.', 'netsensai-shield' );
+	echo '<div class="notice notice-' . ( 'success' === $result ? 'success' : 'error' ) . '"><p>' . esc_html( $text ) . '</p></div>';
+}
+add_action( 'admin_notices', 'ns_shield_access_details_notice' );
+
+/**
+ * Renders the consent dialog and local-only access-guide controls.
+ */
+function ns_shield_access_details_popup() {
+	$user = wp_get_current_user();
+	if ( ! current_user_can( 'manage_options' ) || ! $user || ! $user->ID ) {
+		return;
+	}
+	$deliverable = ns_shield_access_details_has_deliverable_email( $user->user_email );
+	$parts  = explode( '@', $user->user_email );
+	$masked = count( $parts ) === 2 ? substr( $parts[0], 0, 1 ) . '***@' . $parts[1] : '';
+	$data   = array(
+		'ajaxUrl' => admin_url( 'admin-ajax.php' ), 'nonce' => wp_create_nonce( 'ns_shield_access_guide' ),
+		'siteName' => get_bloginfo( 'name' ), 'siteUrl' => home_url( '/' ), 'recoveryUrl' => wp_lostpassword_url(),
+		'email' => $user->user_email, 'login' => $user->user_login, 'slug' => ns_shield_get_custom_slug(),
+		'deliverableEmail' => $deliverable,
+		'enabled' => ns_shield_login_url_is_enabled(), 'standardUrl' => wp_login_url(),
+		'date' => wp_date( 'Y-m-d H:i:s' ), 'filenameDate' => wp_date( 'Y-m-d' ),
+		'sendNonce' => wp_create_nonce( 'ns_shield_access_details_consent' ),
+		'sendAjaxNonce' => wp_create_nonce( 'ns_shield_send_access_details' ),
+		'i18n' => array(
+			'willApply' => __( 'The username and custom login URL below will be applied after saving.', 'netsensai-shield' ),
+			'disabled' => __( 'Custom login URL is disabled.', 'netsensai-shield' ),
+			'error' => __( 'The access guide could not be created. Check the highlighted settings and try again.', 'netsensai-shield' ),
+			'emailUnavailable' => __( 'Email delivery is unavailable because your account does not have a deliverable email address. Update and confirm your WordPress profile email, or download the access guide instead.', 'netsensai-shield' ),
+			'emailConfirmation' => __( 'WordPress may require you to confirm a new profile email address before using it.', 'netsensai-shield' ),
+		),
+		'guide' => array(
+			'title' => __( 'NETSENSAI SHIELD - ACCESS RECOVERY GUIDE', 'netsensai-shield' ),
+			'siteName' => __( 'Site name', 'netsensai-shield' ), 'siteUrl' => __( 'Site URL', 'netsensai-shield' ),
+			'email' => __( 'Account email', 'netsensai-shield' ), 'username' => __( 'Username', 'netsensai-shield' ),
+			'customUrl' => __( 'Custom login URL', 'netsensai-shield' ), 'recoveryUrl' => __( 'Password recovery URL', 'netsensai-shield' ),
+			'generated' => __( 'Generated', 'netsensai-shield' ), 'signIn' => __( 'HOW TO SIGN IN', 'netsensai-shield' ),
+			'step1' => __( '1. Open the Custom login URL shown above.', 'netsensai-shield' ),
+			'step2' => __( '2. Enter the Username shown above.', 'netsensai-shield' ),
+			'step3' => __( '3. Enter your WordPress password.', 'netsensai-shield' ),
+			'step4' => __( '4. If you do not remember your password, use the Password recovery URL.', 'netsensai-shield' ),
+			'step5' => __( '5. On the password recovery page, you can enter either your username or account email address.', 'netsensai-shield' ),
+			'security' => __( 'SECURITY NOTICE', 'netsensai-shield' ),
+			'noPassword' => __( 'Your password is not included in this file.', 'netsensai-shield' ),
+			'storeSecurely' => __( 'Store this file in a secure location, preferably in an encrypted password manager.', 'netsensai-shield' ),
+			'noShare' => __( 'Do not upload or share this file publicly.', 'netsensai-shield' ),
+		),
+	);
+	?>
+	<div id="ns-shield-access-details-modal" style="display:none;position:fixed;inset:0;z-index:100000;background:rgba(0,0,0,.45)">
+		<div role="dialog" aria-modal="true" aria-labelledby="ns-shield-access-details-title" style="position:relative;max-width:460px;margin:12vh auto;padding:24px;background:#fff;border-radius:6px">
+			<button type="button" class="notice-dismiss" aria-label="<?php echo esc_attr__( 'Not now', 'netsensai-shield' ); ?>" data-close-access-details></button>
+			<h2 id="ns-shield-access-details-title"><?php esc_html_e( 'Save your access details', 'netsensai-shield' ); ?></h2>
+			<p><?php esc_html_e( 'Would you like Netsensai Shield to send your username and custom login URL to the email address assigned to your account? Your password will never be included.', 'netsensai-shield' ); ?></p>
+			<p><strong><?php echo esc_html( $masked ); ?></strong></p><p class="ns-shield-access-guide-email-note" style="<?php echo $deliverable ? 'display:none' : ''; ?>"><?php echo esc_html__( 'Email delivery is unavailable because your account does not have a deliverable email address. Update and confirm your WordPress profile email, or download the access guide instead.', 'netsensai-shield' ); ?></p><p><?php esc_html_e( 'WordPress may require you to confirm a new profile email address before using it.', 'netsensai-shield' ); ?></p><p class="ns-shield-access-guide-error" role="alert" style="display:none;color:#b32d2e"></p>
+			<p><button type="button" class="button button-primary" data-action="send-email" <?php disabled( $deliverable, false ); ?>><?php esc_html_e( 'Send access details', 'netsensai-shield' ); ?></button> <button type="button" class="button" data-action="download"><?php esc_html_e( 'Download access guide', 'netsensai-shield' ); ?></button> <button type="button" class="button-link" data-close-access-details><?php esc_html_e( 'Not now', 'netsensai-shield' ); ?></button></p>
+		</div>
+	</div>
+	<script>
+	(function(){var f=document.querySelector('form[action="options.php"]'),m=document.getElementById('ns-shield-access-details-modal'),guideButton=document.querySelector('#ns-shield-current-access-guide button'),data=<?php echo wp_json_encode( $data ); ?>;if(!f||!m){return;}var old={slug:(f.querySelector('[name="ns_shield_login_url"]')||{}).value||'',enabled:!!(f.querySelector('[name="ns_shield_login_url_enabled"]')||{}).checked,login:(f.querySelector('[name="ns_shield_new_admin_login"]')||{}).value||''},submitted=false,error=m.querySelector('.ns-shield-access-guide-error');function values(current){return {slug:current?data.slug:((f.querySelector('[name="ns_shield_login_url"]')||{}).value||''),enabled:current?data.enabled:!!(f.querySelector('[name="ns_shield_login_url_enabled"]')||{}).checked,login:current?data.login:((f.querySelector('[name="ns_shield_new_admin_login"]')||{}).value||'')};}function message(text){error.textContent=text||'';error.style.display=text?'block':'none';}function validate(v){var body=new URLSearchParams({action:'ns_shield_validate_access_guide',nonce:data.nonce,slug:v.slug,enabled:v.enabled?'1':'0',login:v.login});return fetch(data.ajaxUrl,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/x-www-form-urlencoded; charset=UTF-8'},body:body.toString()}).then(function(r){return r.json();}).then(function(r){if(!r.success){throw new Error((r.data&&r.data.message)||data.i18n.error);}return r.data;});}function filename(){var host=(new URL(data.siteUrl)).hostname.replace(/[^a-z0-9.-]/gi,'-').replace(/-+/g,'-').replace(/^-|-$/g,'')||'site';return 'netsensai-shield-access-guide-'+host+'-'+data.filenameDate+'.txt';}function download(v,planned){var url=v.enabled?data.siteUrl.replace(/\/$/,'')+'/'+v.slug+'/':data.standardUrl,lines=['NETSENSAI SHIELD - ACCESS RECOVERY GUIDE','','Site name: '+data.siteName,'Site URL: '+data.siteUrl,'Account email: '+data.email,'Username: '+v.login,'Custom login URL: '+url,'Password recovery URL: '+data.recoveryUrl,'Generated: '+data.date,'','HOW TO SIGN IN','','1. Open the Custom login URL shown above.','2. Enter the Username shown above.','3. Enter your WordPress password.','4. If you do not remember your password, use the Password recovery URL.','5. On the password recovery page, you can enter either your username or account email address.','','SECURITY NOTICE','','Your password is not included in this file.','Store this file in a secure location, preferably in an encrypted password manager.','Do not upload or share this file publicly.'];if(!v.enabled){lines.splice(7,0,data.i18n.disabled);}if(planned){lines.splice(9,0,data.i18n.willApply);}var blob=new Blob([lines.join('\r\n')+'\r\n'],{type:'text/plain;charset=utf-8'}),objectUrl=URL.createObjectURL(blob),a=document.createElement('a');a.href=objectUrl;a.download=filename();a.style.display='none';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(objectUrl);},0);}function save(consent){if(submitted){return;}submitted=true;if(consent){var a=document.createElement('input'),n=document.createElement('input');a.type=n.type='hidden';a.name='ns_shield_access_details_consent';a.value='1';n.name='ns_shield_access_details_nonce';n.value=data.sendNonce;f.append(a,n);}f.submit();}f.addEventListener('submit',function(e){if(submitted){return;}var v=values(false);if(v.slug!==old.slug||v.enabled!==old.enabled||v.login!==old.login){e.preventDefault();message('');m.style.display='block';}});m.addEventListener('click',function(e){if(e.target===m||e.target.dataset.consent!==undefined){save(false);return;}if(e.target.dataset.action==='send'){save(true);return;}if(e.target.dataset.action==='download'){validate(values(false)).then(function(v){download(v,true);save(false);}).catch(function(err){message(err.message);});}});if(guideButton){guideButton.addEventListener('click',function(){validate(values(true)).then(function(v){download(v,false);}).catch(function(err){window.alert(err.message);});});}}());
+	</script>
+	<script>
+	(function(){var modal=document.getElementById('ns-shield-access-details-modal'),button=modal&&modal.querySelector('[data-action="send-email"]'),message=modal&&modal.querySelector('.ns-shield-access-guide-error');if(!button||!message){return;}button.addEventListener('click',function(event){event.preventDefault();event.stopPropagation();if(button.disabled){return;}button.disabled=true;button.setAttribute('aria-busy','true');button.textContent='<?php echo esc_js( __( 'Sending…', 'netsensai-shield' ) ); ?>';message.textContent='';message.style.display='none';var body=new URLSearchParams({action:'ns_shield_send_access_details',nonce:<?php echo wp_json_encode( wp_create_nonce( 'ns_shield_send_access_details' ) ); ?>}),timer=setTimeout(function(){message.textContent='<?php echo esc_js( __( 'WordPress could not send the email. Download the access guide or check your mail configuration.', 'netsensai-shield' ) ); ?>';message.style.display='block';button.disabled=false;button.removeAttribute('aria-busy');button.textContent='<?php echo esc_js( __( 'Send access details', 'netsensai-shield' ) ); ?>';},15000);fetch(ajaxurl,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/x-www-form-urlencoded; charset=UTF-8'},body:body.toString()}).then(function(response){if(!response.ok){throw new Error();}return response.json();}).then(function(response){clearTimeout(timer);if(!response.success){throw new Error((response.data&&response.data.message)||'');}message.style.color='#008a20';message.textContent=response.data.message;message.style.display='block';button.textContent='<?php echo esc_js( __( 'Sent', 'netsensai-shield' ) ); ?>';setTimeout(function(){modal.style.display='none';},1500);}).catch(function(error){clearTimeout(timer);message.style.color='#b32d2e';message.textContent=error.message||'<?php echo esc_js( __( 'WordPress could not send the email. Download the access guide or check your mail configuration.', 'netsensai-shield' ) ); ?>';message.style.display='block';button.disabled=false;button.removeAttribute('aria-busy');button.textContent='<?php echo esc_js( __( 'Send access details', 'netsensai-shield' ) ); ?>';});});}());
+	</script>
+	<script>
+	(function(){var modal=document.getElementById('ns-shield-access-details-modal'),opener=null,form=document.querySelector('form[action="options.php"]');function closeAccessDetailsModal(event){if(event){event.preventDefault();event.stopPropagation();}if(!modal){return;}modal.style.display='none';document.body.classList.remove('ns-shield-access-details-modal-open');if(opener&&typeof opener.focus==='function'){opener.focus();}}if(!modal){return;}if(form){form.addEventListener('submit',function(){opener=document.activeElement;},true);}modal.querySelectorAll('[data-close-access-details]').forEach(function(button){button.addEventListener('click',closeAccessDetailsModal);});document.addEventListener('keydown',function(event){if(event.key==='Escape'&&modal.style.display!=='none'){closeAccessDetailsModal(event);}});})();
+	</script>
+	<?php
+}
+add_action( 'admin_footer-settings_page_secure-options', 'ns_shield_access_details_popup' );
+
+/**
+ * Renders the current-guide action inside the Netsensai Shield settings panel.
+ */
+function ns_shield_access_details_current_guide_button() {
+	if ( ! current_user_can( 'manage_options' ) ) {
+		return '';
+	}
+
+	return '<span id="ns-shield-current-access-guide"><button type="button" class="button" data-action="current-guide">' . esc_html__( 'Download current access guide', 'netsensai-shield' ) . '</button></span>';
+}

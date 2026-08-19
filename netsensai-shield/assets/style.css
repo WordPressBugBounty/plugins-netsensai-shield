@@ -155,6 +155,48 @@ td label.switch + .tooltip {
   border-color: #c4b200;
   color: black;
 }
+
+/* Keep the settings actions together inside the plugin panel. */
+#netsensai-shield-plugin .ns-shield-settings-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+#netsensai-shield-plugin .ns-shield-settings-actions #submit,
+#netsensai-shield-plugin .ns-shield-settings-actions #ns-shield-current-access-guide .button {
+  box-sizing: border-box;
+  min-height: 40px;
+  padding: 10px 16px;
+  border: 1px solid #e6db00;
+  border-radius: 5px;
+  background: #e6db00;
+  color: #081a33;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+#netsensai-shield-plugin .ns-shield-settings-actions #ns-shield-current-access-guide .button:hover,
+#netsensai-shield-plugin .ns-shield-settings-actions #ns-shield-current-access-guide .button:focus {
+  border-color: #fff36a;
+  background: #fff36a;
+  color: #081a33;
+}
+
+#netsensai-shield-plugin .ns-shield-settings-actions #submit:focus,
+#netsensai-shield-plugin .ns-shield-settings-actions #ns-shield-current-access-guide .button:focus {
+  outline: 2px solid #081a33;
+  outline-offset: 2px;
+}
+
+@media screen and (max-width: 782px) {
+  #netsensai-shield-plugin .ns-shield-settings-actions {
+    flex-wrap: wrap;
+  }
+}
 /* Klasy dla popupu */
 .ns-popup-logo-container {
   text-align: center;

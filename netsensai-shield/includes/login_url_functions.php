@@ -154,10 +154,30 @@ function ns_shield_flush_pending_login_url_rewrite_rules() {
         return;
     }
 
+    // The current rule is registered on init:1. wp_loaded ensures WordPress can
+    // persist it instead of deferring the flush until after this flag is removed.
     flush_rewrite_rules( false );
-    delete_option( 'ns_shield_rewrite_flush_required' );
+
+    $rules       = get_option( 'rewrite_rules', array() );
+    $target      = 'index.php?ns_shield_custom_login=1';
+    $is_verified = false;
+
+    if ( ! is_array( $rules ) ) {
+        return;
+    }
+
+    if ( ns_shield_login_url_is_enabled() ) {
+        $expected_rule = '^' . preg_quote( ns_shield_get_custom_slug(), '/' ) . '/?$';
+        $is_verified   = isset( $rules[ $expected_rule ] ) && $target === $rules[ $expected_rule ];
+    } else {
+        $is_verified = ! in_array( $target, $rules, true );
+    }
+
+    if ( $is_verified ) {
+        delete_option( 'ns_shield_rewrite_flush_required' );
+    }
 }
-add_action( 'init', 'ns_shield_flush_pending_login_url_rewrite_rules', 2 );
+add_action( 'wp_loaded', 'ns_shield_flush_pending_login_url_rewrite_rules', 0 );
 
 /**
  * Rejestruje zmienną query do rozpoznawania custom login.

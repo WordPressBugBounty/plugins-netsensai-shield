@@ -5,7 +5,7 @@
  * Plugin Name: NETSENSAI Shield
  * Plugin URI: https://www.netsensai.pl/store/
  * Description: NETSENSAI Shield is a security plugin designed to enhance WordPress site protection by offering essential security features based on best practice principles.
- * Version: 1.6.0
+ * Version: 1.6.1
  * Author: Rafał Gierlicki
  * Author URI: https://www.netsensai.pl
  * Text Domain: netsensai-shield
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'NS_SHIELD_VERSION', '1.6.0' );
+define( 'NS_SHIELD_VERSION', '1.6.1' );
 
 /**
  * Filter admin title so it's never null.

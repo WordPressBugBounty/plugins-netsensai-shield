@@ -3,6 +3,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
+require_once __DIR__ . '/htaccess.php';
 
 /**
  * Return whether an option value represents a checked WordPress checkbox.
@@ -37,7 +38,7 @@ function ns_shield_htaccess_sync_result( $option, $success, $code ) {
 /**
  * Synchronize one WordPress-managed .htaccess marker section.
  *
- * insert_with_markers() locks the file while updating its own marker section,
+ * The shared writer locks, verifies and atomically replaces its own marker section,
  * leaving WordPress, administrator, and other-plugin rules untouched.
  *
  * @param string   $marker        Marker name without BEGIN or END.
@@ -46,29 +47,9 @@ function ns_shield_htaccess_sync_result( $option, $success, $code ) {
  * @return array
  */
 function ns_shield_sync_htaccess_marker( $marker, $lines, $result_option ) {
-    $htaccess_file = ABSPATH . '.htaccess';
-
-    if ( ! file_exists( $htaccess_file ) ) {
-        return ns_shield_htaccess_sync_result( $result_option, false, 'htaccess_missing' );
-    }
-
-    if ( ! wp_is_writable( $htaccess_file ) ) {
-        return ns_shield_htaccess_sync_result( $result_option, false, 'htaccess_not_writable' );
-    }
-
-    if ( ! function_exists( 'insert_with_markers' ) ) {
-        require_once ABSPATH . 'wp-admin/includes/misc.php';
-    }
-
-    if ( ! function_exists( 'insert_with_markers' ) ) {
-        return ns_shield_htaccess_sync_result( $result_option, false, 'markers_unavailable' );
-    }
-
-    if ( ! insert_with_markers( $htaccess_file, $marker, $lines ) ) {
-        return ns_shield_htaccess_sync_result( $result_option, false, 'htaccess_write_failed' );
-    }
-
-    return ns_shield_htaccess_sync_result( $result_option, true, 'updated' );
+    require_once __DIR__ . '/htaccess.php';
+    $result = ns_shield_sync_htaccess_section( $marker, $lines );
+    return ns_shield_htaccess_sync_result( $result_option, ! is_wp_error( $result ), is_wp_error( $result ) ? $result->get_error_code() : $result );
 }
 
 /**
@@ -83,7 +64,7 @@ function ns_shield_disable_xml_rpc() {
 
     add_filter( 'xmlrpc_enabled', '__return_false' );
 
-    if ( isset( $_SERVER['REQUEST_URI'] ) && false !== strpos( sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) ), 'xmlrpc.php' ) ) {
+    if ( defined( 'XMLRPC_REQUEST' ) && XMLRPC_REQUEST ) {
         header( 'HTTP/1.1 403 Forbidden' );
         $user_agent = isset( $_SERVER['HTTP_USER_AGENT'] ) ? sanitize_text_field( wp_unslash( $_SERVER['HTTP_USER_AGENT'] ) ) : '';
         if ( false !== stripos( $user_agent, 'curl' ) ) {

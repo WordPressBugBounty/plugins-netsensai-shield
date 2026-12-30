@@ -1,0 +1,2796 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: ro_RO\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "Opțiuni activate: %1$d din %2$d"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Nimic nu a oprit atacul. Ar ajuta: %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Atac oprit de: %2$s."
+
+msgid "%d settings enabled"
+msgstr "Setări activate: %d"
+
+msgid "%d times"
+msgstr "Număr de ori: %d"
+
+msgid "(opens in a new tab)"
+msgstr "(se deschide într-o filă nouă)"
+
+msgid "1. Scan the QR code"
+msgstr "1. Scanați codul QR"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Autentificare și conturi"
+
+msgid "2. Confirm with a code"
+msgstr "2. Confirmați cu un cod"
+
+msgid "2. WordPress access"
+msgstr "2. Acces la WordPress"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "2FA este gestionat de pluginul Two-Factor până când datele acestuia sunt importate și pluginul este dezactivat."
+
+msgid "2FA of %s"
+msgstr "2FA al utilizatorului %s"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "2FA pentru acest cont a fost resetat. Sesiunile și dispozitivele de încredere au fost încheiate; utilizatorul trebuie să configureze din nou 2FA la următoarea autentificare."
+
+msgid "2FA of this account was turned off."
+msgstr "2FA pentru acest cont a fost dezactivat."
+
+msgid "2FA of users"
+msgstr "2FA al utilizatorilor"
+
+msgid "2FA policy saved"
+msgstr "Politica 2FA a fost salvată"
+
+msgid "2FA required by role, with a grace period"
+msgstr "2FA obligatoriu pentru roluri, cu perioadă de grație"
+
+msgid "2FA required for chosen roles"
+msgstr "2FA obligatorie pentru rolurile alese"
+
+msgid "2FA reset"
+msgstr "Resetare 2FA"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "Resetare 2FA (WP-CLI)"
+
+msgid "2FA status"
+msgstr "Starea 2FA"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "2FA oprește autentificarea obișnuită, dar o parolă de aplicație o ocolește."
+
+msgid "2FA turned off by an administrator"
+msgstr "2FA dezactivat de un administrator"
+
+msgid "3. Server and browser"
+msgstr "3. Server și browser"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Apoi veți primi coduri de rezervă pentru situațiile în care telefonul nu este disponibil."
+
+msgid "404 Not Found"
+msgstr "404 Pagina nu a fost găsită"
+
+msgid "5 failed sign-in codes detected"
+msgstr "Au fost detectate 5 coduri de autentificare greșite"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "Un bot deschide folderul și vede toate fișierele."
+
+msgid "A bot tries password after password until one fits."
+msgstr "Un bot încearcă parolă după parolă, până când una se potrivește."
+
+msgid "A code was sent to the email address of this account."
+msgstr "Un cod a fost trimis la adresa de e-mail a acestui cont."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "Operația pe baza de date a eșuat. Reîncercați ștergerea."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "O pagină străină afișează site-ul dumneavoastră în interiorul ei și păcălește vizitatorul să dea clic."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "Este instalată o ediție istorică sau incompletă. Dezactivați manual ediția nedorită, apoi reinstalați sau actualizați ambele ediții înainte de a comuta între ele."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "O configurație HSTS veche, cu includeSubDomains și preload, este încă activă. Antetul este păstrat temporar pentru a nu perturba funcționarea site-ului. Înainte de a o dezactiva, mutați această configurație HSTS avansată pe serverul web, în Cloudflare sau într-o soluție gestionată."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Un mesaj a fost trimis chiar acum. Așteptați un minut înainte de a trimite altul."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "O pagină poate încărca imagini prin http, obiecte învechite și o adresă de bază a linkurilor înlocuită de altcineva."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "Există o modificare de telefon în așteptare. Introduceți codul din noua aplicație pentru a o finaliza sau anulați și păstrați aplicația actuală."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "Un rezumat periodic al evenimentelor de pe site-urile dumneavoastră."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "O valoare salvată de 0 menține dezactivate dispozitivele de încredere. Setați 30 pentru a oferi opțiunea „Acordă încredere acestui dispozitiv pentru 30 de zile” la autentificare."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "O adresă simplă dezvăluie numele autorului, adesea același cu numele de utilizator."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "O parolă furată este suficientă pentru a intra în tabloul de bord."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "O parolă furată nu este suficientă pentru autentificare. Confirmați și cu un cod de pe telefon."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "Un vizitator neautentificat primește o pagină 404 în locul numelui."
+
+msgid "Access blocked"
+msgstr "Acces blocat"
+
+msgid "Access for the dashboard"
+msgstr "Access pentru wp-admin"
+
+msgid "Access from outside"
+msgstr "Acces din exterior"
+
+msgid "According to you"
+msgstr "Conform răspunsului dvs."
+
+msgid "Account"
+msgstr "Cont"
+
+msgid "Account locked after failed codes"
+msgstr "Cont blocat după coduri greșite"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "Urmărirea modificărilor de nume ale conturilor a fost păstrată pentru a menține recuperarea accesului în siguranță. Un administrator trebuie să rezolve această modificare a contului înainte de a elimina urmărirea acesteia."
+
+msgid "Activate 2FA"
+msgstr "Activați 2FA"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Activați Shield PRO pentru a modifica acest lucru."
+
+msgid "Activate license"
+msgstr "Activați licența"
+
+msgid "Activated"
+msgstr "Activat"
+
+msgid "Active"
+msgstr "Activ"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "HSTS suplimentar pentru toate subdomeniile"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Adaugă un al doilea pas de autentificare cu o aplicație de autentificare (cod QR), coduri de rezervă și un cod opțional prin e-mail. Integrat în Shield; nu este necesar niciun alt plugin."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Adaugă antete de securitate pentru browser. Testați conținutul încorporat și scripturile după salvare. Setările serverului și ale cache-ului pot afecta răspunsul final."
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "După mai multe greșeli la rând, adresa este blocată 15 minute."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "După încheierea acestei perioade, utilizatorii acestor roluri fără 2FA pot deschide doar pagina de configurare 2FA."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "După salvare, verificați videoclipurile încorporate, hărțile și plățile."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "După salvare, deschideți cele mai importante pagini și verificați că nu a dispărut nimic."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "După salvare, testați formularele, magazinul și integrările fără să fiți autentificat."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "După prima vizită, browserul alege singur HTTPS, inclusiv pentru subdomenii."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "După import, dezactivați pluginul Two-Factor. Până atunci, acesta continuă să gestioneze autentificarea, iar 2FA din Shield rămâne inactiv."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "După parolă, site-ul cere un cod de pe telefonul dumneavoastră. Hoțul nu îl are."
+
+msgid "Alerts"
+msgstr "Alerte"
+
+msgid "All"
+msgstr "Toate"
+
+msgid "All protection settings stay as they were."
+msgstr "Toate setările de protecție rămân neschimbate."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Permise ca date de acces separate pentru integrări"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Eliminați și parolele de aplicație ale acestui utilizator"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "O autentificare Cloudflare suplimentară înainte de wp-admin."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "O verificare suplimentară pentru formularul de înregistrare. Funcționează numai împreună cu protecția înregistrării."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "Un administrator vă cere să configurați autentificarea în doi pași pentru contul dumneavoastră."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "Un administrator a eliminat dispozitivele de încredere ale contului dumneavoastră."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "Un administrator impune autentificarea în doi pași pentru acest cont."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "Un administrator v-a resetat 2FA-ul. Configurați-l din nou."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "Un administrator a dezactivat 2FA pentru contul dumneavoastră."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "O opțiune activată reprezintă configurație, nu dovada că fiecare cerere este protejată. Salvați modificările, apoi verificați funcția afectată."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "Un link http vechi circulă necriptat, iar cineva din aceeași rețea îl poate citi."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "Este în desfășurare o altă modificare a contului. Reîncercați."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Un alt plugin s-a autentificat în contul dumneavoastră fără codul 2FA. Dacă nu recunoașteți acest lucru, schimbați parola."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "Oricine poate cere site-ului lista autorilor."
+
+msgid "Appearance"
+msgstr "Aspect"
+
+msgid "Application Passwords"
+msgstr "Parole de aplicație"
+
+msgid "Application password created"
+msgstr "Parolă de aplicație creată"
+
+msgid "Application passwords of this account were removed."
+msgstr "Parolele de aplicație ale acestui cont au fost eliminate."
+
+msgid "Application passwords off"
+msgstr "Parole de aplicație oprite"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Parole de aplicație eliminate de un administrator"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Parolele de aplicație permit autentificarea fără cod 2FA. Pentru a le permite din nou, confirmați cu parola dumneavoastră. Celelalte setări nu necesită acest lucru."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Parolele de aplicație ocolesc 2FA. Fără ele, nimeni nu se mai autentifică pe această cale."
+
+msgid "Application passwords stay disabled."
+msgstr "Parolele de aplicație rămân dezactivate."
+
+msgid "Apply Security Headers"
+msgstr "Aplicați antetele de securitate"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Întreabă furnizorul de găzduire de ce site-ul nu trimite e-mailuri."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "La următoarea autentificare, acest utilizator poate deschide doar pagina de configurare 2FA, până când își configurează propria aplicație de autentificare. Nu vedeți niciodată cheia sa."
+
+msgid "Attack addresses recorded"
+msgstr "Adrese de atac înregistrate"
+
+msgid "Attack charts"
+msgstr "Grafice ale atacurilor"
+
+msgid "Attack on a known hole"
+msgstr "Atac asupra unei breșe cunoscute"
+
+msgid "Attack through XML-RPC"
+msgstr "Atac prin XML-RPC"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Atacatorii încearcă mai întâi nume evidente, precum admin sau numele site-ului. Un alt nume îngreunează ghicirea."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Limitele de încercări și un câmp-capcană ascuns opresc boții. Un om se înregistrează ca de obicei."
+
+msgid "Authenticator app"
+msgstr "Aplicație de autentificare"
+
+msgid "Authenticator app: on"
+msgstr "Aplicație de autentificare: activată"
+
+msgid "Authenticator phone changed"
+msgstr "Telefonul pentru aplicația de autentificare a fost schimbat"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Secretele aplicației de autentificare sunt criptate cu cheia de instalare din wp-config.php. Păstrați o copie a acestei chei în afara acestui server."
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Author names protected"
+msgstr "Nume de autori protejate"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Automat (limba din profilul WordPress)"
+
+msgid "Automatic event analysis"
+msgstr "Analiză automată a evenimentelor"
+
+msgid "Automatically — %s"
+msgstr "Automat — %s"
+
+msgid "Available in PRO"
+msgstr "Disponibil în PRO"
+
+msgid "Back"
+msgstr "Înapoi"
+
+msgid "Back to sign in"
+msgstr "Înapoi la autentificare"
+
+msgid "Back to users"
+msgstr "Înapoi la utilizatori"
+
+msgid "Backup"
+msgstr "Copie de rezervă"
+
+msgid "Backup code"
+msgstr "Cod de rezervă"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Cod de rezervă neutilizat: %d"
+msgstr[1] "Coduri de rezervă neutilizate: %d"
+msgstr[2] "Coduri de rezervă neutilizate: %d"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Mai jos sunt datele actuale necesare pentru autentificarea în tabloul de bord WordPress."
+
+msgid "Block XML-RPC"
+msgstr "Blochează XML-RPC"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Blochează sau verifică traficul ales, de exemplu cererile către wp-login.php."
+
+msgid "Blocked for users with 2FA"
+msgstr "Blocat pentru utilizatorii cu 2FA"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Blochează o adresă timp de 15 minute după 20 de autentificări eșuate și un nume de utilizator de la o adresă după 5. Se aplică paginii de autentificare, XML-RPC și parolelor de aplicație. Nimic nu este blocat definitiv, iar un atacator nu poate bloca un nume de utilizator pentru alții."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Blochează enumerarea publică a arhivelor de autori. Legăturile către autori pot deveni indisponibile cât timp este activată opțiunea."
+
+msgid "Bots and people send the same form."
+msgstr "Boții și oamenii trimit același formular."
+
+msgid "Bots create one account after another."
+msgstr "Boții creează cont după cont."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Boții trimit sute de parole prin interfața veche."
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Browsing folders"
+msgstr "Răsfoirea folderelor"
+
+msgid "By"
+msgstr "De"
+
+msgid "Cancel"
+msgstr "Anulați"
+
+msgid "Cancel and sign in again"
+msgstr "Anulați și autentificați-vă din nou"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Nu puteți scana? Introduceți manual această cheie (bazată pe timp):"
+
+msgid "Central service"
+msgstr "Serviciu central"
+
+msgid "Change Login URL"
+msgstr "Schimbați URL-ul de autentificare"
+
+msgid "Change login address"
+msgstr "Schimbați adresa de autentificare"
+
+msgid "Change of e-mail address"
+msgstr "Modificarea adresei de e-mail"
+
+msgid "Change phone"
+msgstr "Schimbați telefonul"
+
+msgid "Change settings"
+msgstr "Schimbați setările"
+
+msgid "Change the administrator username"
+msgstr "Schimbați numele de utilizator al administratorului"
+
+msgid "Changed login address"
+msgstr "Altă adresă de autentificare"
+
+msgid "Changed: %s."
+msgstr "Modificat: %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "Schimbă numele de utilizator al contului admin sau, dacă acesta nu există, al contului dumneavoastră. Parola rămâne aceeași. Dezactivarea restabilește numele anterior. Într-o rețea, doar superadministratorul îl poate modifica."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "Modificarea adresei de e-mail a unui cont cu autentificare în doi pași necesită parola actuală și un cod curent. Lăsați aceste câmpuri goale pentru alte modificări."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Modificarea URL-ului de autentificare ajută la protejarea site-ului de atacurile brute-force îndreptate spre punctul final implicit wp-login.php. Dacă URL-ul implicit rămâne neschimbat, atacatorii îl pot viza ușor pentru a încerca ruperea parolelor sau atacuri de tip credential stuffing."
+
+msgid "Check"
+msgstr "Verificați"
+
+msgid "Check every day"
+msgstr "Verificați zilnic"
+
+msgid "Check first"
+msgstr "Verificați întâi"
+
+msgid "Check now"
+msgstr "Verificați acum"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "„Verificați acum” rulează verificarea obișnuită a actualizărilor WordPress, apoi întreabă directorul public WordPress.org despre fiecare plugin, după numele folderului. Arată vechimea și închiderile; nu caută breșe cunoscute într-o anumită versiune. Verificarea zilnică semnalează problemele noi sub clopoțel."
+
+msgid "Check these plugins: %s."
+msgstr "Verificați aceste pluginuri: %s."
+
+msgid "Checked: %s."
+msgstr "Verificat: %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Se verifică pluginurile: %1$d din %2$d"
+
+msgid "Checking…"
+msgstr "Se verifică…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "Verifică înregistrările de conturi din formularul WordPress și din WooCommerce, cu limite de încercări și un câmp capcană ascuns. La activare se folosesc setările recomandate; le puteți modifica la Setări avansate. Comenzile fără cont nu sunt verificate niciodată."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Verifică dacă formularul de înregistrare este trimis de un om sau de un bot. Funcționează și când site-ul nu trece prin Cloudflare."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Alegeți „Verificați acum” pentru a întreba WordPress.org despre acest plugin."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Alegeți orice opțiune pentru a vedea de ce anume vă protejează și unde se activează."
+
+msgid "Close"
+msgstr "Închideți"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "Închideți intrările inutile în WordPress"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Închide o interfață veche, folosită adesea pentru ghicirea parolelor."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Cloudflare este o marcă comercială și/sau o marcă comercială înregistrată a Cloudflare, Inc. în Statele Unite și în alte jurisdicții. Netsensai Shield este un produs independent; Cloudflare nu îl produce, nu îl recomandă și nu oferă asistență pentru el."
+
+msgid "Cloudflare® services"
+msgstr "Servicii Cloudflare®"
+
+msgid "Code from the app"
+msgstr "Cod din aplicație"
+
+msgid "Code sent by email (weaker)"
+msgstr "Cod trimis prin e-mail (mai slab)"
+
+msgid "Codes could not be created."
+msgstr "Codurile nu au putut fi create."
+
+msgid "Collecting user names"
+msgstr "Colectarea numelor de utilizator"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Comparați PRO și serviciul Cloud planificat, păstrând protecțiile Free existente."
+
+msgid "Compare plans"
+msgstr "Comparați pachetele"
+
+msgid "Content Security Policy (CSP)"
+msgstr "Politica de securitate a conținutului (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "Politică de conținut (CSP)"
+
+msgid "Contributor"
+msgstr "Colaborator"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Controlează politica suplimentară de conținut a browserului. Testați conținutul încorporat după salvare. O politică explicită setată pe server poate fi aplicată în continuare."
+
+msgid "Copied"
+msgstr "Copiat"
+
+msgid "Copied."
+msgstr "Copiat."
+
+msgid "Copy key"
+msgstr "Copiați cheia"
+
+msgid "Copy link"
+msgstr "Copiați linkul"
+
+msgid "Copy login address"
+msgstr "Copiază adresa de autentificare"
+
+msgid "Create new backup codes"
+msgstr "Creați coduri de rezervă noi"
+
+msgid "Current code or backup code"
+msgstr "Codul curent sau codul de rezervă"
+
+msgid "Current password"
+msgstr "Parola actuală"
+
+msgid "Custom rules"
+msgstr "Reguli proprii"
+
+msgid "DDoS protection"
+msgstr "Protecție DDoS"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Graficele zilnice arată câte încercări au fost și când."
+
+msgid "Dark"
+msgstr "Întunecat"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Intrare în tabloul de bord cu o parolă furată"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Deactivate the edition without priority"
+msgstr "Dezactivați ediția fără prioritate"
+
+msgid "Detected"
+msgstr "Detectat"
+
+msgid "Device"
+msgstr "Dispozitiv"
+
+msgid "Device removed"
+msgstr "Dispozitiv eliminat"
+
+msgid "Device trusted"
+msgstr "Dispozitivul a fost marcat ca fiind de încredere"
+
+msgid "Devices removed after password change"
+msgstr "Dispozitive eliminate după schimbarea parolei"
+
+msgid "Diagnostics"
+msgstr "Diagnostic"
+
+msgid "Diagnostics and local events"
+msgstr "Diagnostic și evenimente locale"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "Indexarea directoarelor permite atacatorilor să listeze și să acceseze fișierele din directoarele care nu au un fișier de index, expunând fișiere și configurații sensibile. Dacă indexarea directoarelor nu este dezactivată, atacatorii pot executa atacuri de tip Directory Traversal, obținând acces la fișiere de configurare, jurnale sau chiar baze de date."
+
+msgid "Disable Application Passwords"
+msgstr "Dezactivați parolele de aplicație"
+
+msgid "Disable Default Admin"
+msgstr "Dezactivați loginul implicit de admin"
+
+msgid "Disable Directory Indexing"
+msgstr "Dezactivați indexarea directoarelor"
+
+msgid "Disable File Editor"
+msgstr "Dezactivați editorul de fișiere"
+
+msgid "Disable WP API JSON"
+msgstr "Dezactivați WP API JSON"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "Dezactivați parolele de aplicație WordPress"
+
+msgid "Disable XML-RPC"
+msgstr "Dezactivați XML-RPC"
+
+msgid "Disable directory listing"
+msgstr "Dezactivați listarea directoarelor"
+
+msgid "Disable the file editor"
+msgstr "Dezactivați editorul de fișiere"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "Dezactivează editarea fișierelor temelor și pluginurilor din tabloul de bord WordPress."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Dezactivează această interfață de acces de la distanță. Verificați instrumentele de publicare care depind de ea."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "Dezactivarea WP API JSON poate proteja site-ul de accesul neautorizat la date sensibile prin API. Dacă rămâne activ, hackerii pot exploata WP API JSON pentru a culege informații despre structura site-ului sau pentru a efectua atacuri de enumerare a utilizatorilor, care pot duce la atacuri brute-force."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "Dezactivarea XML-RPC blochează încercările neautorizate de acces de la distanță, ceea ce poate spori securitatea. Dacă XML-RPC rămâne activ, hackerii pot încerca atacuri DDoS, trimițând numeroase cereri, sau atacuri brute-force asupra parolelor, pentru a prelua controlul asupra site-ului."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Dezactivarea parolelor de aplicație protejează împotriva creării unui acces neautorizat la API-ul site-ului dumneavoastră. Dacă rămân active, hackerii pot folosi parolele de aplicație pentru a obține acces persistent la site, putând executa cereri API neautorizate sau chiar să își escaladeze privilegiile."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "Dezactivarea editorului de fișiere din tabloul de bord WP previne modificările neautorizate sau accidentale ale codului. Dacă rămâne activ, atacatorii care obțin acces la panoul de administrare pot injecta cod malițios în fișierele temei sau ale pluginului, ceea ce poate duce la desfigurarea site-ului sau la instalarea de programe malware."
+
+msgid "Do not enter passwords or codes."
+msgstr "Nu introduceți parole sau coduri."
+
+msgid "Do not update"
+msgstr "Nu actualizați"
+
+msgid "Download as text file"
+msgstr "Descărcați ca fișier text"
+
+msgid "During the subscription"
+msgstr "În perioada abonamentului"
+
+msgid "During the subscription; security releases always"
+msgstr "În perioada abonamentului; actualizările de securitate, întotdeauna"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Fiecare cod funcționează o singură dată. Păstrați-le într-un loc sigur, departe de telefon."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Fiecare cod funcționează o singură dată. Păstrați-le într-un loc sigur, departe de telefon. Nu vor mai fi afișate."
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Email code (weaker backup): off"
+msgstr "Cod prin e-mail (metodă de rezervă mai slabă): dezactivat"
+
+msgid "Email code (weaker backup): on"
+msgstr "Cod prin e-mail (metodă de rezervă mai slabă): activat"
+
+msgid "Email codes are disabled."
+msgstr "Codurile prin e-mail au fost dezactivate."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "Codurile prin e-mail au fost activate ca metodă de rezervă."
+
+msgid "Email codes off"
+msgstr "Coduri prin e-mail dezactivate"
+
+msgid "Email codes on"
+msgstr "Coduri prin e-mail activate"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Activați doar dacă HTTPS funcționează pentru domeniu și pentru toate subdomeniile. HSTS-ul existent din Free este păstrat separat; politica sa de bază urmează opțiunea Antete de securitate."
+
+msgid "Enabled on %s."
+msgstr "Activat pe %s."
+
+msgid "Encryption key"
+msgstr "Cheie de criptare"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Criptează și verifică și conexiunea dintre Cloudflare și serverul dumneavoastră."
+
+msgid "Encrypts the connection with your site."
+msgstr "Criptează conexiunea cu site-ul dumneavoastră."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Introduceți un cod actual din aplicația de autentificare sau un cod de rezervă nefolosit. Un cod deja folosit la autentificare va funcționa din nou abia după următorul interval de 30 de secunde."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "Introduceți motivul dezactivării 2FA (până la 120 de caractere)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "Introduceți un nume de utilizator valid și unic, diferit de admin."
+
+msgid "Enter new admin login"
+msgstr "Introduceți noul login de administrator"
+
+msgid "Enter new login URL"
+msgstr "Introduceți noul URL de autentificare"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Introduceți unul dintre codurile dumneavoastră de rezervă. Fiecare cod funcționează o singură dată."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Introduceți unul dintre codurile de rezervă. Dacă nu aveți niciunul, cereți altui administrator să reseteze autentificarea în doi pași a contului dvs."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "Introduceți codul de 6 cifre din e-mail. E-mailul este o metodă mai slabă decât o aplicație de autentificare."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Introduceți codul de 6 cifre din aplicația de autentificare."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Introduceți codul de șase cifre afișat de aplicație și apăsați „Activați 2FA”."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Introduceți parola actuală și, dacă contul dumneavoastră folosește 2FA, un cod actual."
+
+msgid "Erase personal data"
+msgstr "Ștergerea datelor personale"
+
+msgid "Error"
+msgstr "Eroare"
+
+msgid "Event"
+msgstr "Eveniment"
+
+msgid "Event analysis"
+msgstr "Analiza evenimentelor"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Evenimentele sunt sortate, astfel încât să vedeți ce necesită atenție."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Orice bot știe unde este pagina de autentificare."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Fiecare modificare necesită parola actuală și un cod actual (sau un cod de rezervă nefolosit)."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Fiecare dispozitiv al acestui utilizator va cere un cod la următoarea autentificare."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Toate subdomeniile trebuie să funcționeze prin HTTPS. Browserele țin minte acest lucru mult timp."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Fiecare își activează singur 2FA. Unui hoț îi ajunge un singur cont fără ea."
+
+msgid "Existing Free protections"
+msgstr "Protecțiile Free existente"
+
+msgid "Exit full screen"
+msgstr "Ieșire din ecranul complet"
+
+msgid "Expires"
+msgstr "Expiră"
+
+msgid "Explore Cloud"
+msgstr "Vezi opțiunile Cloud"
+
+msgid "Export personal data"
+msgstr "Exportul datelor personale"
+
+msgid "Failed sign-in limit"
+msgstr "Limită autentificări eșuate"
+
+msgid "Fake accounts"
+msgstr "Conturi false"
+
+msgid "Feature"
+msgstr "Funcție"
+
+msgid "File editor off"
+msgstr "Editor de fișiere oprit"
+
+msgid "Filter anonymous REST access"
+msgstr "Filtrați accesul REST anonim"
+
+msgid "Fine"
+msgstr "În regulă"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Mai întâi, menționați înregistrarea adreselor IP în politica de confidențialitate."
+
+msgid "First steps"
+msgstr "Primii pași"
+
+msgid "Flood of traffic"
+msgstr "Val de trafic"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "Pentru utilizatori avansați. Revenirea poate dura luni întregi."
+
+msgid "For shops and sites where people create accounts."
+msgstr "Pentru magazine și site-uri unde oamenii își creează conturi."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "Pe durata abonamentului; după aceea, protecțiile și setările Free rămân."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "Pe durata abonamentului; drepturile PRO achiziționate rămân."
+
+msgid "Forbidden"
+msgstr "Acces interzis"
+
+msgid "Force a password change"
+msgstr "Forțați schimbarea parolei"
+
+msgid "Forget trusted devices"
+msgstr "Uitați dispozitivele de încredere"
+
+msgid "Free"
+msgstr "Gratuit"
+
+msgid "Free and PRO"
+msgstr "Free și PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Free închide cele mai frecvente puncte slabe și este complet de sine stătător. PRO este pentru site-uri care au nevoie de mai mult. Alegeți un rând ca să vedeți diferența."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Free acoperă doar domeniul acestui site. Un link http vechi către un subdomeniu circulă fără criptare."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Free nu înregistrează de unde vin încercările."
+
+msgid "Free edition"
+msgstr "Ediția Free"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Free nu are limită de timp și nu necesită licență. PRO este un modul separat cu abonament; când acesta se încheie, protecțiile și setările Free rămân."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Free este activ la nivelul întregii rețele și are prioritate. Rezolvarea conflictului va dezactiva PRO, fără a elimina setările acestuia."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Free protejează site-ul, dar nu arată câte încercări au fost."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "De atunci înainte vă autentificați cu noul nume. Parola rămâne aceeași."
+
+msgid "Full check: %s."
+msgstr "Verificare completă: %s."
+
+msgid "Full screen"
+msgstr "Ecran complet"
+
+msgid "Get Shield PRO"
+msgstr "Obțineți Shield PRO"
+
+msgid "Go to homepage"
+msgstr "Mergeți la pagina principală"
+
+msgid "Go to login"
+msgstr "Mergeți la autentificare"
+
+msgid "Go to this option"
+msgstr "Mergeți la această opțiune"
+
+msgid "Grace period (days)"
+msgstr "Perioadă de grație (zile)"
+
+msgid "HSTS for subdomains"
+msgstr "HSTS pentru subdomenii"
+
+msgid "HSTS preload directive"
+msgstr "Directiva HSTS preload"
+
+msgid "Help and access"
+msgstr "Ajutor și acces"
+
+msgid "Hidden errors"
+msgstr "Erori ascunse"
+
+msgid "Hidden folder lists"
+msgstr "Liste de foldere ascunse"
+
+msgid "Hidden server"
+msgstr "Server ascuns"
+
+msgid "Hide this offer"
+msgstr "Ascundeți această ofertă"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Ascunde căile implicite de autentificare. Acest lucru nu limitează numărul de încercări de parolă. Păstrați adresa de recuperare."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Ascunde pagina implicită de autentificare de boții simpli. Nu limitează ghicirea parolelor."
+
+msgid "History"
+msgstr "Istoric"
+
+msgid "How to get the Turnstile keys"
+msgstr "Cum obțineți cheile Turnstile"
+
+msgid "I do not have it"
+msgstr "De fapt, nu am"
+
+msgid "I have saved the codes"
+msgstr "Am salvat codurile"
+
+msgid "I have this on"
+msgstr "Am activat deja"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Dacă un utilizator al site-ului cere o copie sau ștergerea datelor sale, folosiți instrumentele WordPress. Ele includ și ce stochează Shield."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Dacă conflictul persistă, dezactivați manual ediția fără prioritate din ecranul Pluginuri."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Dacă nu dvs. ați făcut această modificare, schimbați-vă imediat parola."
+
+msgid "Import %d users from Two-Factor"
+msgstr "Importați utilizatorii din Two-Factor (%d)"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Import din pluginul Two-Factor"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "Au fost importați %1$d din %2$d utilizatori. Utilizatorii își păstrează intrările din aplicația de autentificare și codurile de rezervă."
+
+msgid "Imported from Two-Factor"
+msgstr "Importat din Two-Factor"
+
+msgid "In Free"
+msgstr "În Free"
+
+msgid "In PRO"
+msgstr "În PRO"
+
+msgid "In development"
+msgstr "În dezvoltare"
+
+msgid "In preparation"
+msgstr "În pregătire"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "În managerul de fișiere al furnizorului de găzduire deschideți wp-content/plugins și redenumiți dosarul %1$s. Shield se dezactivează și vă puteți autentifica din nou la %2$s. Apoi restabiliți numele și reactivați Shield."
+
+msgid "Inactive"
+msgstr "Inactiv"
+
+msgid "Included"
+msgstr "Inclus"
+
+msgid "Information"
+msgstr "Informație"
+
+msgid "Installed, not active"
+msgstr "Instalat, dar inactiv"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Integrările care se autentifică cu o parolă de aplicație nu vor mai funcționa."
+
+msgid "Internet: customers and attacks"
+msgstr "Internet: clienți și atacuri"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Cerere nevalidă de rezolvare a conflictului de ediții. Reîncărcați această pagină și încercați din nou."
+
+msgid "Invalid nonce."
+msgstr "Nonce nevalid."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Cod nevalid sau deja folosit. Încercări rămase: %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Valoare nevalidă sau cale de autentificare ocupată. Setarea anterioară a fost păstrată."
+
+msgid "Invitation sent"
+msgstr "Invitație trimisă"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Invitație trimisă. Contul trebuie să configureze și 2FA la următoarea autentificare. Mesajul nu conține nicio cheie și niciun cod QR."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "Nu folosește WordPress.org, așa că vechimea lui nu poate fi verificată aici."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "Nu mai primește remedieri de acolo. Ștergeți-l și alegeți un înlocuitor."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "Așteaptă de %d zi."
+msgstr[1] "Așteaptă de %d zile."
+msgstr[2] "Așteaptă de %d de zile."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "Nu se află în directorul WordPress.org și nu indică altă sursă de actualizări. Întrebați autorul cum veți primi remedierile."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "Este dezactivat, dar fișierele lui sunt încă pe server. Ștergeți-l dacă nu aveți nevoie de el."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "Necesită PHP %s sau o versiune mai nouă. Furnizorul de găzduire poate schimba versiunea."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "Necesită WordPress %s sau mai nou. Actualizați mai întâi WordPress."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "Se autentifică fără cod 2FA. Dacă nu ați fost dumneavoastră, revocați-o în profilul dumneavoastră."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "De obicei funcționează singur, fără să copiați litere sau să alegeți imagini. În Shield, protejează formularul de înregistrare împotriva conturilor false create în masă."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "Ultima versiune este din %s, deci este posibil ca nimeni să nu mai remedieze breșele. Luați în considerare un înlocuitor care este încă dezvoltat."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Păstrați codurile de rezervă într-un loc sigur. Setarea se aplică contului dumneavoastră."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Păstrați-le într-un loc sigur, mai ales dacă ați schimbat adresa de autentificare. Fără ea nu veți găsi pagina de autentificare."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Păstrați acest mesaj într-un loc sigur și nu îl comunicați terților."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Păstrează permisiunile WordPress pentru utilizatorii autentificați. Verificați formularele, magazinul și integrările publice după modificarea acestei setări."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Păstrează timp de 30 de zile adresa IP completă a autentificărilor eșuate și a cererilor refuzate și le afișează în fila Diagnosticare. O adresă IP este o dată personală: descrieți acest lucru în politica de confidențialitate înainte de a activa opțiunea."
+
+msgid "Language"
+msgstr "Limbă"
+
+msgid "Last used"
+msgstr "Ultima utilizare"
+
+msgid "Leaked password detection"
+msgstr "Detectare parole compromise"
+
+msgid "Learn more"
+msgstr "Aflați mai multe"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "Nu activați opțiunea dacă folosiți Jetpack sau aplicația mobilă WordPress."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "Nu activați opțiunea dacă site-ul folosește pagini de autor."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Permite unui utilizator să omită codul pe un dispozitiv pe care l-a ales ca dispozitiv de încredere, pentru cel mult atâtea zile. Dispozitivul nu omite niciodată parola. Utilizatorii își pot elimina dispozitivele, iar un administrator poate elimina toate dispozitivele unui cont."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Vă permite să restaurați site-ul după o defecțiune sau o spargere. Pluginul nu poate detecta dacă există o copie."
+
+msgid "Level 1: Basic Security"
+msgstr "Nivelul 1: Securitate de bază"
+
+msgid "Level 2: Intermediate Security"
+msgstr "Nivelul 2: Securitate intermediară"
+
+msgid "Level 3: Advanced Security"
+msgstr "Nivelul 3: Securitate avansată"
+
+msgid "License"
+msgstr "Licență"
+
+msgid "License activated"
+msgstr "Licență activată"
+
+msgid "License deactivated"
+msgstr "Licență dezactivată"
+
+msgid "Limit failed sign-ins"
+msgstr "Limitează autentificările eșuate"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Limitează câte cereri poate trimite o adresă, de exemplu către pagina de autentificare."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Link pentru o aplicație de mesagerie (adresa de autentificare; nu conține cheie și nici cod QR)"
+
+msgid "List of attacking addresses"
+msgstr "Lista adreselor atacatoare"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Încarcă elementele paginii prin HTTPS și blochează obiectele învechite și înlocuirea adresei de bază a linkurilor."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Protecție locală a WordPress, sub controlul dumneavoastră."
+
+msgid "Local diagnostics"
+msgstr "Diagnostic local"
+
+msgid "Local protection"
+msgstr "Protecție locală"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Protecția locală nu trimite implicit evenimente de securitate către NETSENSAI. Setările, urmărirea modificărilor de nume ale conturilor și notificările închise sunt stocate în WordPress. Când adresa de autentificare sau numele de utilizator al unui administrator se schimbă ori când acesta o cere, WordPress îi trimite datele de autentificare, fără parolă, la adresa de e-mail a contului. PRO păstrează contoare agregate cumulative până la ștergerea explicită a datelor, contoare zilnice pentru până la 120 de zile și ferestre de detectare pseudonimizate pentru până la 10 minute; acestea nu reprezintă dovada că atacurile au fost blocate. Transmisia opțională către Cloud necesită o conexiune explicită și trimite tipul evenimentului, ora, numărul și identificatorii instalării sau ai clientului, fără conținutul cererilor, parole, cookie-uri sau date de card. Coada locală este limitată la 100 de evenimente și la o vechime de 24 de ore, fiind curățată în fiecare oră, când rulează WordPress cron. Jurnalele de găzduire, cheile serverului, retenția pe partea serviciului și copiile de rezervă sunt administrate separat. Operatorul trebuie să adauge furnizorul real al serviciului, scopul și condițiile de retenție înainte de a activa un serviciu real. Dezinstalarea păstrează setările și drepturile, cu excepția cazului în care este selectată ștergerea explicită. Instrumentele de confidențialitate ale WordPress exportă sau elimină preferințele asociate; urmărirea necesară a recuperării accesului este raportată ca reținută."
+
+msgid "Login address"
+msgstr "Adresa de autentificare"
+
+msgid "Login address suffix"
+msgstr "Sufixul adresei de autentificare"
+
+msgid "Looking for updates…"
+msgstr "Se caută actualizări…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Face mai greu vizitatorilor neautentificați să descopere numele de utilizator și ID-urile conturilor prin arhivele autorilor și prin REST API. Nu ascunde numele autorilor publicate intenționat pe site."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Face mai grea falsificarea adresei domeniului dumneavoastră."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Face mai greu de aflat numele de utilizator din paginile de autor."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Le îngreunează munca boților simpli pe care îi recunoaște Cloudflare."
+
+msgid "Manage"
+msgstr "Gestionați"
+
+msgid "Manage 2FA of this user"
+msgstr "Gestionați 2FA pentru acest utilizator"
+
+msgid "Manage my 2FA"
+msgstr "Gestionați 2FA-ul meu"
+
+msgid "Manage two-factor sign-in"
+msgstr "Gestionați autentificarea în doi pași"
+
+msgid "Many registration attempts"
+msgstr "Multe încercări de înregistrare"
+
+msgid "Mark all as read"
+msgstr "Marcați toate ca citite"
+
+msgid "Mark as read"
+msgstr "Marcați ca citit"
+
+msgid "Missing"
+msgstr "Lipsește"
+
+msgid "Monitoring"
+msgstr "Monitorizare"
+
+msgid "Monthly reports"
+msgstr "Rapoarte lunare"
+
+msgid "Monthly security reports"
+msgstr "Rapoarte lunare de securitate"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "Cele mai multe atacuri încep cu ghicirea parolei. Cel mai mult ajută autentificarea în doi pași și limita de încercări eșuate."
+
+msgid "Move to notifications"
+msgstr "Mutați în notificări"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Transferă cheile aplicației de autentificare și codurile de rezervă în Shield (criptate). Nimeni nu trebuie să scaneze un cod QR nou. Datele Two-Factor nu sunt șterse; reluarea importului omite utilizatorii care există deja în Shield."
+
+msgid "My 2FA"
+msgstr "2FA-ul meu"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD: curățarea nu s-a încheiat. Datele au fost păstrate pentru o nouă încercare; verificați baza de date și permisiunile fișierelor."
+
+msgid "NETSENSAI information and contact"
+msgstr "Informații și contact NETSENSAI"
+
+msgid "Need attention"
+msgstr "Necesită atenție"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Netsensai Shield Free și PRO sunt ambele marcate ca active. Poate rula doar o ediție. Rezolvați acest conflict înainte de a comuta între ediții. Nicio setare nu a fost eliminată."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Netsensai Shield Free și PRO nu pot fi active simultan. Dezactivați ediția activă în prezent înainte de a activa această ediție."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Netsensai Shield Free a fost dezactivat pentru a rezolva un conflict de ediții. PRO rămâne activ. Toate setările au fost păstrate."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Netsensai Shield Free nu a fost încărcat pentru a preveni un conflict de ediții. Rezolvați conflictul din ecranul de administrare a pluginurilor."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Netsensai Shield PRO a fost dezactivat pentru a rezolva un conflict de ediții. Free rămâne activ. Toate setările au fost păstrate."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Netsensai Shield nu a putut porni, deoarece instalarea este incompletă. Reinstalați această ediție înainte de a o activa. Nicio setare nu a fost eliminată."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Netsensai Shield necesită o bază de date MySQL sau MariaDB. Această bază de date nu acceptă blocările cu nume (GET_LOCK) pe care Shield le folosește pentru a-și proteja setările, astfel că pluginul nu a fost activat."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Netsensai Shield trimite acest mesaj după fiecare modificare a adresei de autentificare sau a numelui de utilizator."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Netsensai-Shield protejează acest site"
+
+msgid "New"
+msgstr "Nou"
+
+msgid "New administrator username"
+msgstr "Noul nume de utilizator al administratorului"
+
+msgid "New application password"
+msgstr "Parolă nouă de aplicație"
+
+msgid "New backup codes"
+msgstr "Coduri de rezervă noi"
+
+msgid "New backup codes created"
+msgstr "Au fost create coduri de rezervă noi"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "Au fost create coduri de rezervă noi. Codurile anterioare nu mai funcționează."
+
+msgid "New username for the account %s"
+msgstr "Noul nume de utilizator pentru contul %s"
+
+msgid "Next"
+msgstr "Înainte"
+
+msgid "No changes in this step."
+msgstr "Nicio modificare la acest pas."
+
+msgid "No changes to save"
+msgstr "Nicio modificare de salvat"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Nu este disponibilă nicio cheie de criptare, deci 2FA nu poate fi activat. Consultați setările 2FA din Shield."
+
+msgid "No events yet."
+msgstr "Niciun eveniment încă."
+
+msgid "No longer developed"
+msgstr "Nu mai este dezvoltat"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Nu există încă notificări. Acțiunile finalizate și evenimentele de securitate vor apărea aici."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Niciun dispozitiv de încredere. Puteți acorda încredere unui dispozitiv pe ecranul de cod de la autentificare."
+
+msgid "No unsaved changes."
+msgstr "Nicio modificare nesalvată."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Nicio cheie utilizabilă. Definiți NETSENSAI_SHIELD_2FA_KEYS în wp-config.php sau configurați salt-uri WordPress unice; până atunci nimeni nu poate activa 2FA."
+
+msgid "No users found."
+msgstr "Nu au fost găsiți utilizatori."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "Nimeni nu poate configura încă 2FA pe acest site: nu există o cheie de criptare utilizabilă. Consultați setările 2FA."
+
+msgid "Not Found"
+msgstr "Nu a fost găsit"
+
+msgid "Not active"
+msgstr "Inactiv"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Nu este încă activ. Domeniul de aplicare, prețurile și condițiile vor fi confirmate înainte de lansare."
+
+msgid "Not available:"
+msgstr "Indisponibil:"
+
+msgid "Not checked yet"
+msgstr "Neverificat încă"
+
+msgid "Not detected"
+msgstr "Nedetectat"
+
+msgid "Not found."
+msgstr "Nu a fost găsit."
+
+msgid "Not included"
+msgstr "Nu este inclus"
+
+msgid "Not known"
+msgstr "Necunoscute"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Nimic nu este activat încă. Setările de protecție se deschid după activare."
+
+msgid "Nothing works"
+msgstr "Nu funcționează nimic"
+
+msgid "Notification history"
+msgstr "Istoric notificări"
+
+msgid "Notifications"
+msgstr "Notificări"
+
+msgid "Notifications, unread: %d"
+msgstr "Notificări, necitite: %d"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Off"
+msgstr "Oprit"
+
+msgid "Offers"
+msgstr "Oferte"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Pluginurile vechi și abandonate sunt o cale frecventă de pătrundere în site-urile WordPress. Aici vedeți care au nevoie de o actualizare sau de un înlocuitor."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Pluginurile și temele vechi sunt o cale frecventă de a pătrunde într-un site WordPress."
+
+msgid "On"
+msgstr "Pornit"
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Unul dintre câmpurile din fila Protecție are o valoare greșită. Corectați-o acolo și salvați din nou."
+
+msgid "Open"
+msgstr "Deschideți"
+
+msgid "Open 2FA settings"
+msgstr "Deschideți setările 2FA"
+
+msgid "Open Cloudflare"
+msgstr "Deschideți Cloudflare"
+
+msgid "Open Site Health"
+msgstr "Deschideți Sănătate site"
+
+msgid "Open WordPress Site Health"
+msgstr "Deschideți starea site-ului WordPress"
+
+msgid "Open help and access"
+msgstr "Deschide ajutor și acces"
+
+msgid "Open in Plugins"
+msgstr "Deschideți în Pluginuri"
+
+msgid "Open license settings"
+msgstr "Deschideți setările licenței"
+
+msgid "Open plugin control"
+msgstr "Deschideți controlul pluginurilor"
+
+msgid "Open protection settings"
+msgstr "Deschideți setările de protecție"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Deschideți aplicația de autentificare și adăugați un cont scanând acest cod QR."
+
+msgid "Open updates"
+msgstr "Deschideți actualizările"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Deschideți adresa de autentificare, alegeți recuperarea parolei și introduceți numele de utilizator sau adresa de e-mail."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Operațiuni privind autentificarea în doi pași din ultimele 90 de zile. Jurnalul nu conține chei, coduri sau parole."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "PRO opțional și serviciul Cloud planificat"
+
+msgid "Outdated version"
+msgstr "Versiune veche"
+
+msgid "POST required."
+msgstr "Este necesară o cerere POST."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "PRO adaugă"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "PRO are prioritate în această configurație. Rezolvarea conflictului va dezactiva Free, fără a elimina setările acestuia."
+
+msgid "PRO is not active."
+msgstr "PRO nu este activ."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "Perioada de actualizări și suport PRO, numărul de site-uri, retenția datelor serviciului, programul de revizuire, SLA-ul și domeniul intervențiilor necesită confirmare din partea furnizorului. Drepturile achiziționate anterior sunt păstrate."
+
+msgid "Paid IT interventions"
+msgstr "Intervenții IT plătite"
+
+msgid "Password change forced by an administrator"
+msgstr "Schimbare a parolei forțată de un administrator"
+
+msgid "Password guessing"
+msgstr "Ghicirea parolelor"
+
+msgid "Password recovery"
+msgstr "Recuperarea parolei"
+
+msgid "Periodic security review"
+msgstr "Revizuire periodică de securitate"
+
+msgid "Permission denied."
+msgstr "Permisiune refuzată."
+
+msgid "Phone changed"
+msgstr "Telefon schimbat"
+
+msgid "Plan and license"
+msgstr "Pachet și licență"
+
+msgid "Plan comparison"
+msgstr "Compararea pachetelor"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Ofertă planificată. Disponibilitatea serviciului și condițiile trebuie confirmate înainte de achiziție."
+
+msgid "Planned service, not active yet"
+msgstr "Serviciu planificat, nu este încă activ"
+
+msgid "Planned — not an active service"
+msgstr "Planificat — nu este un serviciu activ"
+
+msgid "Please refresh the page and try again."
+msgstr "Reîncărcați pagina și încercați din nou."
+
+msgid "Plugin activation blocked"
+msgstr "Activarea pluginului a fost blocată"
+
+msgid "Plugin control"
+msgstr "Controlul pluginurilor"
+
+msgid "Plugin unavailable"
+msgstr "Plugin indisponibil"
+
+msgid "Plugins"
+msgstr "Pluginuri"
+
+msgid "Plugins need attention"
+msgstr "Unele pluginuri necesită atenție"
+
+msgid "Plugins up to date"
+msgstr "Pluginuri la zi"
+
+msgid "Policy"
+msgstr "Politică"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "Pregătiți ambele chei și menționați Turnstile în politica de confidențialitate."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Pregătește domeniul pentru lista HTTPS integrată în browsere."
+
+msgid "Preparing your key…"
+msgstr "Se pregătește cheia…"
+
+msgid "Presentation"
+msgstr "Prezentare"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "Păstrează politica Free anterioară, cu includeSubDomains și preload. Dezactivați-o abia după verificarea configurației HTTPS moștenite; browserele pot reține o politică anterioară."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "Blochează autentificarea cu parolele de aplicație WordPress. Integrările care le folosesc vor avea nevoie de o altă metodă acceptată."
+
+msgid "Previous login address"
+msgstr "Adresa de autentificare anterioară"
+
+msgid "Previous username"
+msgstr "Numele de utilizator anterior"
+
+msgid "Price"
+msgstr "Preț"
+
+msgid "Print"
+msgstr "Imprimați"
+
+msgid "Priority support"
+msgstr "Asistență prioritară"
+
+msgid "Protect Usernames"
+msgstr "Protejați numele de utilizator"
+
+msgid "Protect author usernames"
+msgstr "Protejați numele de utilizator ale autorilor"
+
+msgid "Protect registration from bots"
+msgstr "Protejează înregistrarea împotriva roboților"
+
+msgid "Protect signing in"
+msgstr "Protejați autentificarea"
+
+msgid "Protection"
+msgstr "Protecție"
+
+msgid "Protection map"
+msgstr "Harta protecției"
+
+msgid "Protection setting changed"
+msgstr "Setare de protecție modificată"
+
+msgid "Protection settings"
+msgstr "Setările de protecție"
+
+msgid "Protection settings saved"
+msgstr "Setările de protecție au fost salvate"
+
+msgid "Protection turned off"
+msgstr "Protecție dezactivată"
+
+msgid "QR code for the authenticator app"
+msgstr "Cod QR pentru aplicația de autentificare"
+
+msgid "Questions?"
+msgstr "Aveți întrebări?"
+
+msgid "REST API filter"
+msgstr "Filtru REST API"
+
+msgid "Rate the plugin"
+msgstr "Evaluați pluginul"
+
+msgid "Read"
+msgstr "Citit"
+
+msgid "Reason"
+msgstr "Motiv"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Motiv (opțional, vizibil în istoric)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Motiv (obligatoriu, vizibil în istoric)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Recunoaște autentificările cu o parolă cunoscută din scurgeri de date. Doar detectează; blocarea o face o regulă pe care o adăugați dumneavoastră."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Recomandat dacă este posibil ca acest cont să fi fost preluat: oricine cunoaște parola ar putea configura primul 2FA. Parola actuală nu mai funcționează, iar utilizatorul primește un link de resetare prin e-mail."
+
+msgid "Recommended plan"
+msgstr "Pachet recomandat"
+
+msgid "Record attacking addresses"
+msgstr "Înregistrează adresele atacatoare"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "Înregistrarea adreselor atacatoare, când este pornită, păstrează timp de 30 de zile adresa IP completă (IPv6 ca rețea /64), tipul evenimentului, numărul de evenimente și ora primului și a ultimului, pentru a recunoaște și opri atacurile asupra acestui site. Numele de utilizator și conținutul cererilor nu sunt păstrate, iar lista nu este trimisă nicăieri. Un administrator o poate șterge oricând."
+
+msgid "Recover password"
+msgstr "Recuperați parola"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "Respinge cererile anonime către interfața WordPress, de exemplu cele care adună nume de utilizator."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Respinge cererile care seamănă cu atacuri cunoscute asupra site-urilor."
+
+msgid "Registration"
+msgstr "Înregistrare"
+
+msgid "Registration and files"
+msgstr "Înregistrare și fișiere"
+
+msgid "Registration protection"
+msgstr "Protecția înregistrărilor"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "Protecția înregistrărilor permite acum fiecărei adrese o singură încercare pentru o vreme. Verificați încercările în Diagnostic."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "Protecția înregistrărilor, când este activată, păstrează timp de 30 de zile un scurt istoric al încercărilor de înregistrare blocate: ora, o adresă IP mascată și doar domeniul adresei de e-mail. Limitele de încercări sunt stocate până la 24 de ore sub formă de hash-uri cu cheie (HMAC), niciodată ca adrese în clar. Dacă verificarea opțională Cloudflare Turnstile este activată, formularul de înregistrare încarcă un script de la Cloudflare, iar rezultatul verificării și adresa IP a vizitatorului sunt trimise la Cloudflare pentru validare."
+
+msgid "Remove"
+msgstr "Eliminați"
+
+msgid "Remove all trusted devices"
+msgstr "Eliminați toate dispozitivele de încredere"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "Eliminați 2FA și cerința aferentă și încheiați sesiunile utilizatorului. Folosiți această opțiune doar când este justificat: contul va fi atunci protejat doar prin parolă."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "Eliminarea tuturor datelor la dezinstalare rămâne dezactivată."
+
+msgid "Renamed admin account"
+msgstr "Cont admin redenumit"
+
+msgid "Request limit"
+msgstr "Limită de cereri"
+
+msgid "Require 2FA"
+msgstr "Solicitați 2FA"
+
+msgid "Require 2FA for roles"
+msgstr "Solicitați 2FA pentru roluri"
+
+msgid "Require and send invitation"
+msgstr "Solicitați și trimiteți invitația"
+
+msgid "Require setup at next sign-in"
+msgstr "Solicitați configurarea la următoarea autentificare"
+
+msgid "Required on %1$s by %2$s"
+msgstr "Solicitat din %1$s de %2$s"
+
+msgid "Requirement"
+msgstr "Cerință"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Necesită HTTPS valid pentru domeniu și pentru toate subdomeniile. Acest lucru configurează doar antetul; nu trimite și nu confirmă includerea într-o listă preload a browserelor."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "Solicitarea 2FA pentru roluri întregi, cu o perioadă de grație, este disponibilă în Shield PRO. În fiecare ediție, puteți solicita 2FA pentru un singur cont din fila Utilizatori."
+
+msgid "Reset 2FA"
+msgstr "Resetați 2FA"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Operațiile de resetare și dezactivare rămase în această oră: %1$d din %2$d."
+
+msgid "Resume the animation"
+msgstr "Reluați animația"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Păstrați HSTS-ul vechi din Free"
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Save 2FA policy"
+msgstr "Salvați politica 2FA"
+
+msgid "Save and continue"
+msgstr "Salvați și continuați"
+
+msgid "Save settings"
+msgstr "Salvați setările"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Salvați aceste setări ca administrator autorizat."
+
+msgid "Save to a file"
+msgstr "Salvează într-un fișier"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Salvați codurile de rezervă: sunt afișate o singură dată."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "Salvarea politicii necesită parola actuală și un cod actual, dacă contul dumneavoastră folosește 2FA."
+
+msgid "Saving…"
+msgstr "Se salvează…"
+
+msgid "Scope and price require confirmation"
+msgstr "Domeniul și prețul necesită confirmare"
+
+msgid "Search users"
+msgstr "Căutați utilizatori"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "Căutați „Netsensai Shield” în e-mailul dvs. Cel mai recent mesaj conține adresa de autentificare și numele de utilizator actuale."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Secretele sunt criptate cu o cheie derivată din salt-urile WordPress. Modificarea salt-urilor va face inutilizabilă orice configurare a aplicației de autentificare (utilizatorii se vor autentifica atunci cu coduri de rezervă și vor configura din nou 2FA). Adăugați NETSENSAI_SHIELD_2FA_KEYS în wp-config.php (wp shield 2fa keygen), apoi rulați wp shield 2fa rekey."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "Pe acest site, secretele nu pot fi criptate. Consultați setările 2FA."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "Pe acest site, secretele nu pot fi criptate: definiți NETSENSAI_SHIELD_2FA_KEYS în wp-config.php (wp shield 2fa keygen) sau configurați salt-uri WordPress unice."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Secretele folosesc o cheie derivată din salt-urile WordPress. Adăugați o cheie dedicată în wp-config.php (consultați setările 2FA Shield)."
+
+msgid "Security"
+msgstr "Securitate"
+
+msgid "Security Options"
+msgstr "Opțiuni de securitate"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Evenimentele de securitate de pe site-urile dumneavoastră ajung într-un singur sistem de monitorizare."
+
+msgid "Security headers"
+msgstr "Antete de securitate"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Antetele de securitate împiedică alte site-uri să afișeze paginile dvs. într-un cadru (clickjacking), împiedică browserele să ghicească tipurile de fișiere și limitează datele trimise către alte site-uri. Pe paginile HTTPS activează și un HSTS de bază, doar pentru domeniul curent. Singure, nu blochează atacurile XSS (cross-site scripting)."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Consultați prețurile actuale în magazinul Netsensai"
+
+msgid "See how it works"
+msgstr "Vedeți cum funcționează"
+
+msgid "Select recommended"
+msgstr "Selectați recomandările"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Alerte selectate, analizate de un specialist"
+
+msgid "Send a code by email"
+msgstr "Trimiteți un cod prin e-mail"
+
+msgid "Send the invitation again"
+msgstr "Trimiteți din nou invitația"
+
+msgid "Send to my e-mail"
+msgstr "Trimite la e-mailul meu"
+
+msgid "Sending…"
+msgstr "Se trimite…"
+
+msgid "Separate quote"
+msgstr "Ofertă separată"
+
+msgid "Server and browser"
+msgstr "Server și browser"
+
+msgid "Service connection consent"
+msgstr "Consimțământ pentru conectarea la serviciu"
+
+msgid "Set rules for the server and the browser"
+msgstr "Stabiliți reguli pentru server și browser"
+
+msgid "Set up 2FA"
+msgstr "Configurați 2FA"
+
+msgid "Settings"
+msgstr "Setări"
+
+msgid "Settings and personal data"
+msgstr "Setări și date personale"
+
+msgid "Settings saved."
+msgstr "Setările au fost salvate."
+
+msgid "Setup could not be saved. Try again."
+msgstr "Configurarea nu a putut fi salvată. Încercați din nou."
+
+msgid "Setup could not be started. Try again."
+msgstr "Configurarea nu a putut porni. Încercați din nou."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "Configurarea este acum necesară pentru acest cont. Utilizatorul trebuie să configureze 2FA la următoarea autentificare."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "Configurarea este necesară pentru acest cont, dar e-mailul cu invitația nu a putut fi trimis. Copiați linkul și trimiteți-l singur."
+
+msgid "Setup required"
+msgstr "Configurare necesară"
+
+msgid "Shield 2FA"
+msgstr "2FA Shield"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "Shield 2FA continuă să funcționeze, dar jurnalul său de securitate nu a putut fi actualizat, astfel că operațiunile administratorului sunt înregistrate fără utilizatorul care le execută. Actualizarea este reîncercată în fiecare oră; verificați permisiunile bazei de date."
+
+msgid "Shield 2FA sections"
+msgstr "Secțiunile Shield 2FA"
+
+msgid "Shield 2FA settings"
+msgstr "Setările 2FA Shield"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Tabelele 2FA Shield nu sunt disponibile"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Shield PRO nu este activ. Conturile cu 2FA continuă să folosească 2FA la autentificare. Cerințele pentru roluri și modificările de politică revin după activarea licenței."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Shield PRO are acum licență pe acest site."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Shield îl trimite și singur după fiecare modificare a adresei de autentificare sau a numelui de utilizator. Nu conține niciodată parola."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Shield este creat de NETSENSAI. Pe site-ul nostru găsiți informații despre modul și datele noastre de contact."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Shield funcționează doar pe acest site. O autentificare pe alt site din rețea omite aici codul 2FA, deoarece sesiunea este comună. Activați Shield pentru întreaga rețea."
+
+msgid "Shield sections"
+msgstr "Secțiunile Shield"
+
+msgid "Show less"
+msgstr "Afișați mai puțin"
+
+msgid "Show more"
+msgstr "Afișați mai mult"
+
+msgid "Show plugins"
+msgstr "Afișați pluginurile"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Arată de unde vin încercările. Nu blochează nimic."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Autentificați-vă cu numele de utilizator și parola. Veți fi dus direct la pagina de configurare, unde se afișează propriul cod QR. Scanați-l cu o aplicație de autentificare, de exemplu Microsoft Authenticator, Google Authenticator sau 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Datele de autentificare au fost trimise"
+
+msgid "Sign-in details were not sent"
+msgstr "Datele de autentificare nu au fost trimise"
+
+msgid "Sign-in without Shield"
+msgstr "Autentificare fără Shield"
+
+msgid "Signing in"
+msgstr "Autentificare"
+
+msgid "Skip to the map"
+msgstr "Treceți direct la hartă"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Cine preia controlul unui cont nu poate modifica din tabloul de bord codul pluginurilor și al temelor."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Cineva care a preluat un cont își adaugă propriul cod din tabloul de bord."
+
+msgid "Start with the license"
+msgstr "Începeți cu licența"
+
+msgid "Status"
+msgstr "Stare"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "Starea este citită fără a deschide nicio cheie. Shield nu afișează niciodată cheia sau codul QR al altcuiva: fiecare utilizator își configurează propriul cod."
+
+msgid "Stop fake accounts"
+msgstr "Opriți conturile false"
+
+msgid "Stop the animation"
+msgstr "Opriți animația"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Oprește boții care creează conturi false în masă."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Oprește valurile de trafic înainte să ajungă la server. Funcționează când traficul trece prin Cloudflare."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Oprește ghicirea parolelor: după mai multe greșeli la rând, adresa este blocată 15 minute."
+
+msgid "Subscriber"
+msgstr "Abonat"
+
+msgid "Success"
+msgstr "Succes"
+
+msgid "Supported PHP"
+msgstr "Versiune PHP cu suport"
+
+msgid "Switch to the new phone"
+msgstr "Treceți la noul telefon"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Îi spune browserului ce să refuze, de exemplu afișarea site-ului dumneavoastră într-o pagină străină."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "Serviciul DNS nu a dat un răspuns clar. Încearcă mai târziu."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "Fila Diagnostic arată adresele și numărul de încercări. Opțiunea înregistrează; nu blochează."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "Codul QR este creat în browserul dumneavoastră. Cheia nu este trimisă niciunui serviciu extern."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "Pluginul Two-Factor este activ și continuă să gestioneze autentificarea. Un administrator poate importa setările acestuia în Shield și apoi îl poate dezactiva."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "Pluginul Two-Factor este activ și continuă să gestioneze autentificarea. Importați datele acestuia în setările 2FA Shield, apoi dezactivați-l."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "Pluginul Two-Factor este activ, deci Shield nu cere nimănui un cod. %d cont cu 2FA în Shield se autentifică acum doar cu parola, dacă nu este configurat și în Two-Factor. Dezactivați unul dintre cele două pluginuri."
+msgstr[1] "Pluginul Two-Factor este activ, deci Shield nu cere nimănui un cod. %d conturi cu 2FA în Shield se autentifică acum doar cu parola, dacă nu sunt configurate și în Two-Factor. Dezactivați unul dintre cele două pluginuri."
+msgstr[2] "Pluginul Two-Factor este activ, deci Shield nu cere nimănui un cod. %d de conturi cu 2FA în Shield se autentifică acum doar cu parola, dacă nu sunt configurate și în Two-Factor. Dezactivați unul dintre cele două pluginuri."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "Parola contului nu funcționează niciodată singură prin XML-RPC sau REST pentru utilizatorii cu 2FA."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Contul de administrator nu a putut fi verificat. Niciun cont nu a fost modificat."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "Cererea anonimă este respinsă. Utilizatorii autentificați lucrează ca înainte."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "Browserul schimbă http în HTTPS și refuză obiectele învechite și adresa înlocuită."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "Browserul se conectează doar prin HTTPS, inclusiv la subdomenii."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "Browserul nu afișează site-ul dumneavoastră într-o pagină străină."
+
+msgid "The check is finished."
+msgstr "Verificarea s-a încheiat."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "Verificarea trimite doar numele domeniului tău către serviciul DNS public Cloudflare."
+
+msgid "The code could not be prepared. Try again."
+msgstr "Codul nu a putut fi pregătit. Încercați din nou."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "Codul nu corespunde. Verificați ora de pe telefon și introduceți codul actual."
+
+msgid "The current password is not correct."
+msgstr "Parola actuală nu este corectă."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "Adresa personalizată de autentificare necesită structura legăturilor permanente (permalinks). Până când acestea sunt configurate, autentificarea standard WordPress rămâne disponibilă."
+
+msgid "The daily check is off."
+msgstr "Verificarea zilnică este dezactivată."
+
+msgid "The daily check is on."
+msgstr "Verificarea zilnică este activată."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "Baza de date a acestui site nu permite schimbarea în siguranță a numelui de utilizator. Niciun cont nu a fost modificat."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "Numele de utilizator implicit „admin” este o țintă principală pentru atacatori. Modificarea sa le face mult mai greu atacatorilor să exploateze datele de autentificare obișnuite. Lăsarea activ a numelui implicit admin crește vulnerabilitatea la atacuri brute force."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "Dispozitivul a fost eliminat. La următoarea autentificare va fi nevoie de un cod."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "Adresa de e-mail a contului dumneavoastră a fost modificată, așa că codurile de autentificare nu mai sunt trimise prin e-mail. Folosiți aplicația de autentificare sau un cod de rezervă.\n\nDacă nu dumneavoastră ați făcut această modificare, contactați acum administratorul site-ului."
+
+msgid "The e-mail address was not changed."
+msgstr "Adresa de e-mail nu a fost modificată."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "Editorul din tabloul de bord este oprit, deci codul nu poate fi modificat de acolo."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "E-mailul nu a putut fi trimis. Folosiți aplicația de autentificare sau un cod de rezervă."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "Protecția existentă continuă să funcționeze. Modificările vor fi posibile după activare."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "Interfața este închisă, așa că încercările se încheie cu un refuz."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "Licența deschide setările PRO și actualizările. Găsiți cheia în mesajul trimis după achiziție."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "Serverul de e-mail a refuzat mesajul. Verifică dacă adresa expeditorului din setările de e-mail ale site-ului aparține căsuței tale poștale."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "Serverul de e-mail a refuzat autentificarea. Verifică numele de utilizator și parola în setările de e-mail ale site-ului."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "Harta arată setările, nu rezultatul unui test. Punctele în mișcare sunt exemple, nu traficul dumneavoastră."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "Mesajul va ajunge la %s, adresa contului dvs."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "Mesajul este în drum spre %s. Dacă nu ajunge în câteva minute, verificați dosarul de spam."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "Numele admin există, așa că mai rămâne de ghicit doar parola."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "Noul telefon este activ, iar cel vechi nu mai funcționează. Dispozitivele de încredere și celelalte sesiuni au fost încheiate. Salvați acum noile coduri de rezervă — sunt afișate o singură dată."
+
+msgid "The new rules for user roles now apply."
+msgstr "Noile reguli pentru rolurile utilizatorilor se aplică acum."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "Adresa veche răspunde cu 404, iar dumneavoastră intrați prin adresa proprie. Opțiunea ascunde pagina; nu limitează ghicirea parolelor."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "Operația nu a putut fi confirmată. Reîncărcați pagina și încercați din nou."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Parola acestui cont a fost schimbată cu una aleatorie, iar utilizatorul a primit prin e-mail un link de resetare."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Parola acestui cont a fost schimbată cu una aleatorie, dar linkul de resetare nu a putut fi trimis. Folosiți opțiunea „Trimiteți linkul de resetare a parolei” de pe ecranul Utilizatori."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "Schimbarea telefonului a fost anulată. Aplicația dumneavoastră actuală continuă să funcționeze."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "Preferința nu a putut fi salvată. Încercați din nou."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "Aplicația anterioară și codurile de rezervă nu mai funcționează."
+
+msgid "The previous backup codes no longer work."
+msgstr "Codurile de rezervă anterioare nu mai funcționează."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "Cererea nu a reușit. Reîncărcați pagina și încercați din nou."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "Al doilea pas al autentificării nu a putut fi pornit. Încercați din nou."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "Serverul refuză să afișeze lista. Un fișier a cărui adresă exactă este cunoscută poate fi deschis în continuare."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Formularul de autentificare a expirat. Autentificați-vă din nou."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "Site-ul nu se poate conecta la serverul de e-mail. Verifică adresa, portul și criptarea în setările de e-mail ale site-ului."
+
+msgid "The username could not be changed. Please retry."
+msgstr "Numele de utilizator nu a putut fi schimbat. Încercați din nou."
+
+msgid "The very first visit may still start with http."
+msgstr "Prima vizită poate începe totuși prin http."
+
+msgid "The way around is closed too."
+msgstr "Și calea ocolitoare este închisă."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Sesiunile și dispozitivele lor de încredere vor fi încheiate, iar cheia lor de aplicație va fi eliminată. La următoarea autentificare trebuie să configureze din nou 2FA."
+
+msgid "There has been no full check yet."
+msgstr "Nu s-a făcut încă nicio verificare completă."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "Nu există niciun cont numit admin. Atacatorul trebuie să ghicească și numele."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "Aceste opțiuni nu schimbă aspectul site-ului, dar unele cer o verificare după salvare."
+
+msgid "This account already has 2FA."
+msgstr "Acest cont are deja 2FA."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Acest cont nu are 2FA și nicio cerință de dezactivat."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Acest cont nu are 2FA activ de resetat."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Acest cont folosește autentificarea în doi pași. Autentificați-vă prin pagina de autentificare sau folosiți o parolă de aplicație pentru integrări."
+
+msgid "This device is no longer on the list."
+msgstr "Acest dispozitiv nu mai figurează în listă."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Acest mesaj nu conține nicio cheie, cod sau cod QR. Nimeni, inclusiv administratorii, nu poate vedea cheia dumneavoastră."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Acest mesaj a fost generat de Netsensai Shield la cererea administratorului site-ului."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Această pagină nu rulează o scanare externă de securitate. Eficiența antetelor, regulile Apache și apartenența la lista preload nu sunt verificate aici."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Această pagină este protejată de NETSENSAI Shield."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Acest pas al autentificării a expirat. Autentificați-vă din nou."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Această autentificare a fost deja finalizată sau a expirat. Autentificați-vă din nou."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Acest site nu are o configurare de e-mail funcțională. În Module > Adaugă modul caută „SMTP”, instalează un astfel de modul și introdu datele căsuței tale poștale."
+
+msgid "This site no longer uses the license."
+msgstr "Acest site nu mai folosește licența."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Acest pas se deschide după activarea licenței. Protecția care funcționează deja rămâne activă."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Acest nume de utilizator este deja folosit. Niciun cont nu a fost modificat."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "Rolul acestui utilizator necesită 2FA, astfel că configurarea va fi solicitată din nou după perioada de grație."
+
+msgid "Threat notifications"
+msgstr "Notificări privind amenințările"
+
+msgid "To replace: %d"
+msgstr "De înlocuit: %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "Prea multe încercări pentru această autentificare. Autentificați-vă din nou."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "Prea multe modificări de acest fel în ultima oră. Încercați mai târziu."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "Se verifică prea multe coduri în același timp. Așteptați puțin și încercați din nou."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "Au fost trimise prea multe coduri. Așteptați câteva minute sau folosiți o altă metodă."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "Prea multe coduri greșite (%1$d). Autentificarea este blocată. Încercați din nou peste %2$s."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "Prea multe încercări de autentificare eșuate. Așteptați 15 minute și încercați din nou."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "Prea multe încercări incorecte. Așteptați câteva minute și încercați din nou."
+
+msgid "Traffic through Cloudflare"
+msgstr "Trafic prin Cloudflare"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Acordați încredere acestui dispozitiv timp de %d zi"
+msgstr[1] "Acordați încredere acestui dispozitiv timp de %d zile"
+msgstr[2] "Acordați încredere acestui dispozitiv timp de %d de zile"
+
+msgid "Trust this device for 30 days"
+msgstr "Acordați încredere acestui dispozitiv timp de 30 de zile"
+
+msgid "Trusted devices"
+msgstr "Dispozitive de încredere"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Dispozitive de încredere (zile; 0 = dezactivat)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Dispozitivele de încredere necesită HTTPS, astfel că sunt dezactivate deocamdată pe acest site."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "Dispozitivele de încredere ale acestui cont au fost eliminate. La următoarea autentificare va fi nevoie de un cod."
+
+msgid "Trusted devices removed"
+msgstr "Dispozitive de încredere eliminate"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Dispozitive de încredere eliminate de un administrator"
+
+msgid "Trusted devices were forgotten."
+msgstr "Dispozitivele de încredere au fost uitate."
+
+msgid "Trusted since"
+msgstr "De încredere din"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel sau Authenticated Origin Pulls. Nimeni nu ocolește Cloudflare conectându-se direct la server."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Activează-l în Cloudflare, la secțiunea DNS, apoi adaugă înregistrarea DS la firma de la care ai cumpărat domeniul."
+
+msgid "Turn off 2FA"
+msgstr "Dezactivați 2FA"
+
+msgid "Turn off email codes"
+msgstr "Dezactivați codurile prin e-mail"
+
+msgid "Turn off two-factor sign-in"
+msgstr "Dezactivați autentificarea în doi pași"
+
+msgid "Turn on email codes"
+msgstr "Activați codurile prin e-mail"
+
+msgid "Turn on two-factor sign-in"
+msgstr "Activați autentificarea în doi pași"
+
+msgid "Turned off"
+msgstr "Dezactivate"
+
+msgid "Turned off by the user"
+msgstr "Dezactivat de utilizator"
+
+msgid "Turned off: %s."
+msgstr "Dezactivat: %s."
+
+msgid "Turned on"
+msgstr "Activat"
+
+msgid "Turned on: %s."
+msgstr "Activat: %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "Pentru a dezactiva această opțiune este nevoie de parolă. Faceți acest lucru în fila Protecție."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Turnstile verifică cine trimite formularul. Boții sunt opriți, omul trece."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Turnstile este un instrument Cloudflare gratuit care verifică dacă un formular este trimis de un om sau de un bot."
+
+msgid "Turnstile secret key"
+msgstr "Cheie secretă Turnstile"
+
+msgid "Turnstile site key"
+msgstr "Cheie site Turnstile"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "Pentru acest cont trebuie configurată autentificarea în doi pași, dar configurarea nu poate porni: acest site nu are o cheie de criptare utilizabilă. Un administrator trebuie să definească NETSENSAI_SHIELD_2FA_KEYS în wp-config.php."
+
+msgid "Two-factor setup is required for this account."
+msgstr "Acest cont necesită configurarea autentificării în doi pași."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "Pentru acest cont este necesară configurarea autentificării în doi pași. Autentificați-vă prin pagina de autentificare pentru a o configura."
+
+msgid "Two-factor sign-in"
+msgstr "Autentificare în doi pași"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "Autentificare în doi pași (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "Autentificare în doi pași (2FA): tabelul utilizatorilor, invitații, dispozitive de încredere"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "Autentificare în doi pași (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "Autentificarea în doi pași cere, după parolă, un cod de pe telefon. Funcționează cu Google Authenticator, Microsoft Authenticator, Authy, 1Password și alte aplicații TOTP."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "Autentificarea în doi pași cere, după parolă, un cod de pe telefon. Funcționează cu Microsoft Authenticator, Google Authenticator, 2FAS și alte aplicații TOTP."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "Autentificarea în doi pași este deja activată pentru acest cont."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "Autentificarea în doi pași este dezactivată pentru contul dumneavoastră."
+
+msgid "Two-factor sign-in is on."
+msgstr "Autentificarea în doi pași este activată."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "Autentificarea în doi pași este activată. Salvați acum codurile de rezervă — sunt afișate o singură dată."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "Autentificarea în doi pași este obligatorie pentru contul dumneavoastră. Folosiți „Schimbați telefonul” sau cereți unui administrator să o reseteze."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "Setările de autentificare în doi pași au fost păstrate, pentru ca acest cont să rămână protejat. Utilizatorul sau un administrator le poate dezactiva."
+
+msgid "Two-factor sign-in turned off"
+msgstr "Autentificarea în doi pași a fost dezactivată"
+
+msgid "Two-factor sign-in turned on"
+msgstr "Autentificarea în doi pași a fost activată"
+
+msgid "Two-factor sign-in was reset"
+msgstr "Autentificarea în doi pași a fost resetată"
+
+msgid "Two-step sign-in"
+msgstr "Autentificare în doi pași"
+
+msgid "Unknown device"
+msgstr "Dispozitiv necunoscut"
+
+msgid "Unknown language choice."
+msgstr "Opțiune de limbă necunoscută."
+
+msgid "Unknown update source"
+msgstr "Sursă necunoscută"
+
+msgid "Unread: %d"
+msgstr "Necitite: %d"
+
+msgid "Up to date."
+msgstr "Actualizat."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "Actualizat. Ultima versiune este din %s."
+
+msgid "Update available"
+msgstr "Actualizare disponibilă"
+
+msgid "Update waiting"
+msgstr "Actualizare în așteptare"
+
+msgid "Updates"
+msgstr "Actualizări"
+
+msgid "Updates close known holes."
+msgstr "Actualizările închid breșe cunoscute."
+
+msgid "Updates from its author"
+msgstr "Actualizat de autor"
+
+msgid "Updates waiting: %d"
+msgstr "Actualizări: %d"
+
+msgid "Usage rights"
+msgstr "Drepturi de utilizare"
+
+msgid "Use a backup code"
+msgstr "Folosiți un cod de rezervă"
+
+msgid "Use a code sent by email"
+msgstr "Folosiți un cod trimis prin e-mail"
+
+msgid "Use the authenticator app"
+msgstr "Folosiți aplicația de autentificare"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Folosiți datele de mai jos la următoarea autentificare. Cele anterioare nu mai funcționează."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Util când clienții își pot crea conturi pe site sau în magazin. Dacă nu, săriți peste acest pas."
+
+msgid "User"
+msgstr "Utilizator"
+
+msgid "Username"
+msgstr "Nume de utilizator"
+
+msgid "Users"
+msgstr "Utilizatori"
+
+msgid "Verify"
+msgstr "Verificați"
+
+msgid "Version %s is available."
+msgstr "Este disponibilă versiunea %s."
+
+msgid "View plans"
+msgstr "Vedeți pachetele"
+
+msgid "Visible"
+msgstr "Vizibile"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Vizitatorii nu pot răsfoi folderele de pe server."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Vizitatorii se conectează la Cloudflare, iar la serverul dumneavoastră se conectează doar Cloudflare."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Vizitatorii nu văd mesajele tehnice ale serverului."
+
+msgid "WAF firewall"
+msgstr "Firewall WAF"
+
+msgid "Warning"
+msgstr "Avertisment"
+
+msgid "Warning:"
+msgstr "Avertisment:"
+
+msgid "Wazuh monitoring"
+msgstr "Monitorizare Wazuh"
+
+msgid "Website"
+msgstr "Site"
+
+msgid "Website address"
+msgstr "Adresa site-ului"
+
+msgid "What does PRO add?"
+msgstr "Ce adaugă PRO?"
+
+msgid "When"
+msgstr "Când"
+
+msgid "When bots still fill in the registration form."
+msgstr "Când boții completează în continuare formularul de înregistrare."
+
+msgid "When older content still uses http addresses."
+msgstr "Când conținutul mai vechi folosește încă adrese http."
+
+msgid "When several people work on the site."
+msgstr "Când mai multe persoane lucrează la site."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "Când domeniul este pe lista browserelor, chiar și prima vizită este criptată. Opțiunea pregătește domeniul; înscrierea pe listă o faceți dumneavoastră."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "Când aveți și subdomenii, de exemplu un magazin."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "Când ștergeți modulul, setările lui rămân în WordPress. După o nouă instalare, totul funcționează ca înainte."
+
+msgid "When you want to know where the attempts come from."
+msgstr "Când vreți să știți de unde vin încercările."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "Când vreți să vedeți dacă atacurile cresc."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Arată dacă această versiune PHP mai primește corecții de securitate. Versiunea se poate schimba la furnizorul de găzduire."
+
+msgid "Will be saved:"
+msgstr "Se va salva:"
+
+msgid "With this option"
+msgstr "Cu această opțiune"
+
+msgid "Withdrawn"
+msgstr "Retras"
+
+msgid "Without this option"
+msgstr "Fără această opțiune"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "WordPress nu a putut trimite mesajul. Salvează datele într-un fișier."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "WordPress are interfețe de care multe site-uri nu au nevoie. Lăsați active doar cele pe care le folosiți."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "WordPress nu a căutat încă actualizări."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "Ultima căutare de actualizări făcută de WordPress: %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "WordPress ar trebui să caute actualizări de două ori pe zi, dar nu a mai făcut acest lucru de peste 3 zile. Este posibil ca sarcinile programate să nu funcționeze."
+
+msgid "WordPress up to date"
+msgstr "WordPress la zi"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "WordPress.org a închis acest plugin din cauza unei probleme de securitate."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "WordPress.org a închis acest plugin la %s din cauza unei probleme de securitate."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "WordPress.org a închis acest plugin la %s."
+
+msgid "WordPress.org closed this plugin."
+msgstr "WordPress.org a închis acest plugin."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "WordPress.org nu a răspuns la toate întrebările. Rezultatele anterioare se păstrează. Încercați din nou mai târziu."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "WordPress.org are un alt plugin cu același nume de folder: %s. O actualizare l-ar înlocui pe al dumneavoastră cu acela. Redenumiți folderul pluginului dumneavoastră sau întrebați autorul acestuia."
+
+msgid "Works with Cloudflare"
+msgstr "Funcționează cu Cloudflare"
+
+msgid "Worth turning on"
+msgstr "Merită activat"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Notați noua adresă înainte să ieșiți din tabloul de bord. Cea veche nu va mai funcționa."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Scrie o regulă Apache acolo unde este acceptată. Serverul trebuie să permită suprascrierile .htaccess; verificați răspunsul separat."
+
+msgid "XML-RPC blocked"
+msgstr "XML-RPC blocat"
+
+msgid "You already have in Free"
+msgstr "Aveți deja în Free"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "Nu aveți permisiunea de a gestiona autentificarea în doi pași pentru acest utilizator."
+
+msgid "You are not allowed to perform this action."
+msgstr "Nu aveți permisiunea de a efectua această acțiune."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Ai deschis această pagină prin Access. Verifică separat dacă acoperă și wp-login.php."
+
+msgid "You cannot sign in?"
+msgstr "Nu vă puteți autentifica?"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "Alegeți rolurile care trebuie să folosească 2FA și le dați oamenilor timp să o configureze."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "Nu aveți telefonul cu codurile de autentificare"
+
+msgid "You do not remember the login address"
+msgstr "Nu vă amintiți adresa de autentificare"
+
+msgid "You do not remember the password"
+msgstr "Nu vă amintiți parola"
+
+msgid "You have signed in. You can continue your work."
+msgstr "V-ați autentificat. Puteți continua activitatea."
+
+msgid "You have unsaved changes."
+msgstr "Aveți modificări nesalvate."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "Aveți modificări nesalvate. Schimbați limba și le renunțați?"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "Aflați despre o amenințare fără a deschide panoul."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Trebuie să fiți autentificat pentru a accesa acest punct final."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "Aveți nevoie de un cont Cloudflare gratuit și de două chei. Site-ul nu trebuie neapărat să treacă prin Cloudflare. Turnstile trimite date despre vizitatori către Cloudflare, așa că menționați-l în politica de confidențialitate."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "Vedeți că cineva încearcă, dar nu și de unde."
+
+msgid "Your access details"
+msgstr "Datele dumneavoastră de acces"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Contul dvs. nu are o adresă de e-mail validă. Adăugați-o în profilul WordPress."
+
+msgid "Your account is now protected by its password only."
+msgstr "Contul dumneavoastră este acum protejat doar prin parolă."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Contul dumneavoastră necesită acum un cod la fiecare autentificare."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Contul dumneavoastră a fost blocat timp de 5 minute. Dacă nu ați fost dumneavoastră, schimbați parola."
+
+msgid "Your backup codes"
+msgstr "Codurile dumneavoastră de rezervă"
+
+msgid "Your current plan"
+msgstr "Pachetul dumneavoastră actual"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Noile date de autentificare sunt în drum spre adresa dvs. de e-mail."
+
+msgid "Your other sessions were ended."
+msgstr "Celelalte sesiuni ale tale au fost încheiate."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "Contul dumneavoastră nu are autentificare în doi pași, deci aceste operațiuni sunt protejate doar de parola dumneavoastră. Activați 2FA pentru contul dumneavoastră."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Parola dumneavoastră s-a schimbat, astfel că fiecare dispozitiv necesită din nou un cod."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Parola dumneavoastră nu a fost inclusă în acest e-mail. Netsensai Shield nu trimite niciodată parole, tokenuri sau date de sesiune."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Rolul dumneavoastră necesită autentificare în doi pași. Configurați-o în decurs de %d zi."
+msgstr[1] "Rolul dumneavoastră necesită autentificare în doi pași. Configurați-o în decurs de %d zile."
+msgstr[2] "Rolul dumneavoastră necesită autentificare în doi pași. Configurați-o în decurs de %d de zile."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Codul dumneavoastră de autentificare este: %1$s\n\nEste valabil timp de %2$d minute și poate fi folosit o singură dată. Dacă nu ați încercat să vă autentificați, schimbați parola."
+
+msgid "Your sign-in details"
+msgstr "Datele dvs. de autentificare"
+
+msgid "Your sign-in details have changed"
+msgstr "Datele dvs. de autentificare s-au schimbat"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Datele dvs. de autentificare s-au schimbat, dar WordPress nu a putut trimite mesajul. Salvați-le într-un fișier din fila Ajutor."
+
+msgid "Your site"
+msgstr "Site-ul dumneavoastră"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Site-ul dumneavoastră afișat într-o pagină străină"
+
+msgid "Your store"
+msgstr "Magazinul dumneavoastră"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] Configurați autentificarea în doi pași"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Cod de autentificare"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] Codurile de autentificare prin e-mail au fost dezactivate"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Date de acces la site"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Datele dvs. de autentificare s-au schimbat"
+
+msgid "already configured in Shield"
+msgstr "deja configurat în Shield"
+
+msgid "attack (example)"
+msgstr "atac (exemplu)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "aplicația de autentificare nu este activată în Two-Factor"
+
+msgid "backup codes"
+msgstr "coduri de rezervă"
+
+msgid "changed"
+msgstr "modificat"
+
+msgid "create new codes soon"
+msgstr "creați în curând coduri noi"
+
+msgid "database write failed"
+msgstr "scrierea în baza de date a eșuat"
+
+msgid "imported before; a later reset stays in force"
+msgstr "importat anterior; un reset ulterior rămâne în vigoare"
+
+msgid "invalid authenticator key"
+msgstr "cheie nevalidă a aplicației de autentificare"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "apr."
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "aug."
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "dec."
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "feb."
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "ian."
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "iul."
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "iun."
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "mart."
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "mai"
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "nov."
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "oct."
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "sept."
+
+msgctxt "month name"
+msgid "April"
+msgstr "aprilie"
+
+msgctxt "month name"
+msgid "August"
+msgstr "august"
+
+msgctxt "month name"
+msgid "December"
+msgstr "decembrie"
+
+msgctxt "month name"
+msgid "February"
+msgstr "februarie"
+
+msgctxt "month name"
+msgid "January"
+msgstr "ianuarie"
+
+msgctxt "month name"
+msgid "July"
+msgstr "iulie"
+
+msgctxt "month name"
+msgid "June"
+msgstr "iunie"
+
+msgctxt "month name"
+msgid "March"
+msgstr "martie"
+
+msgctxt "month name"
+msgid "May"
+msgstr "mai"
+
+msgctxt "month name"
+msgid "November"
+msgstr "noiembrie"
+
+msgctxt "month name"
+msgid "October"
+msgstr "octombrie"
+
+msgctxt "month name"
+msgid "September"
+msgstr "septembrie"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "fără aplicație de autentificare (doar e-mail sau coduri de rezervă) — trebuie să configureze 2FA în Shield"
+
+msgid "no encryption key configured"
+msgstr "nu este configurată nicio cheie de criptare"
+
+msgid "not known"
+msgstr "nu se știe"
+
+msgid "off"
+msgstr "oprit"
+
+msgid "on"
+msgstr "pornit"
+
+msgid "temporarily locked"
+msgstr "blocat temporar"
+
+msgid "turned off"
+msgstr "dezactivat"
+
+msgid "user no longer exists"
+msgstr "utilizatorul nu mai există"
+
+msgid "visitors"
+msgstr "vizitatori"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "vin."
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "lun."
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "sâm."
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "dum."
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "joi"
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "mar."
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "mie."
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "vineri"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "luni"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "sâmbătă"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "duminică"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "joi"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "marți"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "miercuri"

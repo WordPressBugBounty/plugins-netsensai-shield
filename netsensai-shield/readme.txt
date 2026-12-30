@@ -1,221 +1,108 @@
 === NETSENSAI Shield ===
 Contributors: rgierlicki
-Tags: security, cybersecurity, hardening, wordpress-security, protection
-Requires at least: 5.6
-Tested up to: 7.1
-Stable tag: 1.6.1
+Tags: security, login security, two-factor authentication, hardening, security headers
+Requires at least: 5.7
+Requires PHP: 7.4
+Tested up to: 7.2
+Stable tag: 1.8.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Hardens and protects your site by locking down login, REST API, XML‑RPC, file editor, and applying HTTP security headers.
+Simple WordPress hardening: two-factor sign-in, a failed login limit, security headers and a clear map of what is protected.
 
 == Description ==
-NETSENSAI Shield offers a range of security features, including:
+NETSENSAI Shield closes the most common weak points of a WordPress site and explains each of them in plain language. You do not need to be a security specialist: the "First steps" tab leads you through the settings, and nothing is turned on until you save.
 
-Changing the login URL to reduce brute force attack risks.
+**Sign-in**
 
-Disabling the REST API (WP API JSON) for non-logged-in users.
+* Two-factor sign-in with an authenticator app, backup codes and trusted devices
+* Limit of failed sign-ins (on by default)
+* Custom sign-in address
+* Changing the default "admin" user name
 
-Disabling XML-RPC to prevent unauthorized access.
+**Access from outside**
 
-Disabling the WordPress file editor to avoid accidental or malicious changes.
+* REST API closed to visitors who are not signed in
+* XML-RPC blocked
+* Application Passwords turned off
+* User names hidden from author archives and the REST API
 
-Disabling Application Passwords to block unauthorized API access.
+**Server and browser**
 
-Applying advanced HTTP security headers (e.g., HSTS, X-Frame-Options, Content-Security-Policy).
+* Security headers, with basic HSTS on HTTPS
+* Directory listing turned off (Apache and compatible servers)
+* File editor in the dashboard turned off
 
-Integration with W3 Total Cache:
+**A clear picture**
 
-Permanently disable .htaccess writes by W3TC
+* The protection map shows what is on and what is off, together with the Cloudflare services you use
+* Short animations show what each option protects against
+* The Plugins tab points out outdated, abandoned and withdrawn plugins. Shield never updates or removes a plugin by itself.
 
-Runtime disabling of Page Cache UI
+= What it does not do =
+Shield hardens WordPress. It is not a firewall or a malware scanner, and it does not replace updates and backups. Test forms, the shop and integrations after turning an option on, especially the REST API filter.
 
-One-time full cache flush on first admin page load
-
-Automatic cache flush on Secure Options save
-
-Physical cleanup and permanent disable via the W3TC API
-
-Suppression of Site Health REST API availability notices for non-logged-in users (removes false Site Health errors while maintaining full API blocking).
-
-In addition, the plugin provides helpful user feedback:
-
-Email notifications when the login URL changes – sends a localized HTML email (Polish or English) with your old and new login links, change date and the plugin logo, so you remember to update your bookmarks.
-
-Admin popup when disabling the WP API JSON – displays a friendly modal warning that disabling the REST API may break plugins like WooCommerce or contact forms. The popup includes a purchase link to upgrade to the PRO version if you need this feature without losing functionality.
-
-Scoped styling – the custom colour for the “Save changes” button is now limited to the Secure Options page, so other admin pages keep the default WordPress look.
-
-Promotional banner assistant – notifies administrators of summer discount codes and NETSENSAI Shield PRO features.
-
-The free version provides both core and advanced Level 3 security functionalities. A PRO version offers extended support, additional features, and automatic protection enhancements.
+= Shield PRO =
+PRO is a separate plugin with registration protection, attack charts and a list of attacking addresses. See [netsensai.pl](https://netsensai.pl/store/). Everything listed above works in the free version without a license.
 
 == Installation ==
-
-Download NETSENSAI Shield from the WordPress.org repository or upload the plugin files to /wp-content/plugins/netsensai-shield/.
-
-Activate the plugin on the WordPress Admin Dashboard under Plugins.
-
-Navigate to Settings > Secure Options and configure as needed.
+1. Back up the database and files.
+2. Install the plugin in Plugins > Add New and activate it.
+3. Open Settings > Security Options and follow "First steps".
+4. Test signing in in a private browser window before you sign out.
 
 == Frequently Asked Questions ==
+= I cannot sign in. What now? =
+After too many wrong passwords, wait 15 minutes. To turn the limit off, add `define( 'NS_SHIELD_LOGIN_LIMIT_OFF', true );` to wp-config.php. If you lost the custom sign-in address, rename the plugin folder in your hosting file manager, sign in through wp-login.php, then restore the folder.
 
-= How do I change the WordPress login URL? =
-Go to Settings > Secure Options and enter your preferred path in the Change Login URL field.
+= Will my form or shop keep working with the REST API filter? =
+Most do, but not all. Turn the filter on, then send a test form and place a test order while signed out.
 
-= How does disabling WP API JSON improve security? =
-It reduces exposure of your site’s data via the REST API for non-logged-in users.
+= Do I need Cloudflare? =
+No. The map only shows which Cloudflare services can add to the protection.
 
-= Why disable XML-RPC? =
-Disabling XML-RPC helps protect against brute force attacks targeting that protocol.
-
-= What is the effect of disabling the file editor? =
-It prevents code modifications via the dashboard, reducing the risk of malicious changes.
-
-= What headers are included in Level 3 security? =
-The plugin can apply:
-
-Strict-Transport-Security (HSTS)
-
-X-Frame-Options
-
-X-Content-Type-Options
-
-Content-Security-Policy (CSP)
-
-Referrer-Policy
-
-Permissions-Policy
-
-= How does the W3 Total Cache integration work? =
-On activation or settings save, NETSENSAI Shield clears the W3TC cache, disables the Page Cache UI to prevent conflicts, and blocks future .htaccess writes by W3TC.
-
-= How does suppression of the Site Health REST API notice work? =
-The plugin removes the default REST API availability test in Site Health for guest users, while still enforcing your REST API blocking settings.
+= What happens to my settings after uninstalling? =
+They stay by default. To remove them, set the option `ns_shield_delete_data_on_uninstall` to 1 before uninstalling.
 
 == Screenshots ==
+1. First steps: the most important settings, one step at a time.
+2. The protection map: Cloudflare, Shield and your site.
+3. All protection settings in one place.
+4. The Plugins tab: which plugins need attention.
 
-Secure Options Settings Page – intuitive panel for configuring security features.
+== External services ==
+Shield sends nothing outside until you ask for it.
 
-Custom Login URL Setting – change your login path for improved security.
+* **WordPress.org plugin directory** (api.wordpress.org): when you choose "Check now" in the Plugins tab, or once a day if you turn on the daily check. It receives the folder names of the installed plugins. "Check now" also runs the usual WordPress update check. [Privacy policy](https://wordpress.org/about/privacy/)
+* **Cloudflare DNS** (cloudflare-dns.com): when you choose "Check now" next to DNSSEC on the protection map. It receives only the domain name of your site. [Terms](https://www.cloudflare.com/website-terms/), [privacy policy](https://www.cloudflare.com/privacypolicy/)
 
-Disable XML-RPC and WP API JSON – restrict unauthorized access.
-
-Security Headers Settings – activate HTTP headers with one click.
-
-W3TC Integration Panel – view synchronization status with W3 Total Cache.
+As with any connection, both services see the IP address of your server. Cloudflare is a trademark of Cloudflare, Inc. NETSENSAI Shield is independent and is not made, endorsed or supported by Cloudflare.
 
 == Changelog ==
+= 1.8.2 =
+* Fixed: the administrator username can be changed also when no account is named admin. The name of the account to be changed is shown next to the field.
+* Fixed: no more error at every save on sites where version 1.6.1 had renamed the admin account.
+* New: when the site cannot send the e-mail with sign-in details, Shield says why in plain words and what to do.
 
-= 1.6.1 =
-* Fixed saving changes to the custom login URL.
-* Fixed delayed refresh and verification of rewrite rules.
-* Changed Access Recovery so it appears only after WordPress successfully saves the settings.
-* Ensured access emails and downloaded guides use the current server-side configuration.
+= 1.8.1 =
+* New: "First steps" leads through the most important settings one at a time. Nothing is turned on until you save.
+* New: a protection map shows Cloudflare, Shield and your site, with the options that are on and off.
+* New: "See how it works" plays a short animation for each option: what happens without it and with it.
+* New: the Plugins tab finds plugins that wait for an update, are no longer developed, were withdrawn from WordPress.org or have no known source of updates.
+* New: built-in two-factor sign-in with an authenticator app and backup codes. No separate plugin is needed.
+* New, on by default: a limit of failed sign-ins. After 5 wrong passwords for one account, or 20 in total, the address has to wait up to 15 minutes. You can turn it off in the Protection tab.
+* New: the "Free and PRO" tab explains in plain words and short animations what the separate PRO plugin adds.
+* New: after every change of the login address or username Shield e-mails the new sign-in details to the administrator who made the change. The message never contains the password.
+* New: the "Help and access" tab shows your sign-in details and sends them to your e-mail on request, with plain advice for when you cannot sign in.
+* Changed: a new settings panel with light and dark theme and a full screen view, in 14 languages.
+* Changed: PHP 7.4 and WordPress 5.7 are now required.
+* Security: the custom sign-in address is no longer revealed through redirects.
 
-= 1.6.0 =
-* Added optional protection against username enumeration through author archives and WordPress REST user endpoints.
-* Improved .htaccess management with isolated NETSENSAI Shield marker sections and deferred, safe updates.
-* Improved the custom login URL flow and rewrite-rule refresh behavior.
-* New configurations use basic HSTS on HTTPS for the current domain only, without includeSubDomains or preload; older advanced HSTS settings are temporarily preserved through a one-time legacy migration.
-* Added WordPress 7.1 compatibility updates and Plugin Check standards improvements.
-
-= 1.5.0 =
-Fixed custom login URL flow behind reverse proxy. The default wp-login.php endpoint remains protected, while valid login POST requests from the configured custom login URL are now handled correctly.
-
-= 1.4.9 =
-Security: Fixed potential access to the default password reset endpoint (`wp-login.php?action=lostpassword`) by enforcing redirect to the custom login URL.
-Security: Improved handling of “checkemail” and other password recovery states to prevent false positives and direct access to `wp-login.php`.
-Security: Enhanced server variable sanitization and escaping for full WordPress Coding Standards (WPCS) compliance.
-Improvement: Refactored login guard logic for better stability and compatibility with LiteSpeed and custom rewrites.
-
-
-= 1.4.8 =
-Critical bugfix: prevents homepage from being replaced by login screen when custom login slug is empty or invalid. Update strongly recommended.
-
-= 1.4.7 =
-
-Improved custom login URL handling in all WordPress login flows:
-
-* Fixed "Lost your password?" flow – reset form now works correctly under the custom login slug without 404 errors.
-* Fixed post-reset confirmation screens (e.g., `?checkemail=confirm`) – users are redirected to the custom login slug instead of hitting 404.
-* Added failsafe detection of the custom login page based on request path (works even if rewrite rules are not flushed).
-* Extended URL overrides to also catch `network_site_url()` calls – ensures compatibility with Multisite and plugins using network context.
-* Added no-cache headers on the custom login page to prevent CDN or browser cache issues with reset links.
-* Centralized 404 handling into a helper for cleaner, lighter code.
-* Optimized code structure – less repetition, more reliable edge-case handling.
-
-These changes make the password reset and email confirmation flows fully compatible with NETSENSAI Shield’s custom login URL feature.
-
-= 1.4.6 =
-
-Added promotional banner assistant notifying of available discount codes and linking to the PRO version.
-
-Improved styling of the "Save changes" button to keep it scoped only to the Secure Options page.
-
-Minor UI adjustments and JavaScript animation for consistent dismissal effects.
-
-Added localized email notifications: when you change the custom login URL, the plugin sends a friendly HTML email (in Polish or English) detailing the old and new login links, including the change date and logo.
-
-Added WP API JSON warning modal: enabling the “Disable WP API JSON” option now triggers a popup explaining that the REST API is needed for WooCommerce and form plugins, and provides a link to purchase the PRO version for a safe disablement.
-
-
-= 1.4.5 =
-
-Scripts and styles now enqueue only on Settings → Secure Options (hook_suffix check).
-
-assets/script.js is versioned via filemtime() to bust cache on each update.
-
-Removed legacy, unconditional enqueue—eliminates console errors about missing toggle IDs.
-
-Streamlined admin enqueue logic into a single ns_shield_admin_enqueue_assets() function.
-
-= 1.4.4 =
-
-Fixed custom login URL in password reset flow:
-
-Password reset emails now include the correct custom-slug link with full query parameters.
-
-“Set new password” form action and hidden fields (login, rp_key) now function under the custom URL without 404 errors.
-
-Disabled WP canonical redirects on the custom login page to preserve login/key parameters.
-
-Removed all error_log() debug hooks.
-
-Streamlined site_url and login_form_action filters to catch every wp-login.php occurrence.
-
-= 1.4.3 =
-
-Fixed readme parsing by removing Markdown syntax from the License URI and ensuring a plain URL.
-
-Updated short description to fit 150-character limit.
-
-Removed calls to error_log() flagged by Plugin Check.
-
-= 1.4.2 =
-
-Minor formatting cleanup in readme; bumped version to 1.4.2.
-
-= 1.4.1 =
-
-Compliance updates for WordPress.org (tags, description length); bumped version to 1.4.1.
-
-= 1.4 =
-
-Added integration with W3 Total Cache (cache flushing, UI disable, .htaccess protection) and hides Site Health errors related to the REST API for non-logged-in users.
-
-= 1.3 =
-
-Restored Level 3: Advanced Security features in free version. Improved popup behavior, translations added, Plugin Check compatibility enhanced.
-
-= 1.2 =
-
-Level 3 features were temporarily moved to PRO; version 1.3 restores them.
+Older releases are described in changelog.txt in the plugin folder.
 
 == Upgrade Notice ==
+= 1.8.2 =
+Fixes changing the administrator username. If you update from 1.6.1: failed sign-ins are now limited by default and PHP 7.4 is required.
 
-= 1.6.1 =
-Fixes custom login URL changes so the newly configured address becomes active reliably.
-
-= 1.6.0 =
-New Security Headers configurations use basic HSTS on HTTPS for the current domain only. Administrators with older includeSubDomains and preload settings should move that advanced configuration to the web server, Cloudflare, or another managed solution.
+= 1.8.1 =
+Failed sign-ins are now limited by default: 5 wrong passwords block an address for up to 15 minutes. Adds two-factor sign-in, First steps and a protection map. Requires PHP 7.4.

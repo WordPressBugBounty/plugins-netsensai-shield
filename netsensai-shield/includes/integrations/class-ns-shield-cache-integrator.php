@@ -1,96 +1,36 @@
 <?php
-// Exit if accessed directly.
-if ( ! defined( 'ABSPATH' ) ) {
-    exit;
-}
-
+/** Integrate cache invalidation without changing another plugin's configuration. */
+if ( ! defined( 'ABSPATH' ) ) { exit; }
 if ( ! class_exists( 'NS_Shield_Cache_Integrator' ) ) {
-
     class NS_Shield_Cache_Integrator {
-
-        protected $htaccess_path;
-
+        private $pending = false;
         public function __construct() {
-            // Ścieżka do .htaccess
-            $this->htaccess_path = ABSPATH . '.htaccess';
-
-            // Hook po zapisie ustawień
+            add_action( 'updated_option', array( $this, 'option_changed' ), 10, 3 );
+            add_action( 'added_option', array( $this, 'option_changed' ), 10, 2 );
             add_action( 'update_option_ns_shield_settings', array( $this, 'on_settings_updated' ) );
         }
-
-        /**
-         * Główna akcja po zapisaniu ustawień.
-         */
+        public function option_changed( $option, $old = null, $value = null ) {
+            if ( in_array( $option, array( 'ns_shield_login_url', 'ns_shield_login_url_enabled', 'ns_shield_wp_api_json', 'ns_shield_xml_rpc', 'ns_shield_app_passwords', 'ns_shield_security_headers', 'ns_shield_hsts', 'ns_shield_directory_indexing', 'ns_shield_csp_light' ), true ) && ! $this->pending ) {
+                $this->pending = true;
+                add_action( 'shutdown', array( $this, 'on_settings_updated' ) );
+            }
+        }
         public function on_settings_updated() {
-            $this->maybe_clear_wpfc_cache();
             $this->maybe_update_htaccess_headers();
+            $this->maybe_clear_wpfc_cache();
+            if ( function_exists( 'ns_shield_w3tc_full_flush' ) ) { ns_shield_w3tc_full_flush(); }
+            $this->pending = false;
         }
-
-        /**
-         * Wykrywa i czyści cache WP Fastest Cache, jeśli wtyczka jest aktywna.
-         */
         public function maybe_clear_wpfc_cache() {
-            if ( class_exists( 'WpFastestCache' ) ) {
-                $wpfc = new \WpFastestCache();
-                if ( method_exists( $wpfc, 'deleteCache' ) ) {
-                    $wpfc->deleteCache();
-                }
-            }
+            if ( isset( $GLOBALS['wp_fastest_cache'] ) && is_callable( array( $GLOBALS['wp_fastest_cache'], 'deleteCache' ) ) ) { $GLOBALS['wp_fastest_cache']->deleteCache(); }
         }
-
-        /**
-         * Aktualizuje nagłówki bezpieczeństwa w pliku .htaccess.
-         */
+        /** Static headers only. Dynamic CSP/HSTS remain with their runtime handlers. */
         public function maybe_update_htaccess_headers() {
-            // Inicjalizacja WP Filesystem API
-            if ( ! function_exists( 'WP_Filesystem' ) ) {
-                require_once ABSPATH . 'wp-admin/includes/file.php';
-            }
-            WP_Filesystem();
-            global $wp_filesystem;
-
-            // Sprawdź, czy możemy zapisywać
-            if ( ! $wp_filesystem->is_writable( $this->htaccess_path ) ) {
-                return;
-            }
-
-            // Pobierz obecny zawartość
-            $htaccess = $wp_filesystem->get_contents( $this->htaccess_path );
-
-            $start_marker = '# BEGIN NS_SHIELD_SECURITY_HEADERS';
-            $end_marker   = '# END NS_SHIELD_SECURITY_HEADERS';
-
-            // Zbuduj blok nagłówków jako ciąg
-            $lines = array(
-                $start_marker,
-                '<IfModule mod_headers.c>',
-                'Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"',
-                'Header always set Content-Security-Policy "default-src \'self\';"',
-                'Header always set X-Content-Type-Options "nosniff"',
-                'Header always set X-XSS-Protection "1; mode=block"',
-                'Header always set Referrer-Policy "strict-origin-when-cross-origin"',
-                '</IfModule>',
-                $end_marker,
-            );
-            $headers_block = implode( "\n", $lines );
-
-            // Usuń poprzednią wersję bloku (jeśli istnieje)
-            $pattern = '/' . preg_quote( $start_marker, '/' ) .
-                       '.*?' .
-                       preg_quote( $end_marker, '/' ) .
-                       '/s';
-
-            if ( preg_match( $pattern, $htaccess ) ) {
-                $htaccess = preg_replace( $pattern, $headers_block, $htaccess );
-            } else {
-                $htaccess .= "\n\n" . $headers_block . "\n";
-            }
-
-            // Zapisz zmiany
-            $wp_filesystem->put_contents( $this->htaccess_path, $htaccess, FS_CHMOD_FILE );
+            require_once dirname( __FILE__, 2 ) . '/htaccess.php';
+            $enabled = in_array( get_option( 'ns_shield_security_headers', false ), array( true, 1, '1' ), true );
+            $lines = $enabled ? array( '<IfModule mod_headers.c>', 'Header always set X-Content-Type-Options "nosniff"', 'Header always set Referrer-Policy "strict-origin-when-cross-origin"', '</IfModule>' ) : array();
+            return ns_shield_record_htaccess_result( 'security_headers', ns_shield_sync_htaccess_section( 'NS_SHIELD_SECURITY_HEADERS', $lines ) );
         }
     }
-
-    // Inicjalizacja integratora
-    new NS_Shield_Cache_Integrator();
 }
+if ( ! isset( $GLOBALS['ns_shield_cache_integrator'] ) ) { $GLOBALS['ns_shield_cache_integrator'] = new NS_Shield_Cache_Integrator(); }

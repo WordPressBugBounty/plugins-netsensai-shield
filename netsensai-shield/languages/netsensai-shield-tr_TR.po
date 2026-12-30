@@ -1,0 +1,2791 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: tr_TR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "Açık seçenekler: %1$d / %2$d"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Hiçbir şey durdurmadı. İşe yarayacak seçenek: %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Durduran: %2$s."
+
+msgid "%d settings enabled"
+msgstr "Etkin ayar sayısı: %d"
+
+msgid "%d times"
+msgstr "%d kez"
+
+msgid "(opens in a new tab)"
+msgstr "(yeni sekmede açılır)"
+
+msgid "1. Scan the QR code"
+msgstr "1. QR kodunu tarayın"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Giriş ve hesaplar"
+
+msgid "2. Confirm with a code"
+msgstr "2. Bir kodla onaylayın"
+
+msgid "2. WordPress access"
+msgstr "2. WordPress erişimi"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "2FA, verileri içe aktarılana ve eklenti devre dışı bırakılana kadar Two-Factor eklentisi tarafından yönetilir."
+
+msgid "2FA of %s"
+msgstr "%s kullanıcısının 2FA'sı"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "Bu hesabın 2FA'sı sıfırlandı. Oturumları ve güvenilir cihazları sonlandırıldı; bir sonraki girişte 2FA'yı yeniden kurmaları gerekir."
+
+msgid "2FA of this account was turned off."
+msgstr "Bu hesabın 2FA'sı kapatıldı."
+
+msgid "2FA of users"
+msgstr "Kullanıcıların 2FA'sı"
+
+msgid "2FA policy saved"
+msgstr "2FA politikası kaydedildi"
+
+msgid "2FA required by role, with a grace period"
+msgstr "Rollere göre 2FA zorunlu, geçiş süreli"
+
+msgid "2FA required for chosen roles"
+msgstr "Seçilen roller için zorunlu 2FA"
+
+msgid "2FA reset"
+msgstr "2FA sıfırlama"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "2FA sıfırlama (WP-CLI)"
+
+msgid "2FA status"
+msgstr "2FA durumu"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "2FA normal girişi durdurur, ancak bir uygulama parolası onu atlar."
+
+msgid "2FA turned off by an administrator"
+msgstr "2FA bir yönetici tarafından kapatıldı"
+
+msgid "3. Server and browser"
+msgstr "3. Sunucu ve tarayıcı"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Ardından, telefonunuza ulaşamadığınızda kullanmak üzere yedek kodlar alacaksınız."
+
+msgid "404 Not Found"
+msgstr "404 Bulunamadı"
+
+msgid "5 failed sign-in codes detected"
+msgstr "5 başarısız giriş kodu algılandı"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "Bir bot klasörü açar ve tüm dosyaları görür."
+
+msgid "A bot tries password after password until one fits."
+msgstr "Bir bot, biri tutana kadar parolaları art arda dener."
+
+msgid "A code was sent to the email address of this account."
+msgstr "Bu hesabın e-posta adresine bir kod gönderildi."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "Bir veritabanı işlemi başarısız oldu. Lütfen silme işlemini yeniden deneyin."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "Yabancı bir sayfa sitenizi kendi içinde gösterir ve ziyaretçiyi kandırıp tıklatır."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "Eski veya eksik bir sürüm kurulu. İstenmeyen sürümü elle devre dışı bırakın, ardından sürümler arasında geçiş yapmadan önce her iki sürümü yeniden kurun veya güncelleyin."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "includeSubDomains ve preload içeren eski bir HSTS yapılandırması hâlâ etkin. Site işleyişini bozmamak için bu başlık geçici olarak korunuyor. Devre dışı bırakmadan önce bu gelişmiş HSTS yapılandırmasını web sunucusuna, Cloudflare'e veya yönetilen bir çözüme taşıyın."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Az önce bir ileti gönderildi. Yenisini göndermeden önce bir dakika bekleyin."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "Bir sayfa http üzerinden resimler, eskimiş nesneler ve değiştirilmiş bir temel bağlantı adresi yükleyebilir."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "Bekleyen bir telefon değişikliği var. Tamamlamak için yeni uygulamadaki kodu girin veya iptal edip mevcut uygulamayı koruyun."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "Sitelerinizde neler olduğuna dair düzenli bir özet."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "Kayıtlı değer 0 ise güvenilir cihazlar kapalı kalır. Girişte “Bu cihaza 30 gün boyunca güven” seçeneğinin sunulması için 30 olarak ayarlayın."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "Basit bir adres yazarın adını ele verir; bu ad çoğu zaman kullanıcı adıyla aynıdır."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "Çalınan bir parola kontrol paneline girmeye yeter."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "Çalınan bir parola giriş yapmaya yetmez. Telefonunuzdaki bir kodla da onaylarsınız."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "Giriş yapmamış bir ziyaretçi, ad yerine 404 sayfası görür."
+
+msgid "Access blocked"
+msgstr "Erişim engellendi"
+
+msgid "Access for the dashboard"
+msgstr "Kontrol paneli için Access"
+
+msgid "Access from outside"
+msgstr "Dışarıdan erişim"
+
+msgid "According to you"
+msgstr "Sizin yanıtınıza göre"
+
+msgid "Account"
+msgstr "Hesap"
+
+msgid "Account locked after failed codes"
+msgstr "Hatalı kodlardan sonra hesap kilitlendi"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "Erişim kurtarmanın güvenli kalması için hesap adı değişikliği takibi korundu. Takibi kaldırmadan önce bir yöneticinin bu hesap değişikliğini çözmesi gerekir."
+
+msgid "Activate 2FA"
+msgstr "2FA'yı etkinleştir"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Bunu değiştirmek için Shield PRO'yu etkinleştirin."
+
+msgid "Activate license"
+msgstr "Lisansı etkinleştir"
+
+msgid "Activated"
+msgstr "Etkinleştirildi"
+
+msgid "Active"
+msgstr "Etkin"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "Tüm alt alan adları için ek HSTS"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Kimlik doğrulama uygulamasıyla (QR kodu), yedek kodlarla ve isteğe bağlı bir e-posta koduyla ikinci bir giriş adımı ekler. Shield'e yerleşiktir; başka bir eklenti gerekmez."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Tarayıcı güvenlik başlıklarını ekler. Kaydettikten sonra gömülü içerikleri ve betikleri test edin. Sunucu ve önbellek ayarları nihai yanıtı etkileyebilir."
+
+msgid "Administrator"
+msgstr "Yönetici"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "Art arda yapılan hatalardan sonra adres 15 dakika engellenir."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "Sona erdikten sonra 2FA'sı olmayan bu rollerdeki kullanıcılar yalnızca 2FA kurulum sayfasını açabilir."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "Kaydettikten sonra gömülü videoları, haritaları ve ödemeleri kontrol edin."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "Kaydettikten sonra en önemli sayfaları açın ve kaybolan bir şey olup olmadığına bakın."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "Kaydettikten sonra formlarınızı, mağazanızı ve entegrasyonlarınızı oturum açmadan test edin."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "İlk ziyaretten sonra tarayıcı, alt alan adları dâhil, HTTPS'yi kendiliğinden seçer."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "İçe aktarmadan sonra Two-Factor eklentisini devre dışı bırakın. O zamana kadar giriş işlemlerini yürütmeye devam eder ve Shield 2FA etkin olmadan kalır."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "Site, paroladan sonra telefonunuzdaki kodu ister. Hırsızda bu kod yoktur."
+
+msgid "Alerts"
+msgstr "Uyarılar"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "All protection settings stay as they were."
+msgstr "Tüm koruma ayarları olduğu gibi kalır."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Ayrı entegrasyon kimlik bilgileri olarak izin verilir"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Bu kullanıcının uygulama parolalarını da kaldır"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "wp-admin'den önce ek bir Cloudflare girişi."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "Kayıt formu için ek bir kontrol. Yalnızca kayıt korumasıyla birlikte çalışır."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "Bir yönetici, hesabınız için iki adımlı girişi kurmanızı istiyor."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "Bir yönetici hesabınızın güvenilir cihazlarını kaldırdı."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "Bir yönetici bu hesap için iki adımlı girişi zorunlu kıldı."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "Bir yönetici 2FA'nızı sıfırladı. Lütfen yeniden kurun."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "Bir yönetici hesabınız için 2FA'yı kapattı."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "Etkin bir ayar yapılandırmadır, her isteğin korunduğunun kanıtı değildir. Değişiklikleri kaydedin, ardından ilgili özelliği doğrulayın."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "Eski bir http bağlantısı şifrelenmeden gider ve aynı ağdaki biri onu okuyabilir."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "Başka bir hesap değişikliği devam ediyor. Lütfen yeniden deneyin."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Başka bir eklenti, hesabınıza 2FA kodu olmadan giriş yaptı. Bunu tanımıyorsanız parolanızı değiştirin."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "Herkes siteden yazarlarının listesini isteyebilir."
+
+msgid "Appearance"
+msgstr "Görünüm"
+
+msgid "Application Passwords"
+msgstr "Uygulama parolaları"
+
+msgid "Application password created"
+msgstr "Uygulama parolası oluşturuldu"
+
+msgid "Application passwords of this account were removed."
+msgstr "Bu hesabın uygulama parolaları kaldırıldı."
+
+msgid "Application passwords off"
+msgstr "Uygulama parolaları kapalı"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Uygulama parolaları bir yönetici tarafından kaldırıldı"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Uygulama parolaları 2FA kodu olmadan giriş yapar. Bunlara yeniden izin vermek için parolanızla onaylayın. Diğer ayarlar bunu gerektirmez."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Uygulama parolaları 2FA'yı atlar. Onlar olmadan kimse bu yoldan giriş yapamaz."
+
+msgid "Application passwords stay disabled."
+msgstr "Uygulama parolaları devre dışı kalır."
+
+msgid "Apply Security Headers"
+msgstr "Güvenlik başlıklarını uygula"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Barındırma sağlayıcınıza sitenin neden e-posta göndermediğini sorun."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "Bir sonraki girişte bu kullanıcı, kendi kimlik doğrulama uygulamasını kurana kadar yalnızca 2FA kurulum sayfasını açabilir. Anahtarını asla görmezsiniz."
+
+msgid "Attack addresses recorded"
+msgstr "Saldırı adreslerinin kaydı"
+
+msgid "Attack charts"
+msgstr "Saldırı grafikleri"
+
+msgid "Attack on a known hole"
+msgstr "Bilinen bir açığa saldırı"
+
+msgid "Attack through XML-RPC"
+msgstr "XML-RPC üzerinden saldırı"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Saldırganlar önce admin veya sitenin adı gibi tahmini kolay adları dener. Başka bir ad, tahmini zorlaştırır."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Deneme sınırları ve gizli bir tuzak alan botları durdurur. İnsanlar her zamanki gibi kaydolur."
+
+msgid "Authenticator app"
+msgstr "Kimlik doğrulama uygulaması"
+
+msgid "Authenticator app: on"
+msgstr "Kimlik doğrulama uygulaması: açık"
+
+msgid "Authenticator phone changed"
+msgstr "Kimlik doğrulama telefonu değiştirildi"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Kimlik doğrulama uygulaması sırları, wp-config.php dosyasındaki kurulum anahtarıyla şifrelenir. Bu anahtarın bir kopyasını bu sunucu dışında saklayın."
+
+msgid "Author"
+msgstr "Yazar"
+
+msgid "Author names protected"
+msgstr "Yazar adı koruması"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Otomatik (WordPress profil dili)"
+
+msgid "Automatic event analysis"
+msgstr "Otomatik olay analizi"
+
+msgid "Automatically — %s"
+msgstr "Otomatik — %s"
+
+msgid "Available in PRO"
+msgstr "PRO'da var"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Back to sign in"
+msgstr "Girişe dön"
+
+msgid "Back to users"
+msgstr "Kullanıcılara dön"
+
+msgid "Backup"
+msgstr "Yedekleme"
+
+msgid "Backup code"
+msgstr "Yedek kod"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Kullanılmamış yedek kodlar: %d"
+msgstr[1] "Kullanılmamış yedek kodlar: %d"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Aşağıda, WordPress kontrol paneline giriş yapmak için gereken güncel bilgiler yer alıyor."
+
+msgid "Block XML-RPC"
+msgstr "XML-RPC'yi engelle"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Seçilen trafiği engeller veya kontrol eder; örneğin wp-login.php'ye gelen istekleri."
+
+msgid "Blocked for users with 2FA"
+msgstr "2FA'sı olan kullanıcılar için engellendi"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Bir adresi 20 başarısız girişten sonra 15 dakika, bir adresten gelen tek bir kullanıcı adını ise 5 denemeden sonra engeller. Giriş sayfası, XML-RPC ve uygulama parolaları için geçerlidir. Hiçbir şey kalıcı olarak engellenmez ve saldırgan bir kullanıcı adını başkaları için engelleyemez."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Herkese açık yazar arşivlerinin numaralandırılmasını engeller. Etkinken yazar bağlantıları kullanılamaz hâle gelebilir."
+
+msgid "Bots and people send the same form."
+msgstr "Botlar da insanlar da aynı formu gönderir."
+
+msgid "Bots create one account after another."
+msgstr "Botlar art arda hesap açar."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Botlar eski arayüz üzerinden yüzlerce parola gönderir."
+
+msgid "Browser"
+msgstr "Tarayıcı"
+
+msgid "Browsing folders"
+msgstr "Klasörlere göz atma"
+
+msgid "By"
+msgstr "Tarafından"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Cancel and sign in again"
+msgstr "İptal et ve yeniden giriş yap"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Tarayamıyor musunuz? Bu anahtarı elle girin (zamana dayalı):"
+
+msgid "Central service"
+msgstr "Merkezi hizmet"
+
+msgid "Change Login URL"
+msgstr "Giriş URL'sini değiştir"
+
+msgid "Change login address"
+msgstr "Giriş adresini değiştir"
+
+msgid "Change of e-mail address"
+msgstr "E-posta adresi değişikliği"
+
+msgid "Change phone"
+msgstr "Telefonu değiştir"
+
+msgid "Change settings"
+msgstr "Ayarları değiştir"
+
+msgid "Change the administrator username"
+msgstr "Yönetici kullanıcı adını değiştir"
+
+msgid "Changed login address"
+msgstr "Değiştirilmiş giriş adresi"
+
+msgid "Changed: %s."
+msgstr "Değiştirildi: %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "admin adlı hesabın, böyle bir hesap yoksa kendi hesabınızın kullanıcı adını değiştirir. Parola aynı kalır. Kapatıldığında önceki ad geri yüklenir. Bir ağda bunu yalnızca süper yönetici değiştirebilir."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "İki adımlı girişli bir hesabın e-posta adresini değiştirmek için mevcut parolanız ve geçerli bir kod gerekir. Diğer değişiklikler için bu alanları boş bırakın."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Giriş URL'sini değiştirmek, sitenizi varsayılan wp-login.php uç noktasını hedefleyen brute force saldırılarından korumaya yardımcı olur. Varsayılan URL değiştirilmezse saldırganlar bunu kolayca hedef alıp parola kırma veya kimlik bilgisi doldurma saldırısı deneyebilir."
+
+msgid "Check"
+msgstr "Kontrol edin"
+
+msgid "Check every day"
+msgstr "Her gün kontrol et"
+
+msgid "Check first"
+msgstr "Önce kontrol edin"
+
+msgid "Check now"
+msgstr "Şimdi kontrol et"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "“Şimdi kontrol et”, WordPress'in olağan güncelleme kontrolünü çalıştırır, ardından her eklentiyi klasör adıyla herkese açık WordPress.org dizinine sorar. Eklentilerin ne kadar eski olduğunu ve kapatılıp kapatılmadığını gösterir; belirli bir sürümdeki bilinen açıkları aramaz. Günlük kontrol, yeni sorunları zil simgesinin altında bildirir."
+
+msgid "Check these plugins: %s."
+msgstr "Şu eklentileri kontrol edin: %s."
+
+msgid "Checked: %s."
+msgstr "Denetlendi: %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Eklentiler kontrol ediliyor: %1$d / %2$d"
+
+msgid "Checking…"
+msgstr "Kontrol ediliyor…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "WordPress formunda ve WooCommerce'te yeni hesap kayıtlarını, deneme sınırları ve gizli bir tuzak alanıyla denetler. Açıldığında önerilen ayarları kullanır; bunları Gelişmiş ayarlar altında değiştirebilirsiniz. Hesabı olmayan siparişler hiçbir zaman denetlenmez."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Kayıt formunu bir insanın mı yoksa bir botun mu gönderdiğini kontrol eder. Siteniz Cloudflare üzerinden çalışmasa da işe yarar."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Bu eklentiyi WordPress.org'a sormak için “Şimdi kontrol et” seçeneğini kullanın."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Neye karşı koruduğunu ve nereden açıldığını görmek için bir seçeneğe tıklayın."
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "WordPress'in gereksiz girişlerini kapatın"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Parola tahmini için sık kullanılan eski bir arayüzü kapatır."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Cloudflare, Cloudflare, Inc. şirketinin Amerika Birleşik Devletleri'ndeki ve diğer yargı bölgelerindeki ticari markası ve/veya tescilli ticari markasıdır. Netsensai Shield bağımsız bir üründür; Cloudflare bu ürünü üretmez, önermez ve desteklemez."
+
+msgid "Cloudflare® services"
+msgstr "Cloudflare® hizmetleri"
+
+msgid "Code from the app"
+msgstr "Uygulamadan kod"
+
+msgid "Code sent by email (weaker)"
+msgstr "E-posta ile gönderilen kod (daha zayıf)"
+
+msgid "Codes could not be created."
+msgstr "Kodlar oluşturulamadı."
+
+msgid "Collecting user names"
+msgstr "Kullanıcı adı toplama"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Mevcut Free korumalarınızı koruyarak PRO ve planlanan Cloud'u karşılaştırın."
+
+msgid "Compare plans"
+msgstr "Paketleri karşılaştır"
+
+msgid "Content Security Policy (CSP)"
+msgstr "İçerik Güvenliği Politikası (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "İçerik politikası (CSP)"
+
+msgid "Contributor"
+msgstr "Katkıda bulunan"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Ek tarayıcı içerik politikasını denetler. Kaydettikten sonra gömülü içeriği test edin. Açıkça tanımlanmış bir sunucu politikası yine de uygulanabilir."
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Copied."
+msgstr "Kopyalandı."
+
+msgid "Copy key"
+msgstr "Anahtarı kopyala"
+
+msgid "Copy link"
+msgstr "Bağlantıyı kopyala"
+
+msgid "Copy login address"
+msgstr "Giriş adresini kopyala"
+
+msgid "Create new backup codes"
+msgstr "Yeni yedek kodlar oluştur"
+
+msgid "Current code or backup code"
+msgstr "Geçerli kod veya yedek kod"
+
+msgid "Current password"
+msgstr "Mevcut parola"
+
+msgid "Custom rules"
+msgstr "Özel kurallar"
+
+msgid "DDoS protection"
+msgstr "DDoS koruması"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Günlük grafikler kaç deneme olduğunu ve zamanını gösterir."
+
+msgid "Dark"
+msgstr "Koyu"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Çalınan parolayla kontrol paneline giriş"
+
+msgid "Date"
+msgstr "Tarih"
+
+msgid "Deactivate the edition without priority"
+msgstr "Öncelikli olmayan sürümü devre dışı bırak"
+
+msgid "Detected"
+msgstr "Algılandı"
+
+msgid "Device"
+msgstr "Cihaz"
+
+msgid "Device removed"
+msgstr "Cihaz kaldırıldı"
+
+msgid "Device trusted"
+msgstr "Cihaza güvenildi"
+
+msgid "Devices removed after password change"
+msgstr "Parola değişikliğinden sonra cihazlar kaldırıldı"
+
+msgid "Diagnostics"
+msgstr "Tanılama"
+
+msgid "Diagnostics and local events"
+msgstr "Tanılama ve yerel olaylar"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "Dizin listeleme, dizin dosyası bulunmayan klasörlerdeki dosyaları saldırganların listelemesine ve erişmesine izin vererek hassas dosya ve yapılandırmaların açığa çıkmasına neden olur. Dizin listeleme devre dışı bırakılmazsa saldırganlar Directory Traversal saldırıları gerçekleştirebilir ve yapılandırma dosyalarına, günlüklere, hatta veritabanlarına erişebilir."
+
+msgid "Disable Application Passwords"
+msgstr "Uygulama parolalarını devre dışı bırak"
+
+msgid "Disable Default Admin"
+msgstr "Varsayılan yönetici girişini devre dışı bırak"
+
+msgid "Disable Directory Indexing"
+msgstr "Dizin listelemeyi devre dışı bırak"
+
+msgid "Disable File Editor"
+msgstr "Dosya düzenleyiciyi devre dışı bırak"
+
+msgid "Disable WP API JSON"
+msgstr "WP API JSON'u devre dışı bırak"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "WordPress uygulama parolalarını devre dışı bırak"
+
+msgid "Disable XML-RPC"
+msgstr "XML-RPC'yi devre dışı bırak"
+
+msgid "Disable directory listing"
+msgstr "Dizin listelemeyi devre dışı bırak"
+
+msgid "Disable the file editor"
+msgstr "Dosya düzenleyiciyi devre dışı bırak"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "WordPress kontrol panelinde tema ve eklenti düzenlemeyi devre dışı bırakır."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Bu uzaktan erişim arayüzünü devre dışı bırakır. Buna bağlı yayınlama araçlarını kontrol edin."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "WP API JSON'u devre dışı bırakmak, API üzerinden hassas verilere yetkisiz erişimden siteyi koruyabilir. Etkin bırakılırsa saldırganlar WP API JSON'u sitenizin yapısı hakkında bilgi toplamak veya kullanıcılar üzerinde numaralandırma saldırıları yapmak için kullanabilir; bu da brute force saldırılarına yol açabilir."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "XML-RPC'yi devre dışı bırakmak yetkisiz uzaktan erişim denemelerini engeller ve güvenliği artırabilir. XML-RPC etkin kalırsa saldırganlar çok sayıda istek göndererek DDoS saldırıları veya siteniz üzerinde kontrol kazanmak için brute force parola saldırıları deneyebilir."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Uygulama parolalarını devre dışı bırakmak, sitenizin API'sine yetkisiz erişim oluşturulmasına karşı koruma sağlar. Etkin bırakılırsa saldırganlar uygulama parolalarını sitenize kalıcı erişim kazanmak için kullanabilir; bu da yetkisiz API istekleri yürütmelerine ve hatta ayrıcalıklarını yükseltmelerine olanak tanır."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "WP kontrol panelinde dosya düzenleyiciyi devre dışı bırakmak, yetkisiz veya yanlışlıkla yapılan kod değişikliklerini önler. Etkin bırakılırsa, yönetici paneline erişim kazanan saldırganlar tema veya eklenti dosyalarınıza kötü amaçlı kod enjekte edebilir; bu da sitenin tahrif edilmesine veya kötü amaçlı yazılım dağıtılmasına yol açabilir."
+
+msgid "Do not enter passwords or codes."
+msgstr "Parola veya kod girmeyin."
+
+msgid "Do not update"
+msgstr "Güncellemeyin"
+
+msgid "Download as text file"
+msgstr "Metin dosyası olarak indir"
+
+msgid "During the subscription"
+msgstr "Abonelik süresince"
+
+msgid "During the subscription; security releases always"
+msgstr "Abonelik süresince; güvenlik sürümleri her zaman"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Her kod yalnızca bir kez çalışır. Bunları telefonunuzdan ayrı, güvenli bir yerde saklayın."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Her kod yalnızca bir kez çalışır. Bunları telefonunuzdan ayrı, güvenli bir yerde saklayın. Bunlar bir daha gösterilmez."
+
+msgid "Editor"
+msgstr "Editör"
+
+msgid "Email code (weaker backup): off"
+msgstr "E-posta kodu (daha zayıf yedek): kapalı"
+
+msgid "Email code (weaker backup): on"
+msgstr "E-posta kodu (daha zayıf yedek): açık"
+
+msgid "Email codes are disabled."
+msgstr "E-posta kodları devre dışı bırakıldı."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "E-posta kodları yedek yöntem olarak etkinleştirildi."
+
+msgid "Email codes off"
+msgstr "E-posta kodları kapalı"
+
+msgid "Email codes on"
+msgstr "E-posta kodları açık"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Yalnızca alan adı ve tüm alt alan adlarında HTTPS çalışırken etkinleştirin. Mevcut Free HSTS ayrı olarak korunur; temel politikası Güvenlik başlıklarını izler."
+
+msgid "Enabled on %s."
+msgstr "%s tarihinde etkinleştirildi."
+
+msgid "Encryption key"
+msgstr "Şifreleme anahtarı"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Cloudflare ile sunucunuz arasındaki bağlantıyı da şifreler ve doğrular."
+
+msgid "Encrypts the connection with your site."
+msgstr "Sitenizle kurulan bağlantıyı şifreler."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Kimlik doğrulama uygulamanızdaki geçerli bir kodu veya kullanılmamış bir yedek kodu girin. Girişte zaten kullanılmış bir kod, yalnızca bir sonraki 30 saniyelik adımdan sonra yeniden çalışır."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "2FA'yı kapatma nedeninizi girin (en fazla 120 karakter)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "admin'den farklı, geçerli ve benzersiz bir kullanıcı adı girin."
+
+msgid "Enter new admin login"
+msgstr "Yeni yönetici girişini girin"
+
+msgid "Enter new login URL"
+msgstr "Yeni giriş URL'sini girin"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Yedek kodlarınızdan birini girin. Her kod yalnızca bir kez çalışır."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Yedek kodlarınızdan birini girin. Kodunuz yoksa başka bir yöneticiden hesabınızın iki adımlı girişini sıfırlamasını isteyin."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "E-postadaki 6 haneli kodu girin. E-posta, kimlik doğrulama uygulamasına kıyasla daha zayıf bir yöntemdir."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Kimlik doğrulama uygulamanızdaki 6 haneli kodu girin."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Uygulamanın gösterdiği altı haneli kodu girin ve “2FA'yı etkinleştir” düğmesine basın."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Mevcut parolanızı girin; hesabınızda 2FA kullanılıyorsa geçerli bir kodu da girin."
+
+msgid "Erase personal data"
+msgstr "Kişisel verileri sil"
+
+msgid "Error"
+msgstr "Hata"
+
+msgid "Event"
+msgstr "Olay"
+
+msgid "Event analysis"
+msgstr "Olay analizi"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Olaylar, dikkat gerektirenleri görebilmeniz için sıralanır."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Her bot giriş sayfasının nerede olduğunu bilir."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Her değişiklik için mevcut parolanız ve geçerli bir kod (veya kullanılmamış bir yedek kod) gerekir."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Bu kullanıcının her cihazı bir sonraki girişte kod isteyecek."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Tüm alt alan adları HTTPS üzerinden çalışmalıdır. Tarayıcılar bunu uzun süre hatırlar."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Herkes 2FA’yı kendisi açar. Bir hırsıza 2FA’sız tek bir hesap yeter."
+
+msgid "Existing Free protections"
+msgstr "Mevcut Free korumaları"
+
+msgid "Exit full screen"
+msgstr "Tam ekrandan çık"
+
+msgid "Expires"
+msgstr "Sona erer"
+
+msgid "Explore Cloud"
+msgstr "Cloud özelliklerine bakın"
+
+msgid "Export personal data"
+msgstr "Kişisel verileri dışa aktar"
+
+msgid "Failed sign-in limit"
+msgstr "Hatalı giriş sınırı"
+
+msgid "Fake accounts"
+msgstr "Sahte hesaplar"
+
+msgid "Feature"
+msgstr "Özellik"
+
+msgid "File editor off"
+msgstr "Dosya düzenleyici kapalı"
+
+msgid "Filter anonymous REST access"
+msgstr "Anonim REST erişimini filtrele"
+
+msgid "Fine"
+msgstr "Sorun yok"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Önce gizlilik politikanıza IP adreslerinin kaydedildiğini ekleyin."
+
+msgid "First steps"
+msgstr "İlk adımlar"
+
+msgid "Flood of traffic"
+msgstr "Aşırı trafik saldırısı"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "İleri düzey kullanıcılar içindir. Geri almak aylar sürebilir."
+
+msgid "For shops and sites where people create accounts."
+msgstr "Kişilerin hesap oluşturduğu mağazalar ve siteler için."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "Abonelik süresince; sonrasında Free korumaları ve ayarları kalır."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "Abonelik süresince; satın alınmış PRO hakları kalır."
+
+msgid "Forbidden"
+msgstr "Erişim yasak."
+
+msgid "Force a password change"
+msgstr "Parola değişikliğini zorunlu kıl"
+
+msgid "Forget trusted devices"
+msgstr "Güvenilir cihazları unut"
+
+msgid "Free"
+msgstr "Ücretsiz"
+
+msgid "Free and PRO"
+msgstr "Free ve PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Free en yaygın zayıf noktaları kapatır ve tek başına eksiksizdir. PRO daha fazlasına ihtiyaç duyan siteler içindir. Farkı görmek için bir satır seçin."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Free yalnızca bu sitenin alan adını kapsar. Alt alan adına giden eski bir http bağlantısı şifrelenmez."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Free, denemelerin nereden geldiğini kaydetmez."
+
+msgid "Free edition"
+msgstr "Free sürümü"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Free’nin süre sınırı yoktur ve lisans gerektirmez. PRO, abonelikli ayrı bir eklentidir; abonelik bittiğinde Free korumaları ve ayarları kalır."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Free, ağ genelinde etkin ve önceliklidir. Çakışmayı çözmek, PRO'nun ayarlarını silmeden PRO'yu devre dışı bırakır."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Free siteyi korur, ancak kaç deneme olduğunu göstermez."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "Bundan sonra yeni adla giriş yaparsınız. Parola aynı kalır."
+
+msgid "Full check: %s."
+msgstr "Tam kontrol: %s."
+
+msgid "Full screen"
+msgstr "Tam ekran"
+
+msgid "Get Shield PRO"
+msgstr "Shield PRO'yu al"
+
+msgid "Go to homepage"
+msgstr "Ana sayfaya git"
+
+msgid "Go to login"
+msgstr "Girişe git"
+
+msgid "Go to this option"
+msgstr "Bu seçeneğe git"
+
+msgid "Grace period (days)"
+msgstr "Geçiş süresi (gün)"
+
+msgid "HSTS for subdomains"
+msgstr "Alt alan adları için HSTS"
+
+msgid "HSTS preload directive"
+msgstr "HSTS preload yönergesi"
+
+msgid "Help and access"
+msgstr "Yardım ve erişim"
+
+msgid "Hidden errors"
+msgstr "Gizli hatalar"
+
+msgid "Hidden folder lists"
+msgstr "Gizli klasör listeleri"
+
+msgid "Hidden server"
+msgstr "Gizli sunucu"
+
+msgid "Hide this offer"
+msgstr "Bu teklifi gizle"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Varsayılan giriş yollarını gizler. Parola denemelerini sınırlamaz. Kurtarma adresinizi saklayın."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Varsayılan giriş sayfasını basit botlardan gizler. Parola tahminini sınırlamaz."
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "How to get the Turnstile keys"
+msgstr "Turnstile anahtarları nasıl alınır"
+
+msgid "I do not have it"
+msgstr "Aslında bende yok"
+
+msgid "I have saved the codes"
+msgstr "Kodları kaydettim"
+
+msgid "I have this on"
+msgstr "Bu bende açık"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Sitenizin bir kullanıcısı verilerinin kopyasını veya silinmesini isterse WordPress araçlarını kullanın. Bu araçlar Shield’in sakladıklarını da kapsar."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Çakışma devam ederse Eklentiler ekranında öncelikli olmayan sürümü elle devre dışı bırakın."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Bu değişikliği siz yapmadıysanız parolanızı hemen değiştirin."
+
+msgid "Import %d users from Two-Factor"
+msgstr "Two-Factor'dan %d kullanıcıyı içe aktar"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Two-Factor eklentisinden içe aktar"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "%2$d kullanıcıdan %1$d tanesi içe aktarıldı. Kullanıcılar kimlik doğrulama uygulaması kayıtlarını ve yedek kodlarını korur."
+
+msgid "Imported from Two-Factor"
+msgstr "Two-Factor'dan içe aktarıldı"
+
+msgid "In Free"
+msgstr "Free’de"
+
+msgid "In PRO"
+msgstr "PRO’da"
+
+msgid "In development"
+msgstr "Geliştirme aşamasında"
+
+msgid "In preparation"
+msgstr "Hazırlık aşamasında"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "Barındırma sağlayıcınızın dosya yöneticisinde wp-content/plugins klasörünü açın ve %1$s klasörünün adını değiştirin. Shield kapanır ve yeniden %2$s üzerinden giriş yapabilirsiniz. Ardından adı geri alın ve Shield’i yeniden açın."
+
+msgid "Inactive"
+msgstr "Etkin değil"
+
+msgid "Included"
+msgstr "Pakete dahil"
+
+msgid "Information"
+msgstr "Bilgi"
+
+msgid "Installed, not active"
+msgstr "Kurulu, etkin değil"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Uygulama parolasıyla giriş yapan entegrasyonlar çalışmaz hâle gelir."
+
+msgid "Internet: customers and attacks"
+msgstr "İnternet: müşteriler ve saldırılar"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Geçersiz sürüm çakışması isteği. Bu sayfayı yenileyip tekrar deneyin."
+
+msgid "Invalid nonce."
+msgstr "Geçersiz nonce."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Geçersiz veya zaten kullanılmış kod. Kalan deneme: %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Geçersiz değer veya kullanımda olan bir giriş yolu. Önceki ayar korundu."
+
+msgid "Invitation sent"
+msgstr "Davet gönderildi"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Davet gönderildi. Hesabın ayrıca bir sonraki girişte 2FA'yı kurması gerekir. İletide anahtar veya QR kodu bulunmaz."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "WordPress.org'u kullanmadığı için ne kadar eski olduğu burada kontrol edilemiyor."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "Artık oradan düzeltme almıyor. Eklentiyi kaldırın ve yerine başka bir eklenti seçin."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "%d gündür bekliyor."
+msgstr[1] "%d gündür bekliyor."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "WordPress.org dizininde yer almıyor ve başka bir güncelleme kaynağı bildirmiyor. Düzeltmeleri nasıl alacağınızı geliştiricisine sorun."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "Devre dışı, ancak dosyaları hâlâ sunucuda. İhtiyacınız yoksa kaldırın."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "PHP %s veya daha yeni bir sürüm gerektirir. Sürümü barındırma sağlayıcınız değiştirebilir."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "WordPress %s veya daha yeni bir sürüm gerekir. Önce WordPress’i güncelleyin."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "2FA kodu olmadan giriş yapar. Bu siz değilseniz, profilinizden iptal edin."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "Genellikle harf yazmanıza veya resim seçmenize gerek kalmadan kendiliğinden çalışır. Shield'de kayıt formunu toplu hâlde açılan sahte hesaplara karşı korur."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "Son sürümünün tarihi: %s. Bu nedenle açıkları artık kimse kapatmıyor olabilir. Yerine hâlâ geliştirilen bir eklenti kullanmayı düşünün."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Yedek kodları güvenli bir yerde saklayın. Bu ayar sizin hesabınız için geçerlidir."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Özellikle giriş adresini değiştirdiyseniz bunları güvenli bir yerde saklayın. Adres olmadan giriş sayfasını bulamazsınız."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Bu iletiyi güvenli bir yerde saklayın ve üçüncü taraflarla paylaşmayın."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Oturum açmış kullanıcılar için WordPress izinlerini korur. Bu ayarı değiştirdikten sonra formlarınızı, mağazanızı ve herkese açık entegrasyonlarınızı kontrol edin."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Başarısız girişlerin ve reddedilen isteklerin tam IP adresini 30 gün saklar ve Tanılama sekmesinde gösterir. IP adresi kişisel veridir: açmadan önce bunu gizlilik politikanızda açıklayın."
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Last used"
+msgstr "Son kullanım"
+
+msgid "Leaked password detection"
+msgstr "Sızan parola tespiti"
+
+msgid "Learn more"
+msgstr "Daha fazla bilgi"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "Jetpack veya WordPress mobil uygulamasını kullanıyorsanız açmayın."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "Siteniz yazar sayfalarını kullanıyorsa açmayın."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Bir kullanıcının güvenmeyi seçtiği bir cihazda kodu, en fazla bu gün sayısı kadar atlamasına izin verir. Cihaz hiçbir zaman parolayı atlamaz. Kullanıcılar kendi cihazlarını kaldırabilir; bir yönetici de bir hesabın tüm cihazlarını kaldırabilir."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Bir arızadan veya izinsiz girişten sonra siteyi geri yüklemenizi sağlar. Eklenti, yedeğiniz olup olmadığını algılayamaz."
+
+msgid "Level 1: Basic Security"
+msgstr "1. Düzey: Temel Güvenlik"
+
+msgid "Level 2: Intermediate Security"
+msgstr "2. Düzey: Orta Düzey Güvenlik"
+
+msgid "Level 3: Advanced Security"
+msgstr "3. Düzey: Gelişmiş Güvenlik"
+
+msgid "License"
+msgstr "Lisans"
+
+msgid "License activated"
+msgstr "Lisans etkinleştirildi"
+
+msgid "License deactivated"
+msgstr "Lisans devre dışı bırakıldı"
+
+msgid "Limit failed sign-ins"
+msgstr "Başarısız girişleri sınırla"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Tek bir adresin, örneğin giriş sayfasına, kaç istek gönderebileceğini sınırlar."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Mesajlaşma uygulaması için bağlantı (giriş adresi; anahtar veya QR kodu içermez)"
+
+msgid "List of attacking addresses"
+msgstr "Saldıran adreslerin listesi"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Sayfa öğelerini HTTPS üzerinden yükler; eskimiş nesneleri ve temel bağlantı adresinin değiştirilmesini engeller."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Yerel WordPress koruması, kontrolünüz altında."
+
+msgid "Local diagnostics"
+msgstr "Yerel tanılama"
+
+msgid "Local protection"
+msgstr "Yerel koruma"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Yerel koruma, varsayılan olarak güvenlik olaylarını NETSENSAI'ye göndermez. Ayarlar, hesap adı değişikliği takibi ve kapatılan bildirimler WordPress içinde saklanır. Bir yöneticinin giriş adresi veya kullanıcı adı değiştiğinde ya da yönetici istediğinde WordPress, giriş bilgilerini parola olmadan hesabının e-posta adresine gönderir. PRO, açık veri silme işlemine kadar birikimli toplu sayaçları, 120 güne kadar günlük sayaçları ve en fazla 10 dakikalık takma adlı algılama pencerelerini tutar; bunlar engellenen saldırıların kanıtı değildir. İsteğe bağlı Cloud iletimi açık bir bağlantı gerektirir ve istek içerikleri, parolalar, çerezler veya kart bilgileri olmadan olay türünü, zamanı, sayıyı ve kurulum/istemci tanımlayıcılarını gönderir. Yerel kuyruk 100 olay ve 24 saatlik yaş sınırıyla sınırlıdır; WordPress cron çalıştığında saatlik olarak temizlenir. Barındırma günlükleri, sunucu anahtarları, hizmet tarafındaki saklama süresi ve yedekler ayrı olarak yönetilir. Gerçek bir hizmeti etkinleştirmeden önce operatör, gerçek hizmet sağlayıcıyı, amacı ve saklama koşullarını eklemelidir. Kaldırma, açık veri silme seçilmedikçe ayarları ve hakları korur. WordPress gizlilik araçları ilişkili tercihleri dışa aktarır/kaldırır; gerekli erişim kurtarma takibinin korunduğu bildirilir."
+
+msgid "Login address"
+msgstr "Giriş adresi"
+
+msgid "Login address suffix"
+msgstr "Giriş adresi son eki"
+
+msgid "Looking for updates…"
+msgstr "Güncellemeler aranıyor…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Oturum açmamış ziyaretçilerin yazar arşivleri ve REST API üzerinden hesap kullanıcı adlarını ve kimliklerini keşfetmesini zorlaştırır. Web sitesinde bilerek yayımlanan yazar adlarını gizlemez."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Alan adınızın adresinin taklit edilmesini zorlaştırır."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Kullanıcı adlarının yazar sayfalarından öğrenilmesini zorlaştırır."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Cloudflare'in tanıdığı basit botların işini zorlaştırır."
+
+msgid "Manage"
+msgstr "Yönet"
+
+msgid "Manage 2FA of this user"
+msgstr "Bu kullanıcının 2FA'sını yönet"
+
+msgid "Manage my 2FA"
+msgstr "2FA'mı yönet"
+
+msgid "Manage two-factor sign-in"
+msgstr "İki adımlı girişi yönet"
+
+msgid "Many registration attempts"
+msgstr "Çok fazla kayıt denemesi"
+
+msgid "Mark all as read"
+msgstr "Tümünü okundu olarak işaretle"
+
+msgid "Mark as read"
+msgstr "Okundu olarak işaretle"
+
+msgid "Missing"
+msgstr "Yok"
+
+msgid "Monitoring"
+msgstr "İzleme"
+
+msgid "Monthly reports"
+msgstr "Aylık raporlar"
+
+msgid "Monthly security reports"
+msgstr "Aylık güvenlik raporları"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "Saldırıların çoğu parola tahminiyle başlar. En çok iki adımlı giriş ve hatalı deneme sınırı işe yarar."
+
+msgid "Move to notifications"
+msgstr "Bildirimlere taşı"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Kimlik doğrulama uygulaması anahtarlarını ve yedek kodları Shield'e (şifreli olarak) taşır. Kimsenin yeni bir QR kodu taramasına gerek yoktur. Two-Factor verileri silinmez; içe aktarmayı yeniden çalıştırmak, Shield'de zaten bulunan kullanıcıları atlar."
+
+msgid "My 2FA"
+msgstr "2FA'm"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD: temizleme tamamlanamadı. Veriler yeniden deneme için saklandı; veritabanını ve dosya izinlerini kontrol edin."
+
+msgid "NETSENSAI information and contact"
+msgstr "NETSENSAI bilgileri ve iletişim"
+
+msgid "Need attention"
+msgstr "Dikkat gerektiren"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Netsensai Shield Free ve PRO ikisi de etkin olarak işaretlenmiş. Yalnızca bir sürüm çalışabilir. Sürümler arasında geçiş yapmadan önce bu çakışmayı çözün. Hiçbir ayar silinmedi."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Netsensai Shield Free ve PRO aynı anda etkin olamaz. Bu sürümü etkinleştirmeden önce şu anda etkin olan sürümü devre dışı bırakın."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Sürüm çakışmasını çözmek için Netsensai Shield Free devre dışı bırakıldı. PRO etkin kalır. Tüm ayarlar korundu."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Sürüm çakışmasını önlemek için Netsensai Shield Free yüklenmedi. Çakışmayı eklenti yönetim ekranında çözün."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Sürüm çakışmasını çözmek için Netsensai Shield PRO devre dışı bırakıldı. Free etkin kalır. Tüm ayarlar korundu."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Netsensai Shield, kurulumu eksik olduğu için başlatılamadı. Etkinleştirmeden önce bu sürümü yeniden kurun. Hiçbir ayar silinmedi."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Netsensai Shield bir MySQL veya MariaDB veritabanı gerektirir. Bu veritabanı, Shield'in ayarlarını korumak için kullandığı adlandırılmış kilitleri (GET_LOCK) desteklemiyor; bu nedenle eklenti etkinleştirilmedi."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Netsensai Shield bu iletiyi giriş adresinin veya kullanıcı adının her değişikliğinden sonra gönderir."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Netsensai-Shield bu siteyi koruyor"
+
+msgid "New"
+msgstr "Yeni"
+
+msgid "New administrator username"
+msgstr "Yeni yönetici kullanıcı adı"
+
+msgid "New application password"
+msgstr "Yeni uygulama parolası"
+
+msgid "New backup codes"
+msgstr "Yeni yedek kodlar"
+
+msgid "New backup codes created"
+msgstr "Yeni yedek kodlar oluşturuldu"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "Yeni yedek kodlar oluşturuldu. Önceki kodlar artık çalışmaz."
+
+msgid "New username for the account %s"
+msgstr "%s hesabı için yeni kullanıcı adı"
+
+msgid "Next"
+msgstr "İleri"
+
+msgid "No changes in this step."
+msgstr "Bu adımda değişiklik yok."
+
+msgid "No changes to save"
+msgstr "Kaydedilecek değişiklik yok"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Kullanılabilir bir şifreleme anahtarı yok, bu nedenle 2FA açılamaz. Shield 2FA ayarlarına bakın."
+
+msgid "No events yet."
+msgstr "Henüz olay yok."
+
+msgid "No longer developed"
+msgstr "Artık geliştirilmiyor"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Henüz bildirim yok. Tamamlanan işlemler ve güvenlik olayları burada görünecek."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Güvenilir cihaz yok. Girişte kod ekranında bir cihaza güvenebilirsiniz."
+
+msgid "No unsaved changes."
+msgstr "Kaydedilmemiş değişiklik yok."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Kullanılabilir anahtar yok. wp-config.php dosyasında NETSENSAI_SHIELD_2FA_KEYS tanımlayın veya benzersiz WordPress tuzlarını (salt) yapılandırın; o zamana kadar kimse 2FA'yı açamaz."
+
+msgid "No users found."
+msgstr "Kullanıcı bulunamadı."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "Bu sitede henüz kimse 2FA kuramaz: kullanılabilir bir şifreleme anahtarı yok. 2FA ayarlarına bakın."
+
+msgid "Not Found"
+msgstr "Bulunamadı"
+
+msgid "Not active"
+msgstr "Etkin değil"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Henüz etkin değil. Kapsam, fiyatlar ve koşullar yayına alınmadan önce onaylanacak."
+
+msgid "Not available:"
+msgstr "Kullanılamıyor:"
+
+msgid "Not checked yet"
+msgstr "Henüz kontrol edilmedi"
+
+msgid "Not detected"
+msgstr "Algılanmadı"
+
+msgid "Not found."
+msgstr "Bulunamadı."
+
+msgid "Not included"
+msgstr "Pakete dahil değil"
+
+msgid "Not known"
+msgstr "Bilinmiyor"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Henüz hiçbir şey açık değil. Koruma ayarları etkinleştirmeden sonra açılır."
+
+msgid "Nothing works"
+msgstr "Hiçbir şey işe yaramıyor"
+
+msgid "Notification history"
+msgstr "Bildirim geçmişi"
+
+msgid "Notifications"
+msgstr "Bildirimler"
+
+msgid "Notifications, unread: %d"
+msgstr "Bildirimler, okunmamış: %d"
+
+msgid "OK"
+msgstr "Tamam"
+
+msgid "Off"
+msgstr "Kapalı"
+
+msgid "Offers"
+msgstr "Teklifler"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Eski ve terk edilmiş eklentiler, WordPress sitelerine sızmak için sık kullanılan bir yoldur. Burada hangilerinin güncellenmesi veya değiştirilmesi gerektiğini görürsünüz."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Eski eklentiler ve temalar, WordPress sitelerine sızmanın yaygın bir yoludur."
+
+msgid "On"
+msgstr "Açık"
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Koruma sekmesindeki alanlardan birinde hatalı bir değer var. Orada düzeltip yeniden kaydedin."
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Open 2FA settings"
+msgstr "2FA ayarlarını aç"
+
+msgid "Open Cloudflare"
+msgstr "Cloudflare'i aç"
+
+msgid "Open Site Health"
+msgstr "Site Sağlığı'nı aç"
+
+msgid "Open WordPress Site Health"
+msgstr "WordPress Site Sağlığı'nı aç"
+
+msgid "Open help and access"
+msgstr "Yardım ve erişimi aç"
+
+msgid "Open in Plugins"
+msgstr "Eklentiler'de aç"
+
+msgid "Open license settings"
+msgstr "Lisans ayarlarını aç"
+
+msgid "Open plugin control"
+msgstr "Eklenti kontrolünü aç"
+
+msgid "Open protection settings"
+msgstr "Koruma ayarlarını aç"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Kimlik doğrulama uygulamasını açın ve bu QR kodunu tarayarak bir hesap ekleyin."
+
+msgid "Open updates"
+msgstr "Güncellemeleri aç"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Giriş adresinizi açın, parola kurtarmayı seçin ve kullanıcı adınızı veya e-posta adresinizi girin."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Son 90 gündeki iki adımlı giriş işlemleri. Günlükte anahtar, kod veya parola bulunmaz."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "İsteğe bağlı PRO ve planlanan Cloud"
+
+msgid "Outdated version"
+msgstr "Eski sürüm"
+
+msgid "POST required."
+msgstr "POST isteği gerekli."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "PRO şunları ekler"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "Bu yapılandırmada PRO önceliklidir. Çakışmayı çözmek, Free'nin ayarlarını silmeden Free'yi devre dışı bırakır."
+
+msgid "PRO is not active."
+msgstr "PRO etkin değil."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "PRO güncelleme ve destek süreleri, site sınırları, hizmet saklama süresi, inceleme takvimi, SLA ve müdahale kapsamı sağlayıcı tarafından onaylanmalıdır. Mevcut satın alınmış haklar korunur."
+
+msgid "Paid IT interventions"
+msgstr "Ücretli BT müdahaleleri"
+
+msgid "Password change forced by an administrator"
+msgstr "Bir yönetici tarafından zorunlu kılınan parola değişikliği"
+
+msgid "Password guessing"
+msgstr "Parola tahmini"
+
+msgid "Password recovery"
+msgstr "Parola kurtarma"
+
+msgid "Periodic security review"
+msgstr "Periyodik güvenlik incelemesi"
+
+msgid "Permission denied."
+msgstr "İzin reddedildi."
+
+msgid "Phone changed"
+msgstr "Telefon değiştirildi"
+
+msgid "Plan and license"
+msgstr "Paket ve lisans"
+
+msgid "Plan comparison"
+msgstr "Paket karşılaştırması"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Planlanan teklif. Satın almadan önce hizmet kullanılabilirliği ve koşullar onaylanmalıdır."
+
+msgid "Planned service, not active yet"
+msgstr "Planlanan hizmet, henüz etkin değil"
+
+msgid "Planned — not an active service"
+msgstr "Planlanan — etkin bir hizmet değil"
+
+msgid "Please refresh the page and try again."
+msgstr "Lütfen sayfayı yenileyip tekrar deneyin."
+
+msgid "Plugin activation blocked"
+msgstr "Eklenti etkinleştirme engellendi"
+
+msgid "Plugin control"
+msgstr "Eklenti kontrolü"
+
+msgid "Plugin unavailable"
+msgstr "Eklenti kullanılamıyor"
+
+msgid "Plugins"
+msgstr "Eklentiler"
+
+msgid "Plugins need attention"
+msgstr "Eklentiler dikkat gerektiriyor"
+
+msgid "Plugins up to date"
+msgstr "Güncel eklentiler"
+
+msgid "Policy"
+msgstr "Politika"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "İki anahtarı da hazırlayın ve Turnstile'ı gizlilik politikanıza ekleyin."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Alan adını, tarayıcılarda yerleşik olan HTTPS listesine hazırlar."
+
+msgid "Preparing your key…"
+msgstr "Anahtarınız hazırlanıyor…"
+
+msgid "Presentation"
+msgstr "Sunum"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "includeSubDomains ve preload içeren önceki Free politikasını korur. Devralınan HTTPS yapılandırmasını gözden geçirdikten sonra kapatın; tarayıcılar daha önceki bir politikayı hatırlayabilir."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "WordPress uygulama parolalarıyla kimlik doğrulamayı engeller. Bunları kullanan entegrasyonların desteklenen başka bir yönteme ihtiyacı olacaktır."
+
+msgid "Previous login address"
+msgstr "Önceki giriş adresi"
+
+msgid "Previous username"
+msgstr "Önceki kullanıcı adı"
+
+msgid "Price"
+msgstr "Fiyat"
+
+msgid "Print"
+msgstr "Yazdır"
+
+msgid "Priority support"
+msgstr "Öncelikli destek"
+
+msgid "Protect Usernames"
+msgstr "Kullanıcı adlarını koru"
+
+msgid "Protect author usernames"
+msgstr "Yazar kullanıcı adlarını koru"
+
+msgid "Protect registration from bots"
+msgstr "Kaydı botlara karşı koru"
+
+msgid "Protect signing in"
+msgstr "Girişi koruyun"
+
+msgid "Protection"
+msgstr "Koruma"
+
+msgid "Protection map"
+msgstr "Koruma haritası"
+
+msgid "Protection setting changed"
+msgstr "Koruma ayarı değiştirildi"
+
+msgid "Protection settings"
+msgstr "Koruma ayarları"
+
+msgid "Protection settings saved"
+msgstr "Koruma ayarları kaydedildi"
+
+msgid "Protection turned off"
+msgstr "Koruma kapatıldı"
+
+msgid "QR code for the authenticator app"
+msgstr "Kimlik doğrulama uygulaması için QR kodu"
+
+msgid "Questions?"
+msgstr "Sorularınız mı var?"
+
+msgid "REST API filter"
+msgstr "REST API filtresi"
+
+msgid "Rate the plugin"
+msgstr "Eklentiyi değerlendirin"
+
+msgid "Read"
+msgstr "Okundu"
+
+msgid "Reason"
+msgstr "Neden"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Neden (isteğe bağlı, geçmişte gösterilir)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Neden (zorunlu, geçmişte gösterilir)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Sızıntılardan bilinen bir parolayla yapılan girişleri tanır. Yalnızca tespit eder; engellemeyi sizin ekleyeceğiniz bir kural yapar."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Hesabın ele geçirilmiş olabileceği durumlarda önerilir: parolayı bilen herkes önce 2FA kurabilir. Mevcut parola çalışmaz hâle gelir ve kullanıcı e-posta ile bir sıfırlama bağlantısı alır."
+
+msgid "Recommended plan"
+msgstr "Önerilen paket"
+
+msgid "Record attacking addresses"
+msgstr "Saldıran adresleri kaydet"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "Saldıran adreslerin kaydı açıldığında, bu siteye yönelik saldırıları tanımak ve durdurmak için tam IP adresini (IPv6 için /64 ağı), olayın türünü, olay sayısını ve ilk ile son olayın zamanını 30 gün saklar. Kullanıcı adları ve istek içerikleri saklanmaz, liste hiçbir yere gönderilmez. Yönetici listeyi istediği zaman silebilir."
+
+msgid "Recover password"
+msgstr "Parolayı kurtar"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "WordPress arayüzüne gelen anonim istekleri reddeder; örneğin kullanıcı adı toplama girişimlerini."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Web sitelerine yönelik bilinen saldırılara benzeyen istekleri reddeder."
+
+msgid "Registration"
+msgstr "Kayıt"
+
+msgid "Registration and files"
+msgstr "Kayıt ve dosyalar"
+
+msgid "Registration protection"
+msgstr "Kayıt koruması"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "Kayıt koruması bir süreliğine her adrese yalnızca bir deneme izin veriyor. Denemeleri Tanılama bölümünde kontrol edin."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "Kayıt koruması açıkken, 30 gün boyunca engellenen kayıt denemelerinin kısa bir geçmişini tutar: zamanı, maskelenmiş bir IP adresini ve yalnızca e-posta adresinin alan adını. Deneme sınırları en fazla 24 saat boyunca anahtarlı özetler (HMAC) olarak saklanır, hiçbir zaman düz adres olarak saklanmaz. İsteğe bağlı Cloudflare Turnstile kontrolü açıksa kayıt formu Cloudflare'den bir betik yükler ve ziyaretçinin kontrol sonucu ile IP adresi doğrulama için Cloudflare'e gönderilir."
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Remove all trusted devices"
+msgstr "Tüm güvenilir cihazları kaldır"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "2FA'larını ve zorunluluğu kaldırır, oturumlarını sonlandırır. Yalnızca gerekçeli olduğunda kullanın: hesap bundan sonra yalnızca parolasıyla korunur."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "Kaldırma sırasında tüm verilerin silinmesi kapalı kalır."
+
+msgid "Renamed admin account"
+msgstr "Adı değiştirilmiş admin"
+
+msgid "Request limit"
+msgstr "İstek sınırı"
+
+msgid "Require 2FA"
+msgstr "2FA'yı zorunlu kıl"
+
+msgid "Require 2FA for roles"
+msgstr "Roller için 2FA'yı zorunlu kıl"
+
+msgid "Require and send invitation"
+msgstr "Zorunlu kıl ve davet gönder"
+
+msgid "Require setup at next sign-in"
+msgstr "Bir sonraki girişte kuruluma zorunlu tut"
+
+msgid "Required on %1$s by %2$s"
+msgstr "%2$s tarafından %1$s tarihinden itibaren zorunlu"
+
+msgid "Requirement"
+msgstr "Gereksinim"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Alan adı ve tüm alt alan adları için geçerli HTTPS gerekir. Bu yalnızca başlığı yapılandırır; bir tarayıcı preload listesine gönderimde bulunmaz veya listeye dahil edilmeyi onaylamaz."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "Tüm roller için geçiş süreli 2FA zorunluluğu Shield PRO'da mevcuttur. Her sürümde Kullanıcılar sekmesinden tek bir hesap için 2FA zorunlu kılabilirsiniz."
+
+msgid "Reset 2FA"
+msgstr "2FA'yı sıfırla"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Bu saat için kalan sıfırlama ve kapatma işlemleri: %1$d / %2$d."
+
+msgid "Resume the animation"
+msgstr "Animasyonu sürdür"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Eski Free HSTS'yi koru"
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Save 2FA policy"
+msgstr "2FA politikasını kaydet"
+
+msgid "Save and continue"
+msgstr "Kaydet ve devam et"
+
+msgid "Save settings"
+msgstr "Ayarları kaydet"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Bu ayarları yetkili bir yönetici olarak kaydedin."
+
+msgid "Save to a file"
+msgstr "Dosyaya kaydet"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Yedek kodlarınızı kaydedin: yalnızca bir kez gösterilirler."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "Politikayı kaydetmek için mevcut parolanız ve hesabınız 2FA kullanıyorsa geçerli bir kod gerekir."
+
+msgid "Saving…"
+msgstr "Kaydediliyor…"
+
+msgid "Scope and price require confirmation"
+msgstr "Kapsam ve fiyat onay gerektirir"
+
+msgid "Search users"
+msgstr "Kullanıcı ara"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "E-postanızda “Netsensai Shield” ifadesini arayın. En yeni iletide geçerli giriş adresiniz ve kullanıcı adınız bulunur."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Sırlar, WordPress tuzlarından türetilen bir anahtarla şifrelenir. Tuzları değiştirmek, her kimlik doğrulama uygulaması kurulumunu kullanılamaz hâle getirir (kullanıcılar bu durumda yedek kodlarla giriş yapar ve 2FA'yı yeniden kurar). wp-config.php dosyasına NETSENSAI_SHIELD_2FA_KEYS ekleyin (wp shield 2fa keygen), ardından wp shield 2fa rekey komutunu çalıştırın."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "Bu sitede sırlar şifrelenemez. 2FA ayarlarına bakın."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "Bu sitede sırlar şifrelenemez: wp-config.php dosyasında NETSENSAI_SHIELD_2FA_KEYS tanımlayın (wp shield 2fa keygen) veya benzersiz WordPress tuzlarını yapılandırın."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Sırlar, WordPress tuzlarından türetilen bir anahtar kullanır. wp-config.php dosyasına ayrılmış bir anahtar ekleyin (Shield 2FA ayarlarına bakın)."
+
+msgid "Security"
+msgstr "Güvenlik"
+
+msgid "Security Options"
+msgstr "Güvenlik seçenekleri"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Sitelerinizden gelen güvenlik olayları tek bir izleme sistemine gönderilir."
+
+msgid "Security headers"
+msgstr "Güvenlik başlıkları"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Güvenlik başlıkları, diğer sitelerin sayfalarınızı çerçeve içinde göstermesini engeller (clickjacking), tarayıcıların dosya türlerini tahmin etmesini engeller ve diğer sitelere gönderilen verileri sınırlar. HTTPS sayfalarında ayrıca yalnızca geçerli alan adı için temel bir HSTS etkinleştirilir. Tek başlarına siteler arası komut dosyası çalıştırma (XSS) saldırılarını engellemezler."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Netsensai mağazasında güncel fiyatlara bakın"
+
+msgid "See how it works"
+msgstr "Nasıl çalıştığını gör"
+
+msgid "Select recommended"
+msgstr "Önerilenleri seç"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Seçilmiş uyarıların bir uzman tarafından incelenmesi"
+
+msgid "Send a code by email"
+msgstr "E-posta ile kod gönder"
+
+msgid "Send the invitation again"
+msgstr "Daveti yeniden gönderin"
+
+msgid "Send to my e-mail"
+msgstr "E-postama gönder"
+
+msgid "Sending…"
+msgstr "Gönderiliyor…"
+
+msgid "Separate quote"
+msgstr "Ayrı teklif"
+
+msgid "Server and browser"
+msgstr "Sunucu ve tarayıcı"
+
+msgid "Service connection consent"
+msgstr "Hizmet bağlantısı onayı"
+
+msgid "Set rules for the server and the browser"
+msgstr "Sunucu ve tarayıcı için kuralları belirleyin"
+
+msgid "Set up 2FA"
+msgstr "2FA'yı kur"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Settings and personal data"
+msgstr "Ayarlar ve kişisel veriler"
+
+msgid "Settings saved."
+msgstr "Ayarlar kaydedildi."
+
+msgid "Setup could not be saved. Try again."
+msgstr "Kurulum kaydedilemedi. Tekrar deneyin."
+
+msgid "Setup could not be started. Try again."
+msgstr "Kurulum başlatılamadı. Tekrar deneyin."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "Bu hesap için kurulum artık zorunlu. Kullanıcı bir sonraki girişte 2FA'yı kurmalı."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "Bu hesap için kurulum zorunlu, ancak davet e-postası gönderilemedi. Bağlantıyı kopyalayın ve kendiniz gönderin."
+
+msgid "Setup required"
+msgstr "Kurulum gerekli"
+
+msgid "Shield 2FA"
+msgstr "Shield 2FA"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "Shield 2FA çalışmaya devam ediyor, ancak güvenlik günlüğü yükseltilemedi; bu nedenle yönetici işlemleri, işlemi yapan kullanıcı bilgisi olmadan kaydediliyor. Yükseltme her saat yeniden denenir; veritabanı izinlerini kontrol edin."
+
+msgid "Shield 2FA sections"
+msgstr "Shield 2FA bölümleri"
+
+msgid "Shield 2FA settings"
+msgstr "Shield 2FA ayarları"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Shield 2FA tabloları kullanılamıyor"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Shield PRO etkin değil. 2FA kullanan hesaplar yine bununla giriş yapmaya devam eder. Lisansı etkinleştirdikten sonra rol gereksinimleri ve politika değişiklikleri geri döner."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Shield PRO artık bu sitede lisanslı."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Shield, giriş adresiniz veya kullanıcı adınız her değiştiğinde iletiyi kendisi de gönderir. İletide parola hiçbir zaman bulunmaz."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Shield, NETSENSAI tarafından geliştirilir. Web sitemizde eklenti hakkında bilgi ve iletişim bilgilerimizi bulabilirsiniz."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Shield yalnızca bu sitede çalışır. Oturum paylaşıldığı için ağın başka bir sitesinde yapılan giriş, burada 2FA kodunu atlar. Shield'i tüm ağ için etkinleştirin."
+
+msgid "Shield sections"
+msgstr "Shield bölümleri"
+
+msgid "Show less"
+msgstr "Daha az göster"
+
+msgid "Show more"
+msgstr "Daha fazla göster"
+
+msgid "Show plugins"
+msgstr "Eklentileri göster"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Denemelerin nereden geldiğini gösterir. Hiçbir şeyi engellemez."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Kullanıcı adınız ve parolanızla giriş yapın. Doğrudan kendi QR kodunuzun gösterildiği kurulum sayfasına yönlendirileceksiniz. Bunu bir kimlik doğrulama uygulamasıyla tarayın; örneğin Microsoft Authenticator, Google Authenticator veya 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Giriş bilgileri gönderildi"
+
+msgid "Sign-in details were not sent"
+msgstr "Giriş bilgileri gönderilmedi"
+
+msgid "Sign-in without Shield"
+msgstr "Shield olmadan giriş"
+
+msgid "Signing in"
+msgstr "Giriş"
+
+msgid "Skip to the map"
+msgstr "Haritaya geç"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Bir hesabı ele geçiren kişi, kontrol panelinden eklenti ve tema kodlarını değiştiremez."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Bir hesabı ele geçiren kişi, kontrol panelinden kendi kodunu ekler."
+
+msgid "Start with the license"
+msgstr "Lisansla başlayın"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "Durum, herhangi bir anahtar açılmadan okunur. Shield hiçbir zaman başka bir kişinin anahtarını veya QR kodunu göstermez: her kullanıcı kendisininkini kurar."
+
+msgid "Stop fake accounts"
+msgstr "Sahte hesapları durdurun"
+
+msgid "Stop the animation"
+msgstr "Animasyonu durdur"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Toplu hâlde sahte hesap açan botları durdurur."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Yoğun trafik saldırılarını sunucunuza ulaşmadan durdurur. Trafik Cloudflare üzerinden geçtiğinde çalışır."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Parola tahminini durdurur: art arda yapılan hatalardan sonra adres 15 dakika engellenir."
+
+msgid "Subscriber"
+msgstr "Abone"
+
+msgid "Success"
+msgstr "Başarılı"
+
+msgid "Supported PHP"
+msgstr "Desteklenen PHP"
+
+msgid "Switch to the new phone"
+msgstr "Yeni telefona geç"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Tarayıcıya neleri reddedeceğini söyler; örneğin sitenizin yabancı bir sayfanın içinde gösterilmesini."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "DNS hizmeti net bir yanıt vermedi. Daha sonra yeniden deneyin."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "Tanılama sekmesi adresleri ve deneme sayısını gösterir. Bu seçenek kaydeder; engellemez."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "QR kodu tarayıcınızda oluşturulur. Anahtar herhangi bir dış hizmete gönderilmez."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "Two-Factor eklentisi etkin ve hâlâ girişleri yönetiyor. Bir yönetici ayarlarını Shield'e aktarabilir ve ardından eklentiyi devre dışı bırakabilir."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "Two-Factor eklentisi etkin ve hâlâ girişleri yönetiyor. Verilerini Shield 2FA ayarlarında içe aktarın, ardından eklentiyi devre dışı bırakın."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "Two-Factor eklentisi etkin olduğundan Shield hiç kimseden kod istemez. Shield'de 2FA kullanan %d hesap, Two-Factor'da da kurulu değilse artık yalnızca parolasıyla giriş yapar. İki eklentiden birini devre dışı bırakın."
+msgstr[1] "Two-Factor eklentisi etkin olduğundan Shield hiç kimseden kod istemez. Shield'de 2FA kullanan %d hesap, Two-Factor'da da kurulu değilse artık yalnızca parolasıyla giriş yapar. İki eklentiden birini devre dışı bırakın."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "2FA kullanan kullanıcılar için yalnızca hesap parolası XML-RPC veya REST üzerinden hiçbir zaman çalışmaz."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Yönetici hesabı doğrulanamadı. Hiçbir hesap değiştirilmedi."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "Anonim istek reddedilir. Giriş yapmış kullanıcılar eskisi gibi çalışır."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "Tarayıcı http'yi HTTPS'ye çevirir, eskimiş nesneleri ve değiştirilmiş adresi reddeder."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "Tarayıcı, alt alan adları dâhil, yalnızca HTTPS üzerinden bağlanır."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "Tarayıcı, sitenizi yabancı bir sayfanın içinde göstermez."
+
+msgid "The check is finished."
+msgstr "Kontrol tamamlandı."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "Denetim, Cloudflare’in herkese açık DNS hizmetine yalnızca alan adınızı gönderir."
+
+msgid "The code could not be prepared. Try again."
+msgstr "Kod hazırlanamadı. Tekrar deneyin."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "Kod eşleşmiyor. Telefonunuzdaki saati kontrol edip geçerli kodu girin."
+
+msgid "The current password is not correct."
+msgstr "Mevcut parola doğru değil."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "Özel giriş URL'si kalıcı bağlantılar (pretty permalinks) gerektirir. Yapılandırılana kadar standart WordPress girişi kullanılabilir kalır."
+
+msgid "The daily check is off."
+msgstr "Günlük kontrol kapalı."
+
+msgid "The daily check is on."
+msgstr "Günlük kontrol açık."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "Bu sitenin veritabanı kullanıcı adının güvenle değiştirilmesine izin vermiyor. Hiçbir hesap değiştirilmedi."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "Varsayılan “admin” kullanıcı adı saldırganlar için başlıca hedeftir. Bunu değiştirmek, saldırganların yaygın giriş bilgilerinden yararlanmasını önemli ölçüde zorlaştırır. Varsayılan admin kullanıcı adını etkin bırakmak brute force saldırılarına karşı savunmasızlığı artırır."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "Cihaz kaldırıldı. Bir sonraki girişte kod gerekecek."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "Hesabınızın e-posta adresi değiştirildi; bu nedenle giriş kodları artık e-postayla gönderilmiyor. Kimlik doğrulama uygulamanızı veya bir yedek kodu kullanın.\n\nBu değişikliği siz yapmadıysanız hemen site yöneticisiyle iletişime geçin."
+
+msgid "The e-mail address was not changed."
+msgstr "E-posta adresi değiştirilmedi."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "Kontrol panelindeki düzenleyici kapalıdır, bu yüzden kod oradan değiştirilemez."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "E-posta gönderilemedi. Kimlik doğrulama uygulamanızı veya bir yedek kodu kullanın."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "Mevcut koruma çalışmaya devam eder. Değişiklikler etkinleştirmeden sonra mümkün olacaktır."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "Arayüz kapalıdır, bu yüzden denemeler reddedilir."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "Lisans, PRO ayarlarını ve güncellemeleri açar. Anahtarı satın alma sonrasında gönderilen iletide bulabilirsiniz."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "E-posta sunucusu iletiyi reddetti. Sitenin e-posta ayarlarındaki gönderen adresinin posta kutunuza ait olduğunu kontrol edin."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "E-posta sunucusu oturum açmayı reddetti. Sitenin e-posta ayarlarındaki kullanıcı adını ve parolayı kontrol edin."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "Harita ayarları gösterir, bir testin sonucunu değil. Hareket eden noktalar örnektir, sizin trafiğiniz değildir."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "İleti, hesabınızın adresi olan %s adresine gider."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "İleti %s adresine doğru yolda. Birkaç dakika içinde gelmezse istenmeyen posta klasörünü kontrol edin."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "admin adı var, geriye yalnızca parolayı tahmin etmek kalıyor."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "Yeni telefon etkin ve eskisi artık çalışmıyor. Güvenilir cihazlar ve diğer oturumlarınız sonlandırıldı. Yeni yedek kodlarınızı şimdi kaydedin — yalnızca bir kez gösterilirler."
+
+msgid "The new rules for user roles now apply."
+msgstr "Kullanıcı rolleri için yeni kurallar artık geçerli."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "Eski adres 404 yanıtı verir, siz kendi adresinizi kullanırsınız. Bu seçenek sayfayı gizler; parola tahminini sınırlamaz."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "İşlem onaylanamadı. Sayfayı yenileyip tekrar deneyin."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Bu hesabın parolası rastgele bir parolaya değiştirildi ve kullanıcı e-posta ile bir sıfırlama bağlantısı aldı."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Bu hesabın parolası rastgele bir parolaya değiştirildi, ancak sıfırlama bağlantısı gönderilemedi. Kullanıcılar ekranındaki “Parola sıfırlama bağlantısı gönder” seçeneğini kullanın."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "Telefon değişikliği iptal edildi. Mevcut uygulamanız çalışmaya devam eder."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "Tercih kaydedilemedi. Lütfen yeniden deneyin."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "Önceki uygulama ve yedek kodlar artık çalışmaz."
+
+msgid "The previous backup codes no longer work."
+msgstr "Önceki yedek kodlar artık çalışmaz."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "İstek başarısız oldu. Sayfayı yenileyip tekrar deneyin."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "İkinci giriş adımı başlatılamadı. Tekrar deneyin."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "Sunucu listeyi göstermeyi reddeder. Tam adresi bilinen bir dosya yine de açılabilir."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Giriş formunun süresi doldu. Yeniden giriş yapın."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "Site e-posta sunucusuna bağlanamıyor. Sitenin e-posta ayarlarında sunucu adresini, bağlantı noktasını ve şifrelemeyi kontrol edin."
+
+msgid "The username could not be changed. Please retry."
+msgstr "Kullanıcı adı değiştirilemedi. Lütfen tekrar deneyin."
+
+msgid "The very first visit may still start with http."
+msgstr "İlk ziyaret yine de http ile başlayabilir."
+
+msgid "The way around is closed too."
+msgstr "Dolambaçlı yol da kapalıdır."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Oturumları ve güvenilir cihazları sonlandırılacak ve uygulama anahtarları kaldırılacak. Bir sonraki girişte 2FA'yı yeniden kurmak zorunda kalacaklar."
+
+msgid "There has been no full check yet."
+msgstr "Henüz tam kontrol yapılmadı."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "admin adlı bir hesap yok. Saldırganın adı da tahmin etmesi gerekir."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "Bu seçenekler sitenin görünümünü değiştirmez, ancak bazıları için kaydettikten sonra kontrol gerekir."
+
+msgid "This account already has 2FA."
+msgstr "Bu hesapta zaten 2FA var."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Bu hesapta kapatılacak bir 2FA veya zorunluluk yok."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Bu hesabın sıfırlanacak etkin bir 2FA'sı yok."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Bu hesap iki adımlı giriş kullanıyor. Giriş sayfası üzerinden giriş yapın veya entegrasyonlar için bir uygulama parolası kullanın."
+
+msgid "This device is no longer on the list."
+msgstr "Bu cihaz artık listede değil."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Bu iletide anahtar, kod veya QR kodu bulunmaz. Yöneticiler dahil hiç kimse anahtarınızı göremez."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Bu ileti, bir site yöneticisinin isteğiyle Netsensai Shield tarafından oluşturuldu."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Bu sayfa harici bir güvenlik taraması çalıştırmaz. Başlıkların etkinliği, Apache kuralları ve preload listesindeki yer burada doğrulanmaz."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Bu sayfa NETSENSAI Shield tarafından korunmaktadır."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Bu giriş adımının süresi doldu. Yeniden giriş yapın."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Bu giriş zaten tamamlandı veya süresi doldu. Yeniden giriş yapın."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Bu sitede çalışan bir e-posta ayarı yok. Eklentiler > Eklenti Ekle bölümünde “SMTP” araması yapın, böyle bir eklenti kurun ve posta kutunuzun bilgilerini girin."
+
+msgid "This site no longer uses the license."
+msgstr "Bu site artık lisansı kullanmıyor."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Bu adım, lisans etkinleştirildikten sonra açılır. Zaten çalışan koruma açık kalır."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Bu kullanıcı adı zaten kullanımda. Hiçbir hesap değiştirilmedi."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "Bu kullanıcının rolü 2FA gerektiriyor; bu nedenle geçiş süresinden sonra kurulum yeniden istenecek."
+
+msgid "Threat notifications"
+msgstr "Tehdit bildirimleri"
+
+msgid "To replace: %d"
+msgstr "Değiştirilecek: %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "Bu giriş için çok fazla deneme yapıldı. Yeniden giriş yapın."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "Son bir saatte bu türden çok fazla değişiklik yapıldı. Daha sonra tekrar deneyin."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "Aynı anda çok fazla kod denetleniyor. Bir süre bekleyip yeniden deneyin."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "Çok fazla kod gönderildi. Birkaç dakika bekleyin veya başka bir yöntem kullanın."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "Çok fazla hatalı kod (%1$d). Giriş kilitlendi. %2$s sonra tekrar deneyin."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "Çok fazla başarısız giriş denemesi. 15 dakika bekleyip tekrar deneyin."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "Çok fazla hatalı deneme. Birkaç dakika bekleyip tekrar deneyin."
+
+msgid "Traffic through Cloudflare"
+msgstr "Cloudflare üzerinden trafik"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Bu cihaza %d gün boyunca güvenin"
+msgstr[1] "Bu cihaza %d gün boyunca güvenin"
+
+msgid "Trust this device for 30 days"
+msgstr "Bu cihaza 30 gün boyunca güven"
+
+msgid "Trusted devices"
+msgstr "Güvenilir cihazlar"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Güvenilir cihazlar (gün, 0 = kapalı)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Güvenilir cihazlar HTTPS gerektirir; bu nedenle şimdilik bu sitede kapalı."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "Bu hesabın güvenilir cihazları kaldırıldı. Bir sonraki girişte kod gerekecek."
+
+msgid "Trusted devices removed"
+msgstr "Güvenilir cihazlar kaldırıldı"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Güvenilir cihazlar bir yönetici tarafından kaldırıldı"
+
+msgid "Trusted devices were forgotten."
+msgstr "Güvenilir cihazlar unutuldu."
+
+msgid "Trusted since"
+msgstr "Şu tarihten beri güvenilir"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel veya Authenticated Origin Pulls. Kimse doğrudan sunucuya bağlanarak Cloudflare'i atlayamaz."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Cloudflare’de DNS bölümünden açın, ardından alan adını satın aldığınız firmada DS kaydını ekleyin."
+
+msgid "Turn off 2FA"
+msgstr "2FA'yı kapat"
+
+msgid "Turn off email codes"
+msgstr "E-posta kodlarını kapat"
+
+msgid "Turn off two-factor sign-in"
+msgstr "İki adımlı girişi kapat"
+
+msgid "Turn on email codes"
+msgstr "E-posta kodlarını aç"
+
+msgid "Turn on two-factor sign-in"
+msgstr "İki adımlı girişi aç"
+
+msgid "Turned off"
+msgstr "Devre dışı"
+
+msgid "Turned off by the user"
+msgstr "Kullanıcı tarafından kapatıldı"
+
+msgid "Turned off: %s."
+msgstr "Kapatıldı: %s."
+
+msgid "Turned on"
+msgstr "Açıldı"
+
+msgid "Turned on: %s."
+msgstr "Açıldı: %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "Bunu kapatmak için parolanız gerekir. Koruma sekmesinden yapabilirsiniz."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Turnstile, formu kimin gönderdiğini kontrol eder. Botlar elenir, insanlar geçer."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Turnstile, bir formu insanın mı yoksa botun mu gönderdiğini kontrol eden ücretsiz bir Cloudflare aracıdır."
+
+msgid "Turnstile secret key"
+msgstr "Turnstile gizli anahtarı"
+
+msgid "Turnstile site key"
+msgstr "Turnstile site anahtarı"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "Bu hesap için iki adımlı giriş kurulumu gerekli, ancak başlatılamıyor: bu sitede kullanılabilir bir şifreleme anahtarı yok. Bir yöneticinin wp-config.php dosyasında NETSENSAI_SHIELD_2FA_KEYS tanımlaması gerekir."
+
+msgid "Two-factor setup is required for this account."
+msgstr "Bu hesap için iki adımlı giriş kurulumu gerekli."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "Bu hesap için iki adımlı giriş kurulumu gerekli. Kurulumu yapmak için giriş sayfası üzerinden giriş yapın."
+
+msgid "Two-factor sign-in"
+msgstr "İki adımlı giriş"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "İki adımlı giriş (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "İki adımlı giriş (2FA): kullanıcı tablosu, davetler, güvenilir cihazlar"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "İki adımlı giriş (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "İki adımlı giriş, parolanızdan sonra telefonunuzdan bir kod ister. Google Authenticator, Microsoft Authenticator, Authy, 1Password ve diğer TOTP uygulamalarıyla çalışır."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "İki adımlı giriş, parolanızdan sonra telefonunuzdan bir kod ister. Microsoft Authenticator, Google Authenticator, 2FAS ve diğer TOTP uygulamalarıyla çalışır."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "Bu hesap için iki adımlı giriş zaten açık."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "Hesabınız için iki adımlı giriş kapalı."
+
+msgid "Two-factor sign-in is on."
+msgstr "İki adımlı giriş açık."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "İki adımlı giriş açık. Yedek kodlarınızı şimdi kaydedin — yalnızca bir kez gösterilirler."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "Hesabınız için iki adımlı giriş zorunlu. “Telefonu değiştir” seçeneğini kullanın veya bir yöneticiden sıfırlamasını isteyin."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "Hesabın korunmaya devam etmesi için iki adımlı giriş ayarları korundu. Kullanıcı veya bir yönetici bunları kapatabilir."
+
+msgid "Two-factor sign-in turned off"
+msgstr "İki adımlı giriş kapatıldı"
+
+msgid "Two-factor sign-in turned on"
+msgstr "İki adımlı giriş açıldı"
+
+msgid "Two-factor sign-in was reset"
+msgstr "İki adımlı giriş sıfırlandı"
+
+msgid "Two-step sign-in"
+msgstr "İki adımlı giriş"
+
+msgid "Unknown device"
+msgstr "Bilinmeyen cihaz"
+
+msgid "Unknown language choice."
+msgstr "Bilinmeyen dil seçimi."
+
+msgid "Unknown update source"
+msgstr "Kaynağı bilinmiyor"
+
+msgid "Unread: %d"
+msgstr "Okunmamış: %d"
+
+msgid "Up to date."
+msgstr "Güncel."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "Güncel. Son sürümünün tarihi: %s."
+
+msgid "Update available"
+msgstr "Güncelleme var"
+
+msgid "Update waiting"
+msgstr "Güncelleme bekliyor"
+
+msgid "Updates"
+msgstr "Güncellemeler"
+
+msgid "Updates close known holes."
+msgstr "Güncellemeler bilinen açıkları kapatır."
+
+msgid "Updates from its author"
+msgstr "Geliştiricisi güncelliyor"
+
+msgid "Updates waiting: %d"
+msgstr "Güncelleme: %d"
+
+msgid "Usage rights"
+msgstr "Kullanım hakları"
+
+msgid "Use a backup code"
+msgstr "Bir yedek kod kullan"
+
+msgid "Use a code sent by email"
+msgstr "E-posta ile gönderilen kodu kullan"
+
+msgid "Use the authenticator app"
+msgstr "Kimlik doğrulama uygulamasını kullan"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Bir sonraki girişinizde aşağıdaki bilgileri kullanın. Öncekiler artık çalışmaz."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Müşteriler sitede veya mağazada hesap açabiliyorsa işe yarar. Aksi hâlde bu adımı atlayın."
+
+msgid "User"
+msgstr "Kullanıcı"
+
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+msgid "Users"
+msgstr "Kullanıcılar"
+
+msgid "Verify"
+msgstr "Doğrula"
+
+msgid "Version %s is available."
+msgstr "%s sürümü mevcut."
+
+msgid "View plans"
+msgstr "Paketleri görüntüle"
+
+msgid "Visible"
+msgstr "Görünür"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Ziyaretçiler sunucunuzdaki klasörlere göz atamaz."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Ziyaretçiler Cloudflare'e bağlanır, sunucunuza ise yalnızca Cloudflare bağlanır."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Ziyaretçiler sunucunun teknik iletilerini görmez."
+
+msgid "WAF firewall"
+msgstr "WAF güvenlik duvarı"
+
+msgid "Warning"
+msgstr "Uyarı"
+
+msgid "Warning:"
+msgstr "Uyarı:"
+
+msgid "Wazuh monitoring"
+msgstr "Wazuh izleme"
+
+msgid "Website"
+msgstr "Site"
+
+msgid "Website address"
+msgstr "Site adresi"
+
+msgid "What does PRO add?"
+msgstr "PRO ne ekliyor?"
+
+msgid "When"
+msgstr "Ne zaman"
+
+msgid "When bots still fill in the registration form."
+msgstr "Botlar kayıt formunu doldurmaya devam ettiğinde."
+
+msgid "When older content still uses http addresses."
+msgstr "Eski içerik hâlâ http adresleri kullandığında."
+
+msgid "When several people work on the site."
+msgstr "Sitede birden fazla kişi çalıştığında."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "Alan adı tarayıcı listesindeyse ilk ziyaret bile şifrelenir. Bu seçenek alan adını hazırlar; listeye başvuruyu siz yaparsınız."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "Mağaza gibi alt alan adlarınız da olduğunda."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "Eklentiyi sildiğinizde ayarları WordPress’te kalır. Yeniden yüklediğinizde her şey eskisi gibi çalışır."
+
+msgid "When you want to know where the attempts come from."
+msgstr "Denemelerin nereden geldiğini bilmek istediğinizde."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "Saldırıların artıp artmadığını görmek istediğinizde."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Bu PHP sürümünün hâlâ güvenlik düzeltmeleri alıp almadığını gösterir. Sürümü barındırma sağlayıcınız değiştirebilir."
+
+msgid "Will be saved:"
+msgstr "Kaydedilecekler:"
+
+msgid "With this option"
+msgstr "Bu seçenekle"
+
+msgid "Withdrawn"
+msgstr "Geri çekildi"
+
+msgid "Without this option"
+msgstr "Bu seçenek olmadan"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "WordPress iletiyi gönderemedi. Bilgileri bir dosyaya kaydedin."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "WordPress'te birçok sitenin ihtiyaç duymadığı arayüzler vardır. Yalnızca kullandıklarınızı açık bırakın."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "WordPress henüz güncelleme aramadı."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "WordPress'in son güncelleme araması: %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "WordPress'in günde iki kez güncelleme araması gerekir, ancak 3 günden uzun süredir bunu yapmadı. Zamanlanmış görevleri çalışmıyor olabilir."
+
+msgid "WordPress up to date"
+msgstr "Güncel WordPress"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "WordPress.org bu eklentiyi bir güvenlik sorunu nedeniyle kapattı."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "WordPress.org bu eklentiyi bir güvenlik sorunu nedeniyle kapattı (%s)."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "WordPress.org bu eklentiyi kapattı (%s)."
+
+msgid "WordPress.org closed this plugin."
+msgstr "WordPress.org bu eklentiyi kapattı."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "WordPress.org tüm sorgulara yanıt vermedi. Önceki sonuçlar korunuyor. Daha sonra tekrar deneyin."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "WordPress.org'da aynı klasör adına sahip farklı bir eklenti var: %s. Güncelleme yaparsanız sizin eklentinizin yerini o alır. Eklentinizin klasör adını değiştirin veya geliştiricisine sorun."
+
+msgid "Works with Cloudflare"
+msgstr "Cloudflare ile çalışır"
+
+msgid "Worth turning on"
+msgstr "Açmaya değer"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Kontrol panelinden çıkmadan önce yeni adresi not edin. Eski adres artık çalışmayacak."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Desteklendiği yerlerde bir Apache kuralı yazar. Sunucunun .htaccess geçersiz kılmalarına izin vermesi gerekir; yanıtı ayrıca doğrulayın."
+
+msgid "XML-RPC blocked"
+msgstr "XML-RPC engeli"
+
+msgid "You already have in Free"
+msgstr "Free’de zaten var"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "Bu kullanıcının iki adımlı girişini yönetmenize izin verilmiyor."
+
+msgid "You are not allowed to perform this action."
+msgstr "Bu işlemi gerçekleştirmenize izin verilmiyor."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Bu sayfayı Access üzerinden açtınız. wp-login.php adresini de kapsayıp kapsamadığını ayrıca denetleyin."
+
+msgid "You cannot sign in?"
+msgstr "Giriş yapamıyor musunuz?"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "2FA kullanması gereken rolleri seçer ve kişilere kurulum için süre verirsiniz."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "Giriş kodlarının bulunduğu telefon yanınızda değil"
+
+msgid "You do not remember the login address"
+msgstr "Giriş adresini hatırlamıyorsunuz"
+
+msgid "You do not remember the password"
+msgstr "Parolayı hatırlamıyorsunuz"
+
+msgid "You have signed in. You can continue your work."
+msgstr "Giriş yaptınız. Çalışmanıza devam edebilirsiniz."
+
+msgid "You have unsaved changes."
+msgstr "Kaydedilmemiş değişiklikleriniz var."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "Kaydedilmemiş değişiklikleriniz var. Dili değiştirip bunları silmek ister misiniz?"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "Paneli açmadan bir tehdit hakkında bilgi edinirsiniz."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Bu uç noktaya erişmek için oturum açmanız gerekir."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "Ücretsiz bir Cloudflare hesabına ve iki anahtara ihtiyacınız var. Sitenizin Cloudflare üzerinden çalışması gerekmez. Turnstile, ziyaretçi verilerini Cloudflare'e gönderir; bu yüzden onu gizlilik politikanıza ekleyin."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "Birinin denediğini görürsünüz, ama nereden denediğini göremezsiniz."
+
+msgid "Your access details"
+msgstr "Erişim bilgileriniz"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Hesabınızın geçerli bir e-posta adresi yok. WordPress profilinize ekleyin."
+
+msgid "Your account is now protected by its password only."
+msgstr "Hesabınız artık yalnızca parolasıyla korunuyor."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Hesabınızın artık her girişte bir koda ihtiyacı var."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Hesabınız 5 dakikalığına kilitlendi. Bu siz değilseniz parolanızı değiştirin."
+
+msgid "Your backup codes"
+msgstr "Yedek kodlarınız"
+
+msgid "Your current plan"
+msgstr "Mevcut paketiniz"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Yeni giriş bilgileriniz e-posta adresinize doğru yolda."
+
+msgid "Your other sessions were ended."
+msgstr "Diğer oturumlarınız sonlandırıldı."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "Kendi hesabınızda iki adımlı giriş yok; bu nedenle bu işlemleri yalnızca parolanız koruyor. Hesabınız için 2FA'yı açın."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Parolanız değişti; bu nedenle her cihaz yeniden bir koda ihtiyaç duyuyor."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Parolanız bu e-postaya eklenmedi. Netsensai Shield hiçbir zaman parola, belirteç veya oturum verisi göndermez."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Rolünüz iki adımlı girişi gerektiriyor. %d gün içinde kurun."
+msgstr[1] "Rolünüz iki adımlı girişi gerektiriyor. %d gün içinde kurun."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Giriş kodunuz: %1$s\n\nBu kod %2$d dakika geçerlidir ve yalnızca bir kez kullanılabilir. Giriş denemesinde bulunmadıysanız parolanızı değiştirin."
+
+msgid "Your sign-in details"
+msgstr "Giriş bilgileriniz"
+
+msgid "Your sign-in details have changed"
+msgstr "Giriş bilgileriniz değişti"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Giriş bilgileriniz değişti ancak WordPress iletiyi gönderemedi. Bilgileri Yardım sekmesinden bir dosyaya kaydedin."
+
+msgid "Your site"
+msgstr "Siteniz"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Sitenizin yabancı bir sayfada gösterilmesi"
+
+msgid "Your store"
+msgstr "Mağazanız"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] İki adımlı girişi kurun"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Giriş kodu"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] E-postayla giriş kodları kapatıldı"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Site erişim bilgileri"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Giriş bilgileriniz değişti"
+
+msgid "already configured in Shield"
+msgstr "Shield'de zaten yapılandırıldı"
+
+msgid "attack (example)"
+msgstr "saldırı (örnek)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "kimlik doğrulama uygulaması Two-Factor'da etkin değil"
+
+msgid "backup codes"
+msgstr "yedek kodlar"
+
+msgid "changed"
+msgstr "değiştirildi"
+
+msgid "create new codes soon"
+msgstr "yakında yeni kodlar oluşturun"
+
+msgid "database write failed"
+msgstr "veritabanı yazma işlemi başarısız oldu"
+
+msgid "imported before; a later reset stays in force"
+msgstr "daha önce içe aktarıldı; sonraki sıfırlama geçerli kalır"
+
+msgid "invalid authenticator key"
+msgstr "geçersiz kimlik doğrulama uygulaması anahtarı"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "Nis"
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "Ağu"
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "Ara"
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "Şub"
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "Oca"
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "Tem"
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "Haz"
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "Mar"
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "May"
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "Kas"
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "Eki"
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "Eyl"
+
+msgctxt "month name"
+msgid "April"
+msgstr "Nisan"
+
+msgctxt "month name"
+msgid "August"
+msgstr "Ağustos"
+
+msgctxt "month name"
+msgid "December"
+msgstr "Aralık"
+
+msgctxt "month name"
+msgid "February"
+msgstr "Şubat"
+
+msgctxt "month name"
+msgid "January"
+msgstr "Ocak"
+
+msgctxt "month name"
+msgid "July"
+msgstr "Temmuz"
+
+msgctxt "month name"
+msgid "June"
+msgstr "Haziran"
+
+msgctxt "month name"
+msgid "March"
+msgstr "Mart"
+
+msgctxt "month name"
+msgid "May"
+msgstr "Mayıs"
+
+msgctxt "month name"
+msgid "November"
+msgstr "Kasım"
+
+msgctxt "month name"
+msgid "October"
+msgstr "Ekim"
+
+msgctxt "month name"
+msgid "September"
+msgstr "Eylül"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "kimlik doğrulama uygulaması yok (yalnızca e-posta veya yedek kodlar) — Shield'de 2FA kurulmalı"
+
+msgid "no encryption key configured"
+msgstr "şifreleme anahtarı yapılandırılmamış"
+
+msgid "not known"
+msgstr "bilinmiyor"
+
+msgid "off"
+msgstr "kapalı"
+
+msgid "on"
+msgstr "açık"
+
+msgid "temporarily locked"
+msgstr "geçici olarak kilitlendi"
+
+msgid "turned off"
+msgstr "devre dışı"
+
+msgid "user no longer exists"
+msgstr "kullanıcı artık mevcut değil"
+
+msgid "visitors"
+msgstr "ziyaretçiler"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "Cum"
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "Pzt"
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "Cmt"
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "Paz"
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "Per"
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "Sal"
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "Çar"
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "Cuma"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "Pazartesi"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "Cumartesi"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "Pazar"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "Perşembe"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "Salı"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "Çarşamba"

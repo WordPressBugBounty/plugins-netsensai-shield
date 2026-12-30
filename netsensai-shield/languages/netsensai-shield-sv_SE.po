@@ -1,0 +1,2791 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: sv_SE\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "%1$d av %2$d alternativ är på"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Inget stoppade det. Detta skulle hjälpa: %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Stoppas av: %2$s."
+
+msgid "%d settings enabled"
+msgstr "%d inställningar aktiverade"
+
+msgid "%d times"
+msgstr "%d gånger"
+
+msgid "(opens in a new tab)"
+msgstr "(öppnas i en ny flik)"
+
+msgid "1. Scan the QR code"
+msgstr "1. Skanna QR-koden"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Inloggning och konton"
+
+msgid "2. Confirm with a code"
+msgstr "2. Bekräfta med en kod"
+
+msgid "2. WordPress access"
+msgstr "2. Åtkomst till WordPress"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "2FA hanteras av tillägget Two-Factor tills dess data har importerats och tillägget har inaktiverats."
+
+msgid "2FA of %s"
+msgstr "2FA för %s"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "2FA för det här kontot har återställts. Deras sessioner och betrodda enheter har avslutats; de måste konfigurera 2FA igen vid nästa inloggning."
+
+msgid "2FA of this account was turned off."
+msgstr "2FA för det här kontot har stängts av."
+
+msgid "2FA of users"
+msgstr "2FA för användare"
+
+msgid "2FA policy saved"
+msgstr "2FA-policyn har sparats"
+
+msgid "2FA required by role, with a grace period"
+msgstr "2FA krävs för roller, med en övergångsperiod"
+
+msgid "2FA required for chosen roles"
+msgstr "2FA krävs för valda roller"
+
+msgid "2FA reset"
+msgstr "Återställning av 2FA"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "Återställning av 2FA (WP-CLI)"
+
+msgid "2FA status"
+msgstr "2FA-status"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "2FA stoppar den vanliga inloggningen, men ett applikationslösenord går runt den."
+
+msgid "2FA turned off by an administrator"
+msgstr "2FA avstängt av en administratör"
+
+msgid "3. Server and browser"
+msgstr "3. Server och webbläsare"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Därefter får du reservkoder att använda när telefonen inte är tillgänglig."
+
+msgid "404 Not Found"
+msgstr "404 Hittades inte"
+
+msgid "5 failed sign-in codes detected"
+msgstr "5 misslyckade inloggningskoder upptäcktes"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "En bot öppnar mappen och ser alla filer."
+
+msgid "A bot tries password after password until one fits."
+msgstr "En bot provar lösenord efter lösenord tills ett stämmer."
+
+msgid "A code was sent to the email address of this account."
+msgstr "En kod har skickats till e-postadressen för det här kontot."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "En databasåtgärd misslyckades. Försök med raderingen igen."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "En främmande sida visar din webbplats inuti sig och lurar besökaren att klicka."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "En äldre eller ofullständig utgåva är installerad. Inaktivera den oönskade utgåvan manuellt och installera om eller uppdatera båda utgåvorna innan du växlar mellan dem."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "En äldre HSTS-konfiguration med includeSubDomains och preload är fortfarande aktiv. Headern bevaras tillfälligt för att inte störa webbplatsen. Flytta den avancerade HSTS-konfigurationen till webbservern, Cloudflare eller en hanterad lösning innan du inaktiverar den."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Ett meddelande skickades alldeles nyss. Vänta en minut innan du skickar ett till."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "En sida kan läsa in bilder via http, föråldrade objekt och en utbytt basadress för länkar."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "En telefonbyte väntar. Ange koden från den nya appen för att slutföra den, eller avbryt och behåll den nuvarande appen."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "En regelbunden sammanfattning av vad som hänt på dina webbplatser."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "Ett sparat värde på 0 håller betrodda enheter avstängda. Ange 30 för att visa alternativet ”Lita på den här enheten i 30 dagar” vid inloggning."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "En enkel adress avslöjar författarens namn, som ofta är samma som inloggningsnamnet."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "Ett stulet lösenord räcker för att komma in i instrumentpanelen."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "Det räcker inte med ett stulet lösenord för att logga in. Du bekräftar också med en kod från telefonen."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "En besökare som inte är inloggad får en 404-sida i stället för namnet."
+
+msgid "Access blocked"
+msgstr "Åtkomst blockerad"
+
+msgid "Access for the dashboard"
+msgstr "Access för instrumentpanelen"
+
+msgid "Access from outside"
+msgstr "Åtkomst utifrån"
+
+msgid "According to you"
+msgstr "Enligt dig"
+
+msgid "Account"
+msgstr "Konto"
+
+msgid "Account locked after failed codes"
+msgstr "Kontot låst efter felaktiga koder"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "Spårningen av kontonamnsbyten har bevarats för att återställning av åtkomst ska vara säker. En administratör måste åtgärda den kontoändringen innan spårningen tas bort."
+
+msgid "Activate 2FA"
+msgstr "Aktivera 2FA"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Aktivera Shield PRO för att ändra detta."
+
+msgid "Activate license"
+msgstr "Aktivera licens"
+
+msgid "Activated"
+msgstr "Aktiverad"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "Ytterligare HSTS för alla subdomäner"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Lägger till ett andra inloggningssteg med en autentiseringsapp (QR-kod), reservkoder och en valfri e-postkod. Inbyggt i Shield; inget annat tillägg behövs."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Lägger till säkerhetsheaders för webbläsaren. Testa inbäddat innehåll och skript efter att du har sparat. Serverns och cachens inställningar kan påverka det slutliga svaret."
+
+msgid "Administrator"
+msgstr "Administratör"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "Efter flera misstag i rad blockeras adressen i 15 minuter."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "När den har upphört kan användare med dessa roller utan 2FA bara öppna sidan för 2FA-konfiguration."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "Kontrollera inbäddade videor, kartor och betalningar när du har sparat."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "Öppna de viktigaste sidorna när du har sparat och kontrollera att inget har försvunnit."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "Testa formulär, butik och integrationer utloggad när du har sparat."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "Efter det första besöket väljer webbläsaren själv HTTPS, även för subdomäner."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "Efter importen ska du inaktivera tillägget Two-Factor. Till dess hanterar det fortfarande inloggningen och Shield 2FA förblir inaktivt."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "Efter lösenordet ber webbplatsen om en kod från din telefon. Den har inte tjuven."
+
+msgid "Alerts"
+msgstr "Aviseringar"
+
+msgid "All"
+msgstr "Alla"
+
+msgid "All protection settings stay as they were."
+msgstr "Alla skyddsinställningar förblir oförändrade."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Tillåtet som separata inloggningsuppgifter för integrationer"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Ta också bort den här användarens applikationslösenord"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "En extra Cloudflare-inloggning före wp-admin."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "En extra kontroll av registreringsformuläret. Den fungerar bara tillsammans med registreringsskyddet."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "En administratör ber dig konfigurera tvåstegsinloggning för ditt konto."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "En administratör tog bort de betrodda enheterna för ditt konto."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "En administratör kräver tvåstegsinloggning för det här kontot."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "En administratör återställde din 2FA. Konfigurera den igen."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "En administratör stängde av 2FA för ditt konto."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "En aktiverad inställning är en konfiguration, inte ett bevis på att varje begäran är skyddad. Spara ändringarna och kontrollera sedan den berörda funktionen."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "En gammal http-länk går utan kryptering, och någon på samma nätverk kan läsa trafiken."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "En annan kontoändring pågår. Försök igen."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Ett annat tillägg loggade in på ditt konto utan 2FA-koden. Om du inte känner igen detta, byt lösenord."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "Vem som helst kan be webbplatsen om en lista över författarna."
+
+msgid "Appearance"
+msgstr "Utseende"
+
+msgid "Application Passwords"
+msgstr "Applikationslösenord"
+
+msgid "Application password created"
+msgstr "Applikationslösenord skapat"
+
+msgid "Application passwords of this account were removed."
+msgstr "Applikationslösenorden för det här kontot har tagits bort."
+
+msgid "Application passwords off"
+msgstr "Applikationslösenord av"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Applikationslösenord borttagna av en administratör"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Applikationslösenord loggar in utan 2FA-kod. För att tillåta dem igen, bekräfta med ditt lösenord. Andra inställningar kräver inte detta."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Applikationslösenord går förbi 2FA. Utan dem kan ingen logga in den vägen."
+
+msgid "Application passwords stay disabled."
+msgstr "Applikationslösenord förblir inaktiverade."
+
+msgid "Apply Security Headers"
+msgstr "Tillämpa säkerhetsheaders"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Fråga ditt webbhotell varför webbplatsen inte skickar e-post."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "Vid nästa inloggning kan användaren bara öppna sidan för 2FA-konfiguration tills de har konfigurerat sin egen autentiseringsapp. Du ser aldrig deras nyckel."
+
+msgid "Attack addresses recorded"
+msgstr "Angreppsadresser loggas"
+
+msgid "Attack charts"
+msgstr "Attackdiagram"
+
+msgid "Attack on a known hole"
+msgstr "Angrepp mot ett känt säkerhetshål"
+
+msgid "Attack through XML-RPC"
+msgstr "Angrepp via XML-RPC"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Angripare provar uppenbara namn först, till exempel admin eller webbplatsens namn. Ett annat namn gör det svårare att gissa."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Begränsat antal försök och ett dolt fällfält stoppar botarna. Människor registrerar sig som vanligt."
+
+msgid "Authenticator app"
+msgstr "Autentiseringsapp"
+
+msgid "Authenticator app: on"
+msgstr "Autentiseringsapp: på"
+
+msgid "Authenticator phone changed"
+msgstr "Telefonen för autentiseringsappen ändrad"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Hemligheter för autentiseringsappen krypteras med installationsnyckeln från wp-config.php. Förvara en kopia av den nyckeln utanför den här servern."
+
+msgid "Author"
+msgstr "Författare"
+
+msgid "Author names protected"
+msgstr "Skyddade författarnamn"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Automatiskt (språk i WordPress-profilen)"
+
+msgid "Automatic event analysis"
+msgstr "Automatisk händelseanalys"
+
+msgid "Automatically — %s"
+msgstr "Automatiskt — %s"
+
+msgid "Available in PRO"
+msgstr "Finns i PRO"
+
+msgid "Back"
+msgstr "Tillbaka"
+
+msgid "Back to sign in"
+msgstr "Tillbaka till inloggningen"
+
+msgid "Back to users"
+msgstr "Tillbaka till användare"
+
+msgid "Backup"
+msgstr "Säkerhetskopia"
+
+msgid "Backup code"
+msgstr "Reservkod"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Reservkoder: %d oanvänd"
+msgstr[1] "Reservkoder: %d oanvända"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Nedan finns de uppgifter som krävs för att logga in i din WordPress-instrumentpanel."
+
+msgid "Block XML-RPC"
+msgstr "Blockera XML-RPC"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Blockerar eller kontrollerar utvald trafik, till exempel anrop till wp-login.php."
+
+msgid "Blocked for users with 2FA"
+msgstr "Blockerat för användare med 2FA"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Blockerar en adress i 15 minuter efter 20 misslyckade inloggningar, och ett användarnamn från en adress efter 5. Gäller inloggningssidan, XML-RPC och applikationslösenord. Inget blockeras för gott, och en angripare kan inte låsa ett användarnamn för andra."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Blockerar uppräkning av författare via publika författararkiv. Länkar till författare kan bli otillgängliga när funktionen är aktiv."
+
+msgid "Bots and people send the same form."
+msgstr "Botar och människor skickar samma formulär."
+
+msgid "Bots create one account after another."
+msgstr "Botar skapar det ena kontot efter det andra."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Botar skickar hundratals lösenord genom det gamla gränssnittet."
+
+msgid "Browser"
+msgstr "Webbläsare"
+
+msgid "Browsing folders"
+msgstr "Bläddring i mappar"
+
+msgid "By"
+msgstr "Av"
+
+msgid "Cancel"
+msgstr "Avbryt"
+
+msgid "Cancel and sign in again"
+msgstr "Avbryt och logga in igen"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Kan du inte skanna? Ange den här nyckeln manuellt (tidsbaserad):"
+
+msgid "Central service"
+msgstr "Centraltjänst"
+
+msgid "Change Login URL"
+msgstr "Ändra inloggnings-URL"
+
+msgid "Change login address"
+msgstr "Ändra inloggningsadress"
+
+msgid "Change of e-mail address"
+msgstr "Ändring av e-postadress"
+
+msgid "Change phone"
+msgstr "Byt telefon"
+
+msgid "Change settings"
+msgstr "Ändra inställningar"
+
+msgid "Change the administrator username"
+msgstr "Byt administratörens användarnamn"
+
+msgid "Changed login address"
+msgstr "Ändrad inloggningsadress"
+
+msgid "Changed: %s."
+msgstr "Ändrat: %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "Byter användarnamn på kontot admin eller, om det inte finns, på ditt eget konto. Lösenordet är detsamma. Att stänga av detta återställer det tidigare namnet. I ett nätverk kan endast superadministratören ändra det."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "Att ändra e-postadressen för ett konto med tvåstegsinloggning kräver ditt nuvarande lösenord och en aktuell kod. Lämna dessa fält tomma vid andra ändringar."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Att ändra inloggnings-URL:en hjälper till att skydda din webbplats mot brute force-attacker som riktar sig mot standardslutpunkten wp-login.php. Om standard-URL:en förblir oförändrad kan angripare enkelt rikta in sig på den för att försöka knäcka lösenord eller genomföra credential stuffing-attacker."
+
+msgid "Check"
+msgstr "Kontrollera"
+
+msgid "Check every day"
+msgstr "Kontrollera varje dag"
+
+msgid "Check first"
+msgstr "Kontrollera först"
+
+msgid "Check now"
+msgstr "Kontrollera nu"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "”Kontrollera nu” kör den vanliga uppdateringskontrollen i WordPress och frågar sedan den offentliga WordPress.org-katalogen om varje tillägg utifrån dess mappnamn. Den visar ålder och om tillägg har stängts, men söker inte efter kända säkerhetshål i en viss version. Den dagliga kontrollen visar nya problem under klockan."
+
+msgid "Check these plugins: %s."
+msgstr "Kontrollera de här tilläggen: %s."
+
+msgid "Checked: %s."
+msgstr "Kontrollerat: %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Kontrollerar tillägg: %1$d av %2$d"
+
+msgid "Checking…"
+msgstr "Kontrollerar…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "Kontrollerar registreringar av nya konton i WordPress-formuläret och i WooCommerce, med gränser för försök och ett dolt fällfält. När den slås på används de rekommenderade inställningarna; du kan ändra dem under Avancerade inställningar. Beställningar utan konto kontrolleras aldrig."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Kontrollerar om det är en människa eller en bot som skickar registreringsformuläret. Det fungerar även när webbplatsen inte går via Cloudflare."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Välj ”Kontrollera nu” för att fråga WordPress.org om tillägget."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Välj ett alternativ för att se vad det skyddar mot och var du slår på det."
+
+msgid "Close"
+msgstr "Stäng"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "Stäng onödiga vägar in i WordPress"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Stänger ett gammalt gränssnitt som ofta används för att gissa lösenord."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Cloudflare är ett varumärke och/eller registrerat varumärke som tillhör Cloudflare, Inc. i USA och andra jurisdiktioner. Netsensai Shield är en fristående produkt; Cloudflare varken tillverkar, rekommenderar eller stöder den."
+
+msgid "Cloudflare® services"
+msgstr "Cloudflare®-tjänster"
+
+msgid "Code from the app"
+msgstr "Kod från appen"
+
+msgid "Code sent by email (weaker)"
+msgstr "Kod skickad via e-post (svagare)"
+
+msgid "Codes could not be created."
+msgstr "Koderna kunde inte skapas."
+
+msgid "Collecting user names"
+msgstr "Insamling av användarnamn"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Jämför PRO och planerad Cloud samtidigt som du behåller ditt befintliga Free-skydd."
+
+msgid "Compare plans"
+msgstr "Jämför paket"
+
+msgid "Content Security Policy (CSP)"
+msgstr "Content Security Policy (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "Innehållspolicy (CSP)"
+
+msgid "Contributor"
+msgstr "Bidragsgivare"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Styr den ytterligare policyn för webbläsarens innehåll. Testa inbäddat innehåll efter att du har sparat. En uttrycklig serverpolicy kan fortfarande gälla."
+
+msgid "Copied"
+msgstr "Kopierat"
+
+msgid "Copied."
+msgstr "Kopierad."
+
+msgid "Copy key"
+msgstr "Kopiera nyckel"
+
+msgid "Copy link"
+msgstr "Kopiera länk"
+
+msgid "Copy login address"
+msgstr "Kopiera inloggningsadressen"
+
+msgid "Create new backup codes"
+msgstr "Skapa nya reservkoder"
+
+msgid "Current code or backup code"
+msgstr "Aktuell kod eller reservkod"
+
+msgid "Current password"
+msgstr "Nuvarande lösenord"
+
+msgid "Custom rules"
+msgstr "Egna regler"
+
+msgid "DDoS protection"
+msgstr "DDoS-skydd"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Dagliga diagram visar hur många försök som gjordes och när."
+
+msgid "Dark"
+msgstr "Mörk"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Inloggning i instrumentpanelen med ett stulet lösenord"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Deactivate the edition without priority"
+msgstr "Inaktivera utgåvan utan prioritet"
+
+msgid "Detected"
+msgstr "Upptäckt"
+
+msgid "Device"
+msgstr "Enhet"
+
+msgid "Device removed"
+msgstr "Enhet borttagen"
+
+msgid "Device trusted"
+msgstr "Enhet betrodd"
+
+msgid "Devices removed after password change"
+msgstr "Enheter borttagna efter lösenordsbyte"
+
+msgid "Diagnostics"
+msgstr "Diagnostik"
+
+msgid "Diagnostics and local events"
+msgstr "Diagnostik och lokala händelser"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "Katalogindexering gör det möjligt för angripare att lista och komma åt filer i kataloger som saknar indexfil, vilket exponerar känsliga filer och konfigurationer. Om katalogindexering inte är inaktiverad kan angripare genomföra Directory Traversal-attacker och få åtkomst till konfigurationsfiler, loggar eller till och med databaser."
+
+msgid "Disable Application Passwords"
+msgstr "Inaktivera applikationslösenord"
+
+msgid "Disable Default Admin"
+msgstr "Inaktivera standardkontot Admin"
+
+msgid "Disable Directory Indexing"
+msgstr "Inaktivera katalogindexering"
+
+msgid "Disable File Editor"
+msgstr "Inaktivera filredigeraren"
+
+msgid "Disable WP API JSON"
+msgstr "Inaktivera WP API JSON"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "Inaktivera WordPress-applikationslösenord"
+
+msgid "Disable XML-RPC"
+msgstr "Inaktivera XML-RPC"
+
+msgid "Disable directory listing"
+msgstr "Inaktivera kataloglistning"
+
+msgid "Disable the file editor"
+msgstr "Inaktivera filredigeraren"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "Inaktiverar redigering av teman och tillägg i WordPress-instrumentpanelen."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Inaktiverar detta fjärrgränssnitt. Kontrollera eventuella publiceringsverktyg som är beroende av det."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "Att inaktivera WP API JSON kan skydda din webbplats mot obehörig åtkomst till känsliga data via API:et. Om det lämnas aktiverat kan hackare utnyttja WP API JSON för att samla in information om din webbplats struktur eller genomföra uppräkningsattacker mot användare, vilket kan leda till brute force-attacker."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "Att inaktivera XML-RPC blockerar obehöriga försök till fjärråtkomst, vilket kan förbättra säkerheten. Om XML-RPC förblir aktiverat kan hackare försöka genomföra DDoS-attacker genom att skicka många förfrågningar eller brute force-attacker mot lösenord för att få kontroll över din webbplats."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Att inaktivera applikationslösenord skyddar mot att obehöriga åtkomster till din webbplats API skapas. Om de lämnas aktiverade kan hackare utnyttja applikationslösenord för att få varaktig åtkomst till din webbplats, vilket gör det möjligt för dem att köra obehöriga API-anrop eller till och med höja sina behörigheter."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "Att inaktivera filredigeraren i WP-instrumentpanelen förhindrar obehöriga eller oavsiktliga kodändringar. Om den lämnas aktiverad kan angripare som får åtkomst till din adminpanel injicera skadlig kod i dina tema- eller tilläggsfiler, vilket kan leda till att webbplatsen förvanskas eller att skadlig programvara installeras."
+
+msgid "Do not enter passwords or codes."
+msgstr "Ange inte lösenord eller koder."
+
+msgid "Do not update"
+msgstr "Uppdatera inte"
+
+msgid "Download as text file"
+msgstr "Ladda ner som textfil"
+
+msgid "During the subscription"
+msgstr "Under prenumerationen"
+
+msgid "During the subscription; security releases always"
+msgstr "Under prenumerationen; säkerhetsuppdateringar alltid"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Varje kod fungerar en gång. Förvara dem på en säker plats, skilt från telefonen."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Varje kod fungerar en gång. Förvara dem på en säker plats, skilt från telefonen. De visas inte igen."
+
+msgid "Editor"
+msgstr "Redaktör"
+
+msgid "Email code (weaker backup): off"
+msgstr "E-postkod (svagare reservmetod): av"
+
+msgid "Email code (weaker backup): on"
+msgstr "E-postkod (svagare reservmetod): på"
+
+msgid "Email codes are disabled."
+msgstr "E-postkoder har inaktiverats."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "E-postkoder har aktiverats som reservmetod."
+
+msgid "Email codes off"
+msgstr "E-postkoder av"
+
+msgid "Email codes on"
+msgstr "E-postkoder på"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Aktivera endast när HTTPS fungerar på domänen och alla subdomäner. Befintlig HSTS från Free behålls separat; dess grundläggande policy följer säkerhetsheaders."
+
+msgid "Enabled on %s."
+msgstr "Aktiverad %s."
+
+msgid "Encryption key"
+msgstr "Krypteringsnyckel"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Krypterar och verifierar även anslutningen mellan Cloudflare och din server."
+
+msgid "Encrypts the connection with your site."
+msgstr "Krypterar anslutningen till din webbplats."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Ange en aktuell kod från din autentiseringsapp eller en oanvänd reservkod. En kod som redan har använts för att logga in fungerar igen först efter nästa 30-sekundersperiod."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "Ange en anledning till att 2FA stängs av (upp till 120 tecken)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "Ange ett giltigt, unikt användarnamn som skiljer sig från admin."
+
+msgid "Enter new admin login"
+msgstr "Ange ny administratörsinloggning"
+
+msgid "Enter new login URL"
+msgstr "Ange ny inloggnings-URL"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Ange en av dina reservkoder. Varje kod fungerar en gång."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Ange en av dina reservkoder. Om du inte har någon, be en annan administratör att återställa tvåstegsinloggningen för ditt konto."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "Ange den 6-siffriga koden från e-postmeddelandet. E-post är en svagare metod än en autentiseringsapp."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Ange den 6-siffriga koden från din autentiseringsapp."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Ange den sexsiffriga koden som appen visar och tryck på ”Aktivera 2FA”."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Ange ditt nuvarande lösenord och en aktuell kod om ditt konto använder 2FA."
+
+msgid "Erase personal data"
+msgstr "Radera personuppgifter"
+
+msgid "Error"
+msgstr "Fel"
+
+msgid "Event"
+msgstr "Händelse"
+
+msgid "Event analysis"
+msgstr "Händelseanalys"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Händelser sorteras så att du kan se vad som behöver uppmärksamhet."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Alla botar vet var inloggningssidan finns."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Varje ändring kräver ditt nuvarande lösenord och en aktuell kod (eller en oanvänd reservkod)."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Varje enhet för den här användaren kommer att begära en kod vid nästa inloggning."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Alla subdomäner måste fungera via HTTPS. Webbläsare kommer ihåg detta länge."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Var och en slår på 2FA själv. Ett enda konto utan 2FA räcker för en tjuv."
+
+msgid "Existing Free protections"
+msgstr "Befintligt Free-skydd"
+
+msgid "Exit full screen"
+msgstr "Avsluta helskärm"
+
+msgid "Expires"
+msgstr "Går ut"
+
+msgid "Explore Cloud"
+msgstr "Se funktionerna i Cloud"
+
+msgid "Export personal data"
+msgstr "Exportera personuppgifter"
+
+msgid "Failed sign-in limit"
+msgstr "Gräns för felinloggningar"
+
+msgid "Fake accounts"
+msgstr "Falska konton"
+
+msgid "Feature"
+msgstr "Funktion"
+
+msgid "File editor off"
+msgstr "Filredigerare av"
+
+msgid "Filter anonymous REST access"
+msgstr "Filtrera anonym REST-åtkomst"
+
+msgid "Fine"
+msgstr "Allt väl"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Lägg först till i din integritetspolicy att IP-adresser registreras."
+
+msgid "First steps"
+msgstr "Första stegen"
+
+msgid "Flood of traffic"
+msgstr "Trafikflod"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "För avancerade användare. Det kan ta månader att ångra."
+
+msgid "For shops and sites where people create accounts."
+msgstr "För butiker och webbplatser där besökare skapar konton."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "Under prenumerationsperioden; Free-skydd och inställningar finns kvar därefter."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "Under prenumerationsperioden; köpta PRO-rättigheter består."
+
+msgid "Forbidden"
+msgstr "Förbjudet"
+
+msgid "Force a password change"
+msgstr "Tvinga fram ett lösenordsbyte"
+
+msgid "Forget trusted devices"
+msgstr "Glöm betrodda enheter"
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Free and PRO"
+msgstr "Free och PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Free täpper till de vanligaste svagheterna och är komplett i sig. PRO är för webbplatser som behöver mer. Välj en rad för att se skillnaden."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Free omfattar bara den här webbplatsens domän. En gammal http-länk till en underdomän går utan kryptering."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Free registrerar inte varifrån försöken kommer."
+
+msgid "Free edition"
+msgstr "Free-utgåvan"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Free har ingen tidsgräns och kräver ingen licens. PRO är ett separat tillägg med prenumeration; när den upphör finns skydden och inställningarna i Free kvar."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Free är aktiv för hela nätverket och har prioritet. Om konflikten löses inaktiveras PRO utan att dess inställningar tas bort."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Free skyddar webbplatsen men visar inte hur många försök som gjordes."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "Därefter loggar du in med det nya namnet. Lösenordet är detsamma."
+
+msgid "Full check: %s."
+msgstr "Fullständig kontroll: %s."
+
+msgid "Full screen"
+msgstr "Helskärm"
+
+msgid "Get Shield PRO"
+msgstr "Skaffa Shield PRO"
+
+msgid "Go to homepage"
+msgstr "Gå till startsidan"
+
+msgid "Go to login"
+msgstr "Gå till inloggningen"
+
+msgid "Go to this option"
+msgstr "Gå till alternativet"
+
+msgid "Grace period (days)"
+msgstr "Övergångsperiod (dagar)"
+
+msgid "HSTS for subdomains"
+msgstr "HSTS för subdomäner"
+
+msgid "HSTS preload directive"
+msgstr "HSTS preload-direktiv"
+
+msgid "Help and access"
+msgstr "Hjälp och åtkomst"
+
+msgid "Hidden errors"
+msgstr "Dolda felmeddelanden"
+
+msgid "Hidden folder lists"
+msgstr "Dolt mappinnehåll"
+
+msgid "Hidden server"
+msgstr "Dold server"
+
+msgid "Hide this offer"
+msgstr "Dölj det här erbjudandet"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Döljer standardinloggningssökvägarna. Detta begränsar inte antalet lösenordsförsök. Behåll din återställningsadress."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Döljer den vanliga inloggningssidan för enkla botar. Det begränsar inte lösenordsgissning."
+
+msgid "History"
+msgstr "Historik"
+
+msgid "How to get the Turnstile keys"
+msgstr "Så får du Turnstile-nycklarna"
+
+msgid "I do not have it"
+msgstr "Jag har inte detta"
+
+msgid "I have saved the codes"
+msgstr "Jag har sparat koderna"
+
+msgid "I have this on"
+msgstr "Jag har detta på"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Om en användare på din webbplats ber om en kopia eller radering av sina uppgifter, använd verktygen i WordPress. De omfattar även det som Shield lagrar."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Om konflikten kvarstår, inaktivera utgåvan utan prioritet manuellt på skärmen Tillägg."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Om du inte gjorde den här ändringen, byt lösenord genast."
+
+msgid "Import %d users from Two-Factor"
+msgstr "Importera %d användare från Two-Factor"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Importera från tillägget Two-Factor"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "Importerade %1$d av %2$d användare. Användare behåller sina poster för autentiseringsappen och sina reservkoder."
+
+msgid "Imported from Two-Factor"
+msgstr "Importerad från Two-Factor"
+
+msgid "In Free"
+msgstr "I Free"
+
+msgid "In PRO"
+msgstr "I PRO"
+
+msgid "In development"
+msgstr "Under utveckling"
+
+msgid "In preparation"
+msgstr "Under förberedelse"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "Öppna wp-content/plugins i filhanteraren hos ditt webbhotell och byt namn på mappen %1$s. Shield stängs av och du kan logga in via %2$s igen. Återställ sedan namnet och slå på Shield igen."
+
+msgid "Inactive"
+msgstr "Inaktiv"
+
+msgid "Included"
+msgstr "Ingår"
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Installed, not active"
+msgstr "Installerad, inte aktiv"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Integrationer som loggar in med ett applikationslösenord slutar fungera."
+
+msgid "Internet: customers and attacks"
+msgstr "Internet: kunder och angrepp"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Ogiltig begäran om konfliktlösning av utgåva. Uppdatera sidan och försök igen."
+
+msgid "Invalid nonce."
+msgstr "Ogiltig nonce."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Ogiltig eller redan använd kod. Återstående försök: %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Ogiltigt värde eller en upptagen inloggningssökväg. Den tidigare inställningen behölls."
+
+msgid "Invitation sent"
+msgstr "Inbjudan skickad"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Inbjudan skickad. Kontot måste också konfigurera 2FA vid nästa inloggning. Meddelandet innehåller ingen nyckel eller QR-kod."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "Det använder inte WordPress.org, så dess ålder kan inte kontrolleras här."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "Det får inga rättningar därifrån. Ta bort det och välj en ersättare."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "Har väntat i %d dag."
+msgstr[1] "Har väntat i %d dagar."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "Det finns inte i WordPress.org-katalogen och anger ingen annan källa för uppdateringar. Fråga utvecklaren hur du får rättningar."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "Det är inaktiverat, men filerna finns kvar på servern. Ta bort det om du inte behöver det."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "Det kräver PHP %s eller senare. Ditt webbhotell kan ändra versionen."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "Kräver WordPress %s eller senare. Uppdatera WordPress först."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "Den loggar in utan en 2FA-kod. Om det inte var du, återkalla den i din profil."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "Oftast sköter det sig självt, utan att man behöver skriva av bokstäver eller välja bilder. I Shield skyddar det registreringsformuläret mot falska konton som skapas i stor skala."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "Den senaste versionen är från %s, så det kan hända att ingen längre täpper till säkerhetshål. Överväg en ersättare som fortfarande utvecklas."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Förvara reservkoderna på ett säkert ställe. Inställningen gäller ditt eget konto."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Spara dem på ett säkert ställe, särskilt om du har ändrat inloggningsadressen. Utan den hittar du inte inloggningssidan."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Förvara det här meddelandet på en säker plats och dela det inte med tredje part."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Behåller WordPress-behörigheter för inloggade användare. Kontrollera dina formulär, din butik och publika integrationer efter att du har ändrat den här inställningen."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Sparar den fullständiga IP-adressen för misslyckade inloggningar och nekade anrop i 30 dagar och visar dem på fliken Diagnostik. En IP-adress är en personuppgift: beskriv detta i din integritetspolicy innan du slår på det."
+
+msgid "Language"
+msgstr "Språk"
+
+msgid "Last used"
+msgstr "Senast använd"
+
+msgid "Leaked password detection"
+msgstr "Upptäckt av läckta lösenord"
+
+msgid "Learn more"
+msgstr "Läs mer"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "Låt detta vara av om du använder Jetpack eller WordPress mobilapp."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "Låt detta vara av om webbplatsen använder författarsidor."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Gör att en användare kan hoppa över koden på en enhet som de har valt att lita på, under högst så här många dagar. Enheten hoppar aldrig över lösenordet. Användare kan ta bort sina enheter, och en administratör kan ta bort alla enheter för ett konto."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Gör att du kan återställa webbplatsen efter ett haveri eller intrång. Tillägget kan inte känna av om det finns någon säkerhetskopia."
+
+msgid "Level 1: Basic Security"
+msgstr "Nivå 1: Grundläggande säkerhet"
+
+msgid "Level 2: Intermediate Security"
+msgstr "Nivå 2: Medelhög säkerhet"
+
+msgid "Level 3: Advanced Security"
+msgstr "Nivå 3: Avancerad säkerhet"
+
+msgid "License"
+msgstr "Licens"
+
+msgid "License activated"
+msgstr "Licens aktiverad"
+
+msgid "License deactivated"
+msgstr "Licens inaktiverad"
+
+msgid "Limit failed sign-ins"
+msgstr "Begränsa misslyckade inloggningar"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Begränsar hur många anrop en adress får skicka, till exempel till inloggningssidan."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Länk för en meddelandeapp (inloggningsadressen; den innehåller ingen nyckel eller QR-kod)"
+
+msgid "List of attacking addresses"
+msgstr "Lista över angripande adresser"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Läser in sidans element via HTTPS och blockerar föråldrade objekt och en utbytt basadress för länkar."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Lokalt WordPress-skydd, under din kontroll."
+
+msgid "Local diagnostics"
+msgstr "Lokal diagnostik"
+
+msgid "Local protection"
+msgstr "Lokalt skydd"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Lokalt skydd skickar som standard inga säkerhetshändelser till NETSENSAI. Inställningar, spårning av kontonamnsbyten och avfärdade aviseringar lagras i WordPress. När inloggningsadressen eller användarnamnet för en administratör ändras, eller när administratören ber om det, skickar WordPress inloggningsuppgifterna utan lösenord till kontots e-postadress. PRO behåller ackumulerade sammanlagda räknare tills data uttryckligen tas bort, dagliga räknare i upp till 120 dagar och pseudonymiserade detektionsfönster i upp till 10 minuter; dessa är inte bevis på att attacker har blockerats. Valfri överföring till Cloud kräver en uttrycklig anslutning och skickar händelsetyp, tid, antal samt installations- och klientidentifierare, utan begärandeinnehåll, lösenord, cookies eller kortuppgifter. Den lokala kön är begränsad till 100 händelser och en åldersgräns på 24 timmar, och rensas varje timme när WordPress cron körs. Hostingloggar, serverns nycklar, lagringstid på tjänstens sida och säkerhetskopior administreras separat. Operatören måste lägga till den faktiska tjänsteleverantören, syftet och villkoren för lagringstid innan en riktig tjänst aktiveras. Avinstallation behåller inställningar och rättigheter om inte uttrycklig radering har valts. WordPress verktyg för integritet exporterar eller tar bort tillhörande inställningar; nödvändig spårning för återställning av åtkomst redovisas som bevarad."
+
+msgid "Login address"
+msgstr "Inloggningsadress"
+
+msgid "Login address suffix"
+msgstr "Suffix för inloggningsadress"
+
+msgid "Looking for updates…"
+msgstr "Söker efter uppdateringar…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Gör det svårare för oautentiserade besökare att upptäcka kontonamn och ID:n via författararkiv och REST API. Det döljer inte författarnamn som medvetet publicerats på webbplatsen."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Gör det svårare att förfalska adressen till din domän."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Gör det svårare att läsa ut användarnamn från författarsidor."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Gör det svårare för enkla botar som Cloudflare känner igen."
+
+msgid "Manage"
+msgstr "Hantera"
+
+msgid "Manage 2FA of this user"
+msgstr "Hantera 2FA för den här användaren"
+
+msgid "Manage my 2FA"
+msgstr "Hantera mitt 2FA"
+
+msgid "Manage two-factor sign-in"
+msgstr "Hantera tvåstegsinloggning"
+
+msgid "Many registration attempts"
+msgstr "Många registreringsförsök"
+
+msgid "Mark all as read"
+msgstr "Markera alla som lästa"
+
+msgid "Mark as read"
+msgstr "Markera som läst"
+
+msgid "Missing"
+msgstr "Saknas"
+
+msgid "Monitoring"
+msgstr "Övervakning"
+
+msgid "Monthly reports"
+msgstr "Månadsrapporter"
+
+msgid "Monthly security reports"
+msgstr "Månatliga säkerhetsrapporter"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "De flesta angrepp börjar med att någon gissar lösenordet. Tvåstegsinloggning och gränsen för misslyckade försök hjälper mest."
+
+msgid "Move to notifications"
+msgstr "Flytta till notiser"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Flyttar nycklar för autentiseringsappen och reservkoder till Shield (krypterade). Ingen behöver skanna en ny QR-kod. Two-Factor-data raderas inte; om du kör importen igen hoppas användare som redan finns i Shield över."
+
+msgid "My 2FA"
+msgstr "Mitt 2FA"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD: rensningen slutfördes inte. Data har sparats för ett nytt försök; kontrollera databasen och filbehörigheterna."
+
+msgid "NETSENSAI information and contact"
+msgstr "NETSENSAI-information och kontakt"
+
+msgid "Need attention"
+msgstr "Behöver åtgärdas"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Netsensai Shield Free och PRO är båda markerade som aktiva. Endast en utgåva kan köras. Lös den här konflikten innan du växlar utgåva. Inga inställningar har tagits bort."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Netsensai Shield Free och PRO kan inte vara aktiva samtidigt. Inaktivera den för närvarande aktiva utgåvan innan du aktiverar den här utgåvan."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Netsensai Shield Free inaktiverades för att lösa en konflikt mellan utgåvor. PRO förblir aktiv. Alla inställningar har bevarats."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Netsensai Shield Free laddades inte för att förhindra en konflikt mellan utgåvor. Lös konflikten i administrationsskärmen för tillägg."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Netsensai Shield PRO inaktiverades för att lösa en konflikt mellan utgåvor. Free förblir aktiv. Alla inställningar har bevarats."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Netsensai Shield kunde inte starta eftersom installationen är ofullständig. Installera om den här utgåvan innan du aktiverar den. Inga inställningar har tagits bort."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Netsensai Shield kräver en MySQL- eller MariaDB-databas. Den här databasen stöder inte de namngivna lås (GET_LOCK) som Shield använder för att skydda sina inställningar, så tillägget aktiverades inte."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Netsensai Shield skickar det här meddelandet efter varje ändring av inloggningsadressen eller användarnamnet."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Netsensai-Shield skyddar den här webbplatsen"
+
+msgid "New"
+msgstr "Ny"
+
+msgid "New administrator username"
+msgstr "Nytt administratörsanvändarnamn"
+
+msgid "New application password"
+msgstr "Nytt applikationslösenord"
+
+msgid "New backup codes"
+msgstr "Nya reservkoder"
+
+msgid "New backup codes created"
+msgstr "Nya reservkoder skapade"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "Nya reservkoder har skapats. Tidigare koder fungerar inte längre."
+
+msgid "New username for the account %s"
+msgstr "Nytt användarnamn för kontot %s"
+
+msgid "Next"
+msgstr "Nästa"
+
+msgid "No changes in this step."
+msgstr "Inga ändringar i det här steget."
+
+msgid "No changes to save"
+msgstr "Inga ändringar att spara"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Ingen krypteringsnyckel är tillgänglig, så 2FA kan inte aktiveras. Se inställningarna för Shield 2FA."
+
+msgid "No events yet."
+msgstr "Inga händelser ännu."
+
+msgid "No longer developed"
+msgstr "Utvecklas inte längre"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Inga notiser ännu. Slutförda åtgärder och säkerhetshändelser visas här."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Inga betrodda enheter. Du kan lita på en enhet på kodskärmen vid inloggning."
+
+msgid "No unsaved changes."
+msgstr "Inga osparade ändringar."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Ingen användbar nyckel. Definiera NETSENSAI_SHIELD_2FA_KEYS i wp-config.php eller konfigurera unika WordPress-salter; tills dess kan ingen aktivera 2FA."
+
+msgid "No users found."
+msgstr "Inga användare hittades."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "Ingen kan ännu konfigurera 2FA på den här webbplatsen: den saknar en användbar krypteringsnyckel. Se inställningarna för 2FA."
+
+msgid "Not Found"
+msgstr "Hittades inte"
+
+msgid "Not active"
+msgstr "Inte aktiv"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Inte aktiv ännu. Omfattning, priser och villkor bekräftas före lansering."
+
+msgid "Not available:"
+msgstr "Inte tillgängliga:"
+
+msgid "Not checked yet"
+msgstr "Inte kontrollerat ännu"
+
+msgid "Not detected"
+msgstr "Inte upptäckt"
+
+msgid "Not found."
+msgstr "Hittades inte."
+
+msgid "Not included"
+msgstr "Ingår inte"
+
+msgid "Not known"
+msgstr "Okänt"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Inget är påslaget ännu. Skyddsinställningarna öppnas efter aktivering."
+
+msgid "Nothing works"
+msgstr "Ingenting fungerar"
+
+msgid "Notification history"
+msgstr "Historik för notiser"
+
+msgid "Notifications"
+msgstr "Notiser"
+
+msgid "Notifications, unread: %d"
+msgstr "Notiser, olästa: %d"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Off"
+msgstr "Av"
+
+msgid "Offers"
+msgstr "Erbjudanden"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Gamla och övergivna tillägg är en vanlig väg in på WordPress-webbplatser. Här ser du vilka som behöver uppdateras eller bytas ut."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Gamla tillägg och teman är en vanlig väg in på en WordPress-webbplats."
+
+msgid "On"
+msgstr "På"
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Ett av fälten på fliken Skydd har ett felaktigt värde. Rätta det där och spara igen."
+
+msgid "Open"
+msgstr "Öppna"
+
+msgid "Open 2FA settings"
+msgstr "Öppna inställningarna för 2FA"
+
+msgid "Open Cloudflare"
+msgstr "Öppna Cloudflare"
+
+msgid "Open Site Health"
+msgstr "Öppna webbplatshälsa"
+
+msgid "Open WordPress Site Health"
+msgstr "Öppna WordPress webbplatshälsa"
+
+msgid "Open help and access"
+msgstr "Öppna hjälp och åtkomst"
+
+msgid "Open in Plugins"
+msgstr "Öppna i Tillägg"
+
+msgid "Open license settings"
+msgstr "Öppna licensinställningarna"
+
+msgid "Open plugin control"
+msgstr "Öppna tilläggskontrollen"
+
+msgid "Open protection settings"
+msgstr "Öppna skyddsinställningarna"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Öppna autentiseringsappen och lägg till ett konto genom att skanna den här QR-koden."
+
+msgid "Open updates"
+msgstr "Öppna uppdateringar"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Öppna din inloggningsadress, välj återställning av lösenord och ange ditt användarnamn eller din e-postadress."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Åtgärder för tvåstegsinloggning under de senaste 90 dagarna. Loggen innehåller inga nycklar, koder eller lösenord."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "Valfritt PRO och planerad Cloud"
+
+msgid "Outdated version"
+msgstr "Föråldrad version"
+
+msgid "POST required."
+msgstr "POST krävs."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "PRO lägger till"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "PRO har prioritet i den här konfigurationen. Om konflikten löses inaktiveras Free utan att dess inställningar tas bort."
+
+msgid "PRO is not active."
+msgstr "PRO är inte aktivt."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "Perioder för PRO-uppdateringar och support, gränser för antal webbplatser, lagringstid för tjänsten, granskningsschema, SLA och omfattning av insatser kräver bekräftelse från leverantören. Befintliga köpta rättigheter bevaras."
+
+msgid "Paid IT interventions"
+msgstr "Betalda IT-insatser"
+
+msgid "Password change forced by an administrator"
+msgstr "Lösenordsbyte påtvingat av en administratör"
+
+msgid "Password guessing"
+msgstr "Lösenordsgissning"
+
+msgid "Password recovery"
+msgstr "Återställning av lösenord"
+
+msgid "Periodic security review"
+msgstr "Periodisk säkerhetsgranskning"
+
+msgid "Permission denied."
+msgstr "Behörighet nekad."
+
+msgid "Phone changed"
+msgstr "Telefon ändrad"
+
+msgid "Plan and license"
+msgstr "Paket och licens"
+
+msgid "Plan comparison"
+msgstr "Jämförelse av paket"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Planerat erbjudande. Tjänstens tillgänglighet och villkor måste bekräftas före köpet."
+
+msgid "Planned service, not active yet"
+msgstr "Planerad tjänst, inte aktiv ännu"
+
+msgid "Planned — not an active service"
+msgstr "Planerad — ingen aktiv tjänst"
+
+msgid "Please refresh the page and try again."
+msgstr "Uppdatera sidan och försök igen."
+
+msgid "Plugin activation blocked"
+msgstr "Aktivering av tillägg blockerad"
+
+msgid "Plugin control"
+msgstr "Tilläggskontroll"
+
+msgid "Plugin unavailable"
+msgstr "Tillägget är inte tillgängligt"
+
+msgid "Plugins"
+msgstr "Tillägg"
+
+msgid "Plugins need attention"
+msgstr "Tillägg behöver uppmärksamhet"
+
+msgid "Plugins up to date"
+msgstr "Tilläggen är uppdaterade"
+
+msgid "Policy"
+msgstr "Policy"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "Ha båda nycklarna till hands och lägg till Turnstile i din integritetspolicy."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Förbereder domänen för den HTTPS-lista som är inbyggd i webbläsare."
+
+msgid "Preparing your key…"
+msgstr "Förbereder din nyckel…"
+
+msgid "Presentation"
+msgstr "Presentation"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "Bevarar den tidigare Free-policyn med includeSubDomains och preload. Stäng av den först efter att du har granskat den ärvda HTTPS-konfigurationen; webbläsare kan komma ihåg en tidigare policy."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "Förhindrar autentisering med WordPress-applikationslösenord. Integrationer som använder dem behöver en annan stödd metod."
+
+msgid "Previous login address"
+msgstr "Tidigare inloggningsadress"
+
+msgid "Previous username"
+msgstr "Tidigare användarnamn"
+
+msgid "Price"
+msgstr "Pris"
+
+msgid "Print"
+msgstr "Skriv ut"
+
+msgid "Priority support"
+msgstr "Prioriterad support"
+
+msgid "Protect Usernames"
+msgstr "Skydda användarnamn"
+
+msgid "Protect author usernames"
+msgstr "Skydda författarnas användarnamn"
+
+msgid "Protect registration from bots"
+msgstr "Skydda registrering mot bottar"
+
+msgid "Protect signing in"
+msgstr "Skydda inloggningen"
+
+msgid "Protection"
+msgstr "Skydd"
+
+msgid "Protection map"
+msgstr "Skyddskarta"
+
+msgid "Protection setting changed"
+msgstr "Skyddsinställning ändrad"
+
+msgid "Protection settings"
+msgstr "Skyddsinställningar"
+
+msgid "Protection settings saved"
+msgstr "Skyddsinställningar sparade"
+
+msgid "Protection turned off"
+msgstr "Skydd avstängt"
+
+msgid "QR code for the authenticator app"
+msgstr "QR-kod för autentiseringsappen"
+
+msgid "Questions?"
+msgstr "Frågor?"
+
+msgid "REST API filter"
+msgstr "REST API-filter"
+
+msgid "Rate the plugin"
+msgstr "Betygsätt tillägget"
+
+msgid "Read"
+msgstr "Läst"
+
+msgid "Reason"
+msgstr "Anledning"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Anledning (valfritt, visas i historiken)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Anledning (obligatoriskt, visas i historiken)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Känner igen inloggningar med ett lösenord som är känt från läckor. Funktionen upptäcker bara; det är en regel som du lägger till som blockerar."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Rekommenderas om kontot kan ha kapats: den som känner till lösenordet kan konfigurera 2FA först. Det nuvarande lösenordet slutar fungera och användaren får en återställningslänk via e-post."
+
+msgid "Recommended plan"
+msgstr "Rekommenderat paket"
+
+msgid "Record attacking addresses"
+msgstr "Registrera angripande adresser"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "Registreringen av angripande adresser sparar, när den är på, den fullständiga IP-adressen (IPv6 som ett /64-nät), typen av händelse, antalet händelser och tiden för den första och sista i 30 dagar, för att känna igen och stoppa angrepp mot webbplatsen. Användarnamn och innehåll i anrop sparas inte, och listan skickas inte någonstans. En administratör kan radera den när som helst."
+
+msgid "Recover password"
+msgstr "Återställ lösenord"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "Nekar anonyma anrop till WordPress gränssnitt, till exempel insamling av användarnamn."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Nekar anrop som stämmer med kända angrepp mot webbplatser."
+
+msgid "Registration"
+msgstr "Registrering"
+
+msgid "Registration and files"
+msgstr "Registrering och filer"
+
+msgid "Registration protection"
+msgstr "Registreringsskydd"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "Registreringsskyddet tillåter nu varje adress bara ett försök en stund. Kontrollera försöken under Diagnostik."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "Registreringsskyddet sparar, när det är aktiverat, en kort historik över blockerade registreringsförsök i 30 dagar: tiden, en maskerad IP-adress och endast domänen för e-postadressen. Gränserna för försök lagras i upp till 24 timmar som nyckelbaserade hash-värden (HMAC), aldrig som vanliga adresser. Om den valfria Cloudflare Turnstile-kontrollen är aktiverad laddar registreringsformuläret ett skript från Cloudflare, och besökarens kontrollresultat och IP-adress skickas till Cloudflare för verifiering."
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Remove all trusted devices"
+msgstr "Ta bort alla betrodda enheter"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "Tar bort deras 2FA och kravet samt avslutar deras sessioner. Använd det endast när det är motiverat: kontot skyddas då endast av lösenordet."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "Borttagning av all data vid avinstallation förblir avstängd."
+
+msgid "Renamed admin account"
+msgstr "Omdöpt admin-konto"
+
+msgid "Request limit"
+msgstr "Gräns för anrop"
+
+msgid "Require 2FA"
+msgstr "Kräv 2FA"
+
+msgid "Require 2FA for roles"
+msgstr "Kräv 2FA för roller"
+
+msgid "Require and send invitation"
+msgstr "Kräv och skicka inbjudan"
+
+msgid "Require setup at next sign-in"
+msgstr "Kräv konfiguration vid nästa inloggning"
+
+msgid "Required on %1$s by %2$s"
+msgstr "Krävs från %1$s av %2$s"
+
+msgid "Requirement"
+msgstr "Krav"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Kräver giltig HTTPS för domänen och alla subdomäner. Detta konfigurerar endast headern; det skickar inte in eller bekräftar upptagning i en webbläsares preload-lista."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "Att kräva 2FA för hela roller, med en övergångsperiod, finns i Shield PRO. I alla utgåvor kan du kräva 2FA för ett enskilt konto på fliken Användare."
+
+msgid "Reset 2FA"
+msgstr "Återställ 2FA"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Återstående återställnings- och avstängningsåtgärder den här timmen: %1$d av %2$d."
+
+msgid "Resume the animation"
+msgstr "Återuppta animationen"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Behåll äldre HSTS från Free"
+
+msgid "Role"
+msgstr "Roll"
+
+msgid "Save 2FA policy"
+msgstr "Spara 2FA-policy"
+
+msgid "Save and continue"
+msgstr "Spara och fortsätt"
+
+msgid "Save settings"
+msgstr "Spara inställningar"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Spara dessa inställningar som en behörig administratör."
+
+msgid "Save to a file"
+msgstr "Spara till en fil"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Spara dina reservkoder: de visas bara en gång."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "Att spara policyn kräver ditt nuvarande lösenord och en aktuell kod om ditt konto använder 2FA."
+
+msgid "Saving…"
+msgstr "Sparar…"
+
+msgid "Scope and price require confirmation"
+msgstr "Omfattning och pris kräver bekräftelse"
+
+msgid "Search users"
+msgstr "Sök användare"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "Sök efter ”Netsensai Shield” i din e-post. Det senaste meddelandet innehåller din aktuella inloggningsadress och ditt användarnamn."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Hemligheter krypteras med en nyckel som härleds från WordPress-salterna. Om du ändrar salterna blir varje konfiguration av autentiseringsappen oanvändbar (användare loggar då in med reservkoder och konfigurerar 2FA igen). Lägg till NETSENSAI_SHIELD_2FA_KEYS i wp-config.php (wp shield 2fa keygen) och kör sedan wp shield 2fa rekey."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "Hemligheter kan inte krypteras på den här webbplatsen. Se inställningarna för 2FA."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "Hemligheter kan inte krypteras på den här webbplatsen: definiera NETSENSAI_SHIELD_2FA_KEYS i wp-config.php (wp shield 2fa keygen) eller konfigurera unika WordPress-salter."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Hemligheter använder en nyckel som härleds från WordPress-salterna. Lägg till en dedikerad nyckel i wp-config.php (se inställningarna för Shield 2FA)."
+
+msgid "Security"
+msgstr "Säkerhet"
+
+msgid "Security Options"
+msgstr "Säkerhetsalternativ"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Säkerhetshändelser från dina webbplatser skickas till ett enda övervakningssystem."
+
+msgid "Security headers"
+msgstr "Säkerhetsheaders"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Säkerhetsheaders hindrar andra webbplatser från att visa dina sidor i en ram (clickjacking), hindrar webbläsare från att gissa filtyper och begränsar vilka data som skickas till andra webbplatser. På HTTPS-sidor aktiveras dessutom en grundläggande HSTS, men bara för den aktuella domänen. De blockerar inte XSS-attacker (cross-site scripting) på egen hand."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Se aktuella priser i Netsensai-butiken"
+
+msgid "See how it works"
+msgstr "Se hur det fungerar"
+
+msgid "Select recommended"
+msgstr "Välj rekommenderade"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Utvalda aviseringar granskade av en specialist"
+
+msgid "Send a code by email"
+msgstr "Skicka en kod via e-post"
+
+msgid "Send the invitation again"
+msgstr "Skicka inbjudan igen"
+
+msgid "Send to my e-mail"
+msgstr "Skicka till min e-post"
+
+msgid "Sending…"
+msgstr "Skickar…"
+
+msgid "Separate quote"
+msgstr "Separat offert"
+
+msgid "Server and browser"
+msgstr "Server och webbläsare"
+
+msgid "Service connection consent"
+msgstr "Samtycke till tjänsteanslutning"
+
+msgid "Set rules for the server and the browser"
+msgstr "Ange regler för servern och webbläsaren"
+
+msgid "Set up 2FA"
+msgstr "Konfigurera 2FA"
+
+msgid "Settings"
+msgstr "Inställningar"
+
+msgid "Settings and personal data"
+msgstr "Inställningar och personuppgifter"
+
+msgid "Settings saved."
+msgstr "Inställningarna har sparats."
+
+msgid "Setup could not be saved. Try again."
+msgstr "Konfigurationen kunde inte sparas. Försök igen."
+
+msgid "Setup could not be started. Try again."
+msgstr "Konfigurationen kunde inte startas. Försök igen."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "Konfiguration krävs nu för det här kontot. Användaren måste konfigurera 2FA vid nästa inloggning."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "Konfiguration krävs för det här kontot, men inbjudningsmeddelandet kunde inte skickas. Kopiera länken och skicka den själv."
+
+msgid "Setup required"
+msgstr "Konfiguration krävs"
+
+msgid "Shield 2FA"
+msgstr "Shield 2FA"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "Shield 2FA fortsätter att fungera, men dess säkerhetslogg kunde inte uppgraderas, så administratörsåtgärder loggas utan den utförande användaren. Uppgraderingen görs om varje timme; kontrollera databasbehörigheterna."
+
+msgid "Shield 2FA sections"
+msgstr "Avsnitt i Shield 2FA"
+
+msgid "Shield 2FA settings"
+msgstr "Inställningar för Shield 2FA"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Tabeller för Shield 2FA är inte tillgängliga"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Shield PRO är inte aktivt. Konton med 2FA loggar fortsatt in med det. Krav för roller och policyändringar återkommer när du har aktiverat licensen."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Shield PRO är nu licensierat på den här webbplatsen."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Shield skickar det också självt efter varje ändring av din inloggningsadress eller ditt användarnamn. Det innehåller aldrig lösenordet."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Shield utvecklas av NETSENSAI. På vår webbplats hittar du information om tillägget och våra kontaktuppgifter."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Shield körs endast på den här webbplatsen. En inloggning på en annan webbplats i nätverket hoppar över 2FA-koden här, eftersom sessionen är delad. Aktivera Shield för hela nätverket."
+
+msgid "Shield sections"
+msgstr "Avsnitt i Shield"
+
+msgid "Show less"
+msgstr "Visa mindre"
+
+msgid "Show more"
+msgstr "Visa mer"
+
+msgid "Show plugins"
+msgstr "Visa tillägg"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Visar varifrån försöken kommer. Det blockerar ingenting."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Logga in med ditt användarnamn och lösenord. Du skickas direkt till konfigurationssidan, där din egen QR-kod visas. Skanna den med en autentiseringsapp, till exempel Microsoft Authenticator, Google Authenticator eller 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Inloggningsuppgifter skickade"
+
+msgid "Sign-in details were not sent"
+msgstr "Inloggningsuppgifterna skickades inte"
+
+msgid "Sign-in without Shield"
+msgstr "Inloggning utan Shield"
+
+msgid "Signing in"
+msgstr "Inloggning"
+
+msgid "Skip to the map"
+msgstr "Hoppa till kartan"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Den som tar över ett konto kan inte ändra koden i tillägg och teman via instrumentpanelen."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Någon som har tagit över ett konto lägger in egen kod via instrumentpanelen."
+
+msgid "Start with the license"
+msgstr "Börja med licensen"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "Status läses utan att någon nyckel öppnas. Shield visar aldrig någon annans nyckel eller QR-kod: varje användare konfigurerar sin egen."
+
+msgid "Stop fake accounts"
+msgstr "Stoppa falska konton"
+
+msgid "Stop the animation"
+msgstr "Stoppa animationen"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Stoppar botar som skapar falska konton i stor skala."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Stoppar trafikfloder innan de når din server. Det fungerar när trafiken går via Cloudflare."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Stoppar lösenordsgissning: efter flera misstag i rad blockeras adressen i 15 minuter."
+
+msgid "Subscriber"
+msgstr "Prenumerant"
+
+msgid "Success"
+msgstr "Lyckades"
+
+msgid "Supported PHP"
+msgstr "PHP-version som stöds"
+
+msgid "Switch to the new phone"
+msgstr "Byt till den nya telefonen"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Talar om för webbläsaren vad den ska neka, till exempel att visa din webbplats inuti en främmande sida."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "DNS-tjänsten gav inget tydligt svar. Försök igen senare."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "Fliken Diagnostik visar adresserna och antalet försök. Alternativet registrerar men blockerar inte."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "QR-koden skapas i din webbläsare. Nyckeln skickas inte till någon extern tjänst."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "Tillägget Two-Factor är aktivt och hanterar fortfarande inloggningen. En administratör kan importera dess inställningar till Shield och sedan inaktivera det."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "Tillägget Two-Factor är aktivt och hanterar fortfarande inloggningen. Importera dess data i inställningarna för Shield 2FA och inaktivera det sedan."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "Tillägget Two-Factor är aktivt, så Shield frågar ingen efter en kod. %d konto med 2FA i Shield loggar nu in enbart med sitt lösenord, om kontot inte också är konfigurerat i Two-Factor. Inaktivera ett av de två tilläggen."
+msgstr[1] "Tillägget Two-Factor är aktivt, så Shield frågar ingen efter en kod. %d konton med 2FA i Shield loggar nu in enbart med sina lösenord, om de inte också är konfigurerade i Two-Factor. Inaktivera ett av de två tilläggen."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "Kontolösenordet ensamt fungerar aldrig via XML-RPC eller REST för användare med 2FA."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Administratörskontot kunde inte verifieras. Inga konton ändrades."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "Det anonyma anropet nekas. Inloggade användare arbetar som vanligt."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "Webbläsaren ändrar http till HTTPS och nekar de föråldrade objekten och den utbytta adressen."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "Webbläsaren ansluter bara via HTTPS, även till subdomäner."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "Webbläsaren visar inte din webbplats inuti en främmande sida."
+
+msgid "The check is finished."
+msgstr "Kontrollen är klar."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "Kontrollen skickar bara namnet på din domän till Cloudflares offentliga DNS-tjänst."
+
+msgid "The code could not be prepared. Try again."
+msgstr "Koden kunde inte förberedas. Försök igen."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "Koden stämmer inte. Kontrollera tiden i din telefon och ange den aktuella koden."
+
+msgid "The current password is not correct."
+msgstr "Det nuvarande lösenordet är inte korrekt."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "Den anpassade inloggnings-URL:en kräver vänliga permalänkar. Tills de har konfigurerats finns den vanliga WordPress-inloggningen kvar."
+
+msgid "The daily check is off."
+msgstr "Den dagliga kontrollen är av."
+
+msgid "The daily check is on."
+msgstr "Den dagliga kontrollen är på."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "Webbplatsens databas tillåter inte att användarnamnet ändras på ett säkert sätt. Inga konton ändrades."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "Standardanvändarnamnet ”admin” är ett främsta mål för angripare. Att ändra det gör det betydligt svårare för angripare att utnyttja vanliga inloggningsuppgifter. Om du lämnar standardanvändarnamnet admin aktivt ökar sårbarheten för brute force-attacker."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "Enheten har tagits bort. Den kräver en kod vid nästa inloggning."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "E-postadressen för ditt konto har ändrats, så inloggningskoder skickas inte längre via e-post. Använd din autentiseringsapp eller en reservkod.\n\nOm du inte har gjort den här ändringen ska du kontakta webbplatsens administratör nu."
+
+msgid "The e-mail address was not changed."
+msgstr "E-postadressen har inte ändrats."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "Redigeraren i instrumentpanelen är avstängd, så koden kan inte ändras där."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "E-postmeddelandet kunde inte skickas. Använd din autentiseringsapp eller en reservkod."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "Det befintliga skyddet fortsätter att fungera. Ändringar blir möjliga efter aktivering."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "Gränssnittet är stängt, så försöken nekas."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "Licensen ger tillgång till PRO-inställningarna och uppdateringar. Nyckeln finns i meddelandet som skickades efter köpet."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "E-postservern nekade meddelandet. Kontrollera att avsändaradressen i webbplatsens e-postinställningar hör till din brevlåda."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "E-postservern nekade inloggningen. Kontrollera användarnamn och lösenord i webbplatsens e-postinställningar."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "Kartan visar inställningar, inte resultatet av ett test. De rörliga punkterna är exempel, inte din trafik."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "Meddelandet går till %s, adressen för ditt konto."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "Meddelandet är på väg till %s. Om det inte kommer inom några minuter, titta i skräpposten."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "Namnet admin finns, så det är bara lösenordet kvar att gissa."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "Den nya telefonen är aktiv och den gamla fungerar inte längre. Betrodda enheter och dina andra sessioner har avslutats. Spara dina nya reservkoder nu — de visas bara en gång."
+
+msgid "The new rules for user roles now apply."
+msgstr "De nya reglerna för användarroller gäller nu."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "Den gamla adressen svarar 404 och du använder din egen. Alternativet döljer sidan; det begränsar inte lösenordsgissning."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "Åtgärden kunde inte bekräftas. Uppdatera sidan och försök igen."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Lösenordet för det här kontot har ändrats till ett slumpmässigt och användaren har fått en återställningslänk via e-post."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Lösenordet för det här kontot har ändrats till ett slumpmässigt, men återställningslänken kunde inte skickas. Använd ”Skicka lösenordsåterställning” på skärmen Användare."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "Telefonbytet avbröts. Din nuvarande app fortsätter att fungera."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "Inställningen kunde inte sparas. Försök igen."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "Den tidigare appen och reservkoderna fungerar inte längre."
+
+msgid "The previous backup codes no longer work."
+msgstr "De tidigare reservkoderna fungerar inte längre."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "Begäran misslyckades. Uppdatera sidan och försök igen."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "Det andra inloggningssteget kunde inte startas. Försök igen."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "Servern visar inte listan. En fil vars exakta adress är känd går fortfarande att öppna."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Inloggningsformuläret har gått ut. Logga in igen."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "Webbplatsen kan inte ansluta till e-postservern. Kontrollera adress, port och kryptering i webbplatsens e-postinställningar."
+
+msgid "The username could not be changed. Please retry."
+msgstr "Användarnamnet kunde inte ändras. Försök igen."
+
+msgid "The very first visit may still start with http."
+msgstr "Det allra första besöket kan fortfarande börja med http."
+
+msgid "The way around is closed too."
+msgstr "Omvägen är också stängd."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Deras sessioner och betrodda enheter avslutas och deras nyckel för appen tas bort. De måste konfigurera 2FA igen vid nästa inloggning."
+
+msgid "There has been no full check yet."
+msgstr "Ingen fullständig kontroll har gjorts ännu."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "Det finns inget konto med namnet admin. Angriparen måste gissa namnet också."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "De här alternativen ändrar inte webbplatsens utseende, men för vissa behöver du kontrollera webbplatsen när du har sparat."
+
+msgid "This account already has 2FA."
+msgstr "Det här kontot har redan 2FA."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Det här kontot har varken 2FA eller något krav som kan stängas av."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Det här kontot har ingen aktiv 2FA att återställa."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Det här kontot använder tvåstegsinloggning. Logga in via inloggningssidan eller använd ett applikationslösenord för integrationer."
+
+msgid "This device is no longer on the list."
+msgstr "Den här enheten finns inte längre i listan."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Det här meddelandet innehåller ingen nyckel, kod eller QR-kod. Ingen, inte ens administratörer, kan se din nyckel."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Det här meddelandet genererades av Netsensai Shield på begäran av en webbplatsadministratör."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Den här sidan kör ingen extern säkerhetsskanning. Effekten av headers, Apache-regler och medlemskap i preload verifieras inte här."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Den här sidan skyddas av NETSENSAI Shield."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Det här inloggningssteget har gått ut. Logga in igen."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Den här inloggningen har redan slutförts eller gått ut. Logga in igen."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Den här webbplatsen har ingen fungerande e-postinställning. Sök efter ”SMTP” under Tillägg > Lägg till tillägg, installera ett sådant tillägg och ange uppgifterna för din brevlåda."
+
+msgid "This site no longer uses the license."
+msgstr "Den här webbplatsen använder inte längre licensen."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Det här steget öppnas när licensen har aktiverats. Skydd som redan fungerar förblir på."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Det här användarnamnet används redan. Inga konton ändrades."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "Den här användarens roll kräver 2FA, så konfigurationen begärs igen efter övergångsperioden."
+
+msgid "Threat notifications"
+msgstr "Aviseringar om hot"
+
+msgid "To replace: %d"
+msgstr "Att byta ut: %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "För många försök för den här inloggningen. Logga in igen."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "För många ändringar av det här slaget den senaste timmen. Försök igen senare."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "För många koder kontrolleras samtidigt. Vänta en stund och försök igen."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "För många koder har skickats. Vänta några minuter eller använd en annan metod."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "För många felaktiga koder (%1$d). Inloggningen är låst. Försök igen om %2$s."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "För många misslyckade inloggningsförsök. Vänta 15 minuter och försök igen."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "För många felaktiga försök. Vänta några minuter och försök igen."
+
+msgid "Traffic through Cloudflare"
+msgstr "Trafik via Cloudflare"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Lita på den här enheten i %d dag"
+msgstr[1] "Lita på den här enheten i %d dagar"
+
+msgid "Trust this device for 30 days"
+msgstr "Lita på den här enheten i 30 dagar"
+
+msgid "Trusted devices"
+msgstr "Betrodda enheter"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Betrodda enheter (dagar, 0 = av)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Betrodda enheter kräver HTTPS, så de är avstängda på den här webbplatsen tills vidare."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "Betrodda enheter för det här kontot har tagits bort. En kod krävs vid nästa inloggning."
+
+msgid "Trusted devices removed"
+msgstr "Betrodda enheter borttagna"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Betrodda enheter borttagna av en administratör"
+
+msgid "Trusted devices were forgotten."
+msgstr "Betrodda enheter har glömts bort."
+
+msgid "Trusted since"
+msgstr "Betrodd sedan"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel eller Authenticated Origin Pulls. Ingen kan gå runt Cloudflare genom att ansluta direkt till servern."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Slå på det i Cloudflare under DNS och lägg sedan till DS-posten hos företaget där du köpte domänen."
+
+msgid "Turn off 2FA"
+msgstr "Stäng av 2FA"
+
+msgid "Turn off email codes"
+msgstr "Stäng av e-postkoder"
+
+msgid "Turn off two-factor sign-in"
+msgstr "Stäng av tvåstegsinloggning"
+
+msgid "Turn on email codes"
+msgstr "Aktivera e-postkoder"
+
+msgid "Turn on two-factor sign-in"
+msgstr "Aktivera tvåstegsinloggning"
+
+msgid "Turned off"
+msgstr "Inaktiverade"
+
+msgid "Turned off by the user"
+msgstr "Avstängd av användaren"
+
+msgid "Turned off: %s."
+msgstr "Avstängd: %s."
+
+msgid "Turned on"
+msgstr "Aktiverad"
+
+msgid "Turned on: %s."
+msgstr "Aktiverad: %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "Du behöver ditt lösenord för att stänga av detta. Gör det på fliken Skydd."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Turnstile kontrollerar vem som skickar formuläret. Botar sållas bort, människor kommer igenom."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Turnstile är ett kostnadsfritt verktyg från Cloudflare som kontrollerar om ett formulär skickas av en människa eller en bot."
+
+msgid "Turnstile secret key"
+msgstr "Hemlig Turnstile-nyckel"
+
+msgid "Turnstile site key"
+msgstr "Turnstile-webbplatsnyckel"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "Konfiguration av tvåstegsinloggning krävs för det här kontot, men den kan inte starta: den här webbplatsen har ingen användbar krypteringsnyckel. En administratör måste definiera NETSENSAI_SHIELD_2FA_KEYS i wp-config.php."
+
+msgid "Two-factor setup is required for this account."
+msgstr "Konfiguration av tvåstegsinloggning krävs för det här kontot."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "Konfiguration av tvåstegsinloggning krävs för det här kontot. Logga in via inloggningssidan för att konfigurera den."
+
+msgid "Two-factor sign-in"
+msgstr "Tvåstegsinloggning"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "Tvåstegsinloggning (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "Tvåstegsinloggning (2FA): användartabell, inbjudningar, betrodda enheter"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "Tvåstegsinloggning (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "Tvåstegsinloggning frågar efter en kod från din telefon efter lösenordet. Den fungerar med Google Authenticator, Microsoft Authenticator, Authy, 1Password och andra TOTP-appar."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "Tvåstegsinloggning frågar efter en kod från din telefon efter lösenordet. Den fungerar med Microsoft Authenticator, Google Authenticator, 2FAS och andra TOTP-appar."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "Tvåstegsinloggning är redan aktiverad för det här kontot."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "Tvåstegsinloggning är avstängd för ditt konto."
+
+msgid "Two-factor sign-in is on."
+msgstr "Tvåstegsinloggning är aktiverad."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "Tvåstegsinloggning är aktiverad. Spara dina reservkoder nu — de visas bara en gång."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "Tvåstegsinloggning krävs för ditt konto. Använd ”Byt telefon” eller be en administratör att återställa den."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "Inställningarna för tvåstegsinloggning har bevarats så att kontot förblir skyddat. Användaren eller en administratör kan stänga av dem."
+
+msgid "Two-factor sign-in turned off"
+msgstr "Tvåstegsinloggning avstängd"
+
+msgid "Two-factor sign-in turned on"
+msgstr "Tvåstegsinloggning aktiverad"
+
+msgid "Two-factor sign-in was reset"
+msgstr "Tvåstegsinloggning återställdes"
+
+msgid "Two-step sign-in"
+msgstr "Tvåstegsinloggning"
+
+msgid "Unknown device"
+msgstr "Okänd enhet"
+
+msgid "Unknown language choice."
+msgstr "Okänt språkval."
+
+msgid "Unknown update source"
+msgstr "Okänd uppdateringskälla"
+
+msgid "Unread: %d"
+msgstr "Olästa: %d"
+
+msgid "Up to date."
+msgstr "Uppdaterat."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "Uppdaterat. Den senaste versionen är från %s."
+
+msgid "Update available"
+msgstr "Uppdatering finns"
+
+msgid "Update waiting"
+msgstr "Uppdatering väntar"
+
+msgid "Updates"
+msgstr "Uppdateringar"
+
+msgid "Updates close known holes."
+msgstr "Uppdateringar täpper till kända säkerhetshål."
+
+msgid "Updates from its author"
+msgstr "Uppdateras av utvecklaren"
+
+msgid "Updates waiting: %d"
+msgstr "Väntande uppdateringar: %d"
+
+msgid "Usage rights"
+msgstr "Användningsrättigheter"
+
+msgid "Use a backup code"
+msgstr "Använd en reservkod"
+
+msgid "Use a code sent by email"
+msgstr "Använd en kod som skickats via e-post"
+
+msgid "Use the authenticator app"
+msgstr "Använd autentiseringsappen"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Använd uppgifterna nedan nästa gång du loggar in. De tidigare fungerar inte längre."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Användbart när kunder kan skapa konton på webbplatsen eller i butiken. Hoppa annars över steget."
+
+msgid "User"
+msgstr "Användare"
+
+msgid "Username"
+msgstr "Användarnamn"
+
+msgid "Users"
+msgstr "Användare"
+
+msgid "Verify"
+msgstr "Verifiera"
+
+msgid "Version %s is available."
+msgstr "Version %s är tillgänglig."
+
+msgid "View plans"
+msgstr "Visa paket"
+
+msgid "Visible"
+msgstr "Syns"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Besökare kan inte bläddra i mapparna på din server."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Besökarna ansluter till Cloudflare, och bara Cloudflare ansluter till din server."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Besökarna ser inga tekniska meddelanden från servern."
+
+msgid "WAF firewall"
+msgstr "WAF-brandvägg"
+
+msgid "Warning"
+msgstr "Varning"
+
+msgid "Warning:"
+msgstr "Varning:"
+
+msgid "Wazuh monitoring"
+msgstr "Wazuh-övervakning"
+
+msgid "Website"
+msgstr "Webbplats"
+
+msgid "Website address"
+msgstr "Webbplatsadress"
+
+msgid "What does PRO add?"
+msgstr "Vad tillför PRO?"
+
+msgid "When"
+msgstr "När"
+
+msgid "When bots still fill in the registration form."
+msgstr "När botar fortfarande fyller i registreringsformuläret."
+
+msgid "When older content still uses http addresses."
+msgstr "När äldre innehåll fortfarande använder http-adresser."
+
+msgid "When several people work on the site."
+msgstr "När flera personer arbetar med webbplatsen."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "När domänen finns på webbläsarnas lista krypteras även det första besöket. Alternativet förbereder domänen; du skickar in den själv."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "När du även har underdomäner, till exempel en butik."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "När du raderar tillägget ligger dess inställningar kvar i WordPress. Efter en ny installation fungerar allt som förut."
+
+msgid "When you want to know where the attempts come from."
+msgstr "När du vill veta varifrån försöken kommer."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "När du vill se om attackerna ökar."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Om den här PHP-versionen fortfarande får säkerhetsuppdateringar. Du byter version hos ditt webbhotell."
+
+msgid "Will be saved:"
+msgstr "Detta sparas:"
+
+msgid "With this option"
+msgstr "Med det här alternativet"
+
+msgid "Withdrawn"
+msgstr "Tillbakadraget"
+
+msgid "Without this option"
+msgstr "Utan det här alternativet"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "WordPress kunde inte skicka meddelandet. Spara uppgifterna i en fil."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "WordPress har gränssnitt som många webbplatser inte behöver. Låt bara det du använder vara på."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "WordPress har inte sökt efter uppdateringar ännu."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "WordPress sökte senast efter uppdateringar: %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "WordPress ska söka efter uppdateringar två gånger om dagen, men har inte gjort det på över 3 dagar. De schemalagda uppgifterna kanske inte fungerar."
+
+msgid "WordPress up to date"
+msgstr "WordPress är uppdaterat"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "WordPress.org har stängt det här tillägget på grund av ett säkerhetsproblem."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "WordPress.org stängde det här tillägget %s på grund av ett säkerhetsproblem."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "WordPress.org stängde det här tillägget %s."
+
+msgid "WordPress.org closed this plugin."
+msgstr "WordPress.org har stängt det här tillägget."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "WordPress.org svarade inte på alla frågor. De tidigare resultaten finns kvar. Försök igen senare."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "WordPress.org har ett annat tillägg med samma mappnamn: %s. En uppdatering skulle ersätta ditt tillägg med det. Byt namn på mappen för ditt tillägg eller fråga dess utvecklare."
+
+msgid "Works with Cloudflare"
+msgstr "Fungerar med Cloudflare"
+
+msgid "Worth turning on"
+msgstr "Värt att slå på"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Skriv ner den nya adressen innan du lämnar instrumentpanelen. Den gamla slutar fungera."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Skriver en Apache-regel där det stöds. Servern måste tillåta åsidosättningar via .htaccess; verifiera svaret separat."
+
+msgid "XML-RPC blocked"
+msgstr "XML-RPC blockerat"
+
+msgid "You already have in Free"
+msgstr "Det här har du redan i Free"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "Du har inte behörighet att hantera tvåstegsinloggning för den här användaren."
+
+msgid "You are not allowed to perform this action."
+msgstr "Du har inte behörighet att utföra den här åtgärden."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Du öppnade den här sidan via Access. Kontrollera separat att det även omfattar wp-login.php."
+
+msgid "You cannot sign in?"
+msgstr "Kan du inte logga in?"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "Du väljer vilka roller som måste använda 2FA och ger dem tid att ställa in det."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "Du har inte telefonen med inloggningskoderna"
+
+msgid "You do not remember the login address"
+msgstr "Du minns inte inloggningsadressen"
+
+msgid "You do not remember the password"
+msgstr "Du minns inte lösenordet"
+
+msgid "You have signed in. You can continue your work."
+msgstr "Du har loggat in. Du kan fortsätta med ditt arbete."
+
+msgid "You have unsaved changes."
+msgstr "Du har osparade ändringar."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "Du har osparade ändringar. Byt språk och kasta bort dem?"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "Du får veta om ett hot utan att öppna panelen."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Du måste vara inloggad för att komma åt den här slutpunkten."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "Du behöver ett kostnadsfritt Cloudflare-konto och två nycklar. Webbplatsen behöver inte gå via Cloudflare. Turnstile skickar besökardata till Cloudflare, så lägg till det i din integritetspolicy."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "Du ser att någon försöker, men inte varifrån."
+
+msgid "Your access details"
+msgstr "Dina åtkomstuppgifter"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Ditt konto har ingen giltig e-postadress. Lägg till den i din WordPress-profil."
+
+msgid "Your account is now protected by its password only."
+msgstr "Ditt konto skyddas nu endast av lösenordet."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Ditt konto kräver nu en kod vid varje inloggning."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Ditt konto låstes i 5 minuter. Om det inte var du, byt lösenord."
+
+msgid "Your backup codes"
+msgstr "Dina reservkoder"
+
+msgid "Your current plan"
+msgstr "Ditt nuvarande paket"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Dina nya inloggningsuppgifter är på väg till din e-postadress."
+
+msgid "Your other sessions were ended."
+msgstr "Dina andra sessioner har avslutats."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "Ditt eget konto har ingen tvåstegsinloggning, så endast ditt lösenord skyddar dessa åtgärder. Aktivera 2FA för ditt konto."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Ditt lösenord har ändrats, så varje enhet behöver en kod igen."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Ditt lösenord ingick inte i det här e-postmeddelandet. Netsensai Shield skickar aldrig lösenord, token eller sessionsdata."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Din roll kräver tvåstegsinloggning. Konfigurera den inom %d dag."
+msgstr[1] "Din roll kräver tvåstegsinloggning. Konfigurera den inom %d dagar."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Din inloggningskod är: %1$s\n\nDen är giltig i %2$d minuter och kan användas en gång. Om du inte försökte logga in, byt lösenord."
+
+msgid "Your sign-in details"
+msgstr "Dina inloggningsuppgifter"
+
+msgid "Your sign-in details have changed"
+msgstr "Dina inloggningsuppgifter har ändrats"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Dina inloggningsuppgifter har ändrats, men WordPress kunde inte skicka meddelandet. Spara dem i en fil på fliken Hjälp."
+
+msgid "Your site"
+msgstr "Din webbplats"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Din webbplats visas inuti en främmande sida"
+
+msgid "Your store"
+msgstr "Din butik"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] Konfigurera tvåstegsinloggning"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Inloggningskod"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] Inloggningskoderna via e-post har stängts av"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Åtkomstuppgifter för webbplatsen"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Dina inloggningsuppgifter har ändrats"
+
+msgid "already configured in Shield"
+msgstr "redan konfigurerad i Shield"
+
+msgid "attack (example)"
+msgstr "angrepp (exempel)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "autentiseringsapp inte aktiverad i Two-Factor"
+
+msgid "backup codes"
+msgstr "reservkoder"
+
+msgid "changed"
+msgstr "ändrat"
+
+msgid "create new codes soon"
+msgstr "skapa nya koder snart"
+
+msgid "database write failed"
+msgstr "skrivning till databasen misslyckades"
+
+msgid "imported before; a later reset stays in force"
+msgstr "importerad tidigare; en senare återställning gäller fortfarande"
+
+msgid "invalid authenticator key"
+msgstr "ogiltig nyckel för autentiseringsappen"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "apr"
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "aug"
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "dec"
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "feb"
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "jan"
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "jul"
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "jun"
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "mar"
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "maj"
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "nov"
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "okt"
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "sep"
+
+msgctxt "month name"
+msgid "April"
+msgstr "april"
+
+msgctxt "month name"
+msgid "August"
+msgstr "augusti"
+
+msgctxt "month name"
+msgid "December"
+msgstr "december"
+
+msgctxt "month name"
+msgid "February"
+msgstr "februari"
+
+msgctxt "month name"
+msgid "January"
+msgstr "januari"
+
+msgctxt "month name"
+msgid "July"
+msgstr "juli"
+
+msgctxt "month name"
+msgid "June"
+msgstr "juni"
+
+msgctxt "month name"
+msgid "March"
+msgstr "mars"
+
+msgctxt "month name"
+msgid "May"
+msgstr "maj"
+
+msgctxt "month name"
+msgid "November"
+msgstr "november"
+
+msgctxt "month name"
+msgid "October"
+msgstr "oktober"
+
+msgctxt "month name"
+msgid "September"
+msgstr "september"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "ingen autentiseringsapp (endast e-post eller reservkoder) — måste konfigurera 2FA i Shield"
+
+msgid "no encryption key configured"
+msgstr "ingen krypteringsnyckel konfigurerad"
+
+msgid "not known"
+msgstr "okänt"
+
+msgid "off"
+msgstr "av"
+
+msgid "on"
+msgstr "på"
+
+msgid "temporarily locked"
+msgstr "tillfälligt låst"
+
+msgid "turned off"
+msgstr "inaktiverat"
+
+msgid "user no longer exists"
+msgstr "användaren finns inte längre"
+
+msgid "visitors"
+msgstr "besökare"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "fre"
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "mån"
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "lör"
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "sön"
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "tors"
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "tis"
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "ons"
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "fredag"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "måndag"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "lördag"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "söndag"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "torsdag"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "tisdag"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "onsdag"

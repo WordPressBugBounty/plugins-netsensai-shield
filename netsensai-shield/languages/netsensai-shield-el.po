@@ -1,0 +1,2791 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: el\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "Ενεργές επιλογές: %1$d από %2$d"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Τίποτα δεν το σταμάτησε. Θα βοηθούσε: %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Το σταματά: %2$s."
+
+msgid "%d settings enabled"
+msgstr "Ενεργοποιημένες ρυθμίσεις: %d"
+
+msgid "%d times"
+msgstr "%d φορές"
+
+msgid "(opens in a new tab)"
+msgstr "(ανοίγει σε νέα καρτέλα)"
+
+msgid "1. Scan the QR code"
+msgstr "1. Σαρώστε τον κωδικό QR"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Σύνδεση και λογαριασμοί"
+
+msgid "2. Confirm with a code"
+msgstr "2. Επιβεβαιώστε με κωδικό"
+
+msgid "2. WordPress access"
+msgstr "2. Πρόσβαση στο WordPress"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "Το 2FA διαχειρίζεται το πρόσθετο Two-Factor έως ότου εισαχθούν τα δεδομένα του και το πρόσθετο απενεργοποιηθεί."
+
+msgid "2FA of %s"
+msgstr "2FA του χρήστη %s"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "Το 2FA αυτού του λογαριασμού επαναφέρθηκε. Οι συνεδρίες και οι αξιόπιστες συσκευές του τερματίστηκαν· θα πρέπει να ρυθμίσουν ξανά το 2FA στην επόμενη σύνδεση."
+
+msgid "2FA of this account was turned off."
+msgstr "Το 2FA αυτού του λογαριασμού απενεργοποιήθηκε."
+
+msgid "2FA of users"
+msgstr "2FA χρηστών"
+
+msgid "2FA policy saved"
+msgstr "Η πολιτική 2FA αποθηκεύτηκε"
+
+msgid "2FA required by role, with a grace period"
+msgstr "Το 2FA απαιτείται ανά ρόλο, με περίοδο χάριτος"
+
+msgid "2FA required for chosen roles"
+msgstr "Υποχρεωτικό 2FA για επιλεγμένους ρόλους"
+
+msgid "2FA reset"
+msgstr "Επαναφορά 2FA"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "Επαναφορά 2FA (WP-CLI)"
+
+msgid "2FA status"
+msgstr "Κατάσταση 2FA"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "Το 2FA σταματά τη συνηθισμένη σύνδεση, αλλά ένας κωδικός εφαρμογής το παρακάμπτει."
+
+msgid "2FA turned off by an administrator"
+msgstr "Το 2FA απενεργοποιήθηκε από διαχειριστή"
+
+msgid "3. Server and browser"
+msgstr "3. Διακομιστής και πρόγραμμα περιήγησης"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Στη συνέχεια θα λάβετε εφεδρικούς κωδικούς για την περίπτωση που το τηλέφωνό σας δεν είναι διαθέσιμο."
+
+msgid "404 Not Found"
+msgstr "404 Δεν βρέθηκε"
+
+msgid "5 failed sign-in codes detected"
+msgstr "Εντοπίστηκαν 5 αποτυχημένοι κωδικοί σύνδεσης"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "Ένα bot ανοίγει τον φάκελο και βλέπει όλα τα αρχεία."
+
+msgid "A bot tries password after password until one fits."
+msgstr "Ένα bot δοκιμάζει τον έναν κωδικό πρόσβασης μετά τον άλλον, ώσπου κάποιος να ταιριάξει."
+
+msgid "A code was sent to the email address of this account."
+msgstr "Ένας κωδικός στάλθηκε στη διεύθυνση email αυτού του λογαριασμού."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "Η λειτουργία βάσης δεδομένων απέτυχε. Δοκιμάστε ξανά τη διαγραφή των δεδομένων."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "Μια ξένη σελίδα εμφανίζει μέσα της τη δική σας και ξεγελά τον επισκέπτη για να κάνει κλικ."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "Έχει εγκατασταθεί ιστορική ή ελλιπής έκδοση. Απενεργοποιήστε χειροκίνητα την ανεπιθύμητη έκδοση και στη συνέχεια επανεγκαταστήστε ή ενημερώστε και τις δύο εκδόσεις πριν αλλάξετε μεταξύ τους."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "Εξακολουθεί να είναι ενεργή μια παλαιού τύπου ρύθμιση HSTS με includeSubDomains και preload. Η κεφαλίδα διατηρείται προσωρινά για να μην διαταραχθεί ο ιστότοπος. Μεταφέρετε αυτή τη σύνθετη ρύθμιση HSTS στον διακομιστή ιστού, στο Cloudflare ή σε μια διαχειριζόμενη λύση πριν την απενεργοποιήσετε."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Ένα μήνυμα στάλθηκε μόλις τώρα. Περιμένετε ένα λεπτό πριν στείλετε άλλο."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "Μια σελίδα μπορεί να φορτώνει εικόνες μέσω http, παρωχημένα αντικείμενα και αλλαγμένη βασική διεύθυνση συνδέσμων."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "Αναμένεται αλλαγή τηλεφώνου. Εισαγάγετε τον κωδικό από τη νέα εφαρμογή για να την ολοκληρώσετε, ή ακυρώστε και κρατήστε την τρέχουσα εφαρμογή."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "Τακτική σύνοψη όσων συνέβησαν στους ιστότοπούς σας."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "Η αποθηκευμένη τιμή 0 κρατά τις αξιόπιστες συσκευές απενεργοποιημένες. Ορίστε 30 για να εμφανίζεται κατά τη σύνδεση η επιλογή «Θεωρήστε αυτή τη συσκευή αξιόπιστη για 30 ημέρες»."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "Μια απλή διεύθυνση αποκαλύπτει το όνομα του συγγραφέα, που συχνά είναι ίδιο με το όνομα σύνδεσης."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "Ένας κλεμμένος κωδικός πρόσβασης αρκεί για να μπει κάποιος στον πίνακα ελέγχου."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "Ένας κλεμμένος κωδικός πρόσβασης δεν αρκεί για τη σύνδεση. Την επιβεβαιώνετε και με έναν κωδικό από το τηλέφωνό σας."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "Ένας επισκέπτης που δεν έχει συνδεθεί βλέπει σελίδα 404 αντί για το όνομα."
+
+msgid "Access blocked"
+msgstr "Η πρόσβαση αποκλείστηκε"
+
+msgid "Access for the dashboard"
+msgstr "Access για τον πίνακα"
+
+msgid "Access from outside"
+msgstr "Πρόσβαση απ’ έξω"
+
+msgid "According to you"
+msgstr "Σύμφωνα με εσάς"
+
+msgid "Account"
+msgstr "Λογαριασμός"
+
+msgid "Account locked after failed codes"
+msgstr "Ο λογαριασμός κλειδώθηκε μετά από αποτυχημένους κωδικούς"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "Η παρακολούθηση μετονομασιών λογαριασμών διατηρήθηκε, ώστε η ανάκτηση πρόσβασης να παραμένει ασφαλής. Ένας διαχειριστής πρέπει να επιλύσει αυτή την αλλαγή λογαριασμού πριν καταργήσει την παρακολούθησή της."
+
+msgid "Activate 2FA"
+msgstr "Ενεργοποίηση 2FA"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Ενεργοποιήστε το Shield PRO για να το αλλάξετε."
+
+msgid "Activate license"
+msgstr "Ενεργοποίηση άδειας"
+
+msgid "Activated"
+msgstr "Ενεργοποιήθηκε"
+
+msgid "Active"
+msgstr "Ενεργή"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "Επιπλέον HSTS για όλους τους υποτομείς"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Προσθέτει ένα δεύτερο βήμα σύνδεσης με εφαρμογή ταυτοποίησης (κωδικός QR), εφεδρικούς κωδικούς και προαιρετικό κωδικό email. Είναι ενσωματωμένο στο Shield· δεν χρειάζεται άλλο πρόσθετο."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Προσθέτει κεφαλίδες ασφαλείας προγράμματος περιήγησης. Μετά την αποθήκευση, ελέγξτε το ενσωματωμένο περιεχόμενο και τα σενάρια. Οι ρυθμίσεις διακομιστή και προσωρινής μνήμης μπορεί να επηρεάσουν την τελική απάντηση."
+
+msgid "Administrator"
+msgstr "Διαχειριστής"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "Μετά από μια σειρά λαθών, η διεύθυνση αποκλείεται για 15 λεπτά."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "Όταν λήξει, οι χρήστες αυτών των ρόλων χωρίς 2FA μπορούν να ανοίξουν μόνο τη σελίδα ρύθμισης του 2FA."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "Μετά την αποθήκευση, ελέγξτε τα ενσωματωμένα βίντεο, τους χάρτες και τις πληρωμές."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "Μετά την αποθήκευση, ανοίξτε τις πιο σημαντικές σελίδες και ελέγξτε ότι δεν χάθηκε τίποτα."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "Μετά την αποθήκευση, αποσυνδεθείτε και δοκιμάστε τις φόρμες, το κατάστημα και τις ενσωματώσεις σας."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "Μετά την πρώτη επίσκεψη, το πρόγραμμα περιήγησης επιλέγει μόνο του το HTTPS, και για τους υποτομείς."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "Μετά την εισαγωγή, απενεργοποιήστε το πρόσθετο Two-Factor. Μέχρι τότε, αυτό συνεχίζει να διαχειρίζεται τη σύνδεση και το 2FA του Shield παραμένει ανενεργό."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "Μετά τον κωδικό πρόσβασης, ο ιστότοπος ζητά έναν κωδικό από το τηλέφωνό σας. Ο κλέφτης δεν τον έχει."
+
+msgid "Alerts"
+msgstr "Ειδοποιήσεις"
+
+msgid "All"
+msgstr "Όλα"
+
+msgid "All protection settings stay as they were."
+msgstr "Όλες οι ρυθμίσεις προστασίας παραμένουν όπως ήταν."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Επιτρέπονται ως ξεχωριστά διαπιστευτήρια ενσωμάτωσης"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Κατάργηση και των κωδικών εφαρμογής αυτού του χρήστη"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "Μια επιπλέον σύνδεση Cloudflare πριν από το wp-admin."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "Ένας επιπλέον έλεγχος στη φόρμα εγγραφής. Λειτουργεί μόνο μαζί με την προστασία εγγραφών."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "Ένας διαχειριστής σας ζητά να ρυθμίσετε σύνδεση δύο παραγόντων για τον λογαριασμό σας."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "Ένας διαχειριστής κατάργησε τις αξιόπιστες συσκευές του λογαριασμού σας."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "Ένας διαχειριστής απαιτεί σύνδεση δύο παραγόντων για αυτόν τον λογαριασμό."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "Ένας διαχειριστής επανέφερε το 2FA σας. Ρυθμίστε το ξανά."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "Ένας διαχειριστής απενεργοποίησε το 2FA για τον λογαριασμό σας."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "Μια ενεργοποιημένη ρύθμιση αποτελεί διαμόρφωση και δεν αποδεικνύει ότι κάθε αίτημα προστατεύεται. Αποθηκεύστε τις αλλαγές και στη συνέχεια ελέγξτε τη σχετική λειτουργία."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "Ένας παλιός σύνδεσμος http ανοίγει χωρίς κρυπτογράφηση και κάποιος στο ίδιο δίκτυο μπορεί να δει τι μεταφέρεται."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "Εκκρεμεί άλλη αλλαγή λογαριασμού. Δοκιμάστε ξανά."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Ένα άλλο πρόσθετο συνδέθηκε στον λογαριασμό σας χωρίς τον κωδικό 2FA. Αν δεν το αναγνωρίζετε, αλλάξτε τον κωδικό πρόσβασής σας."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "Οποιοσδήποτε μπορεί να ζητήσει από τον ιστότοπο τη λίστα των συγγραφέων του."
+
+msgid "Appearance"
+msgstr "Εμφάνιση"
+
+msgid "Application Passwords"
+msgstr "Κωδικοί εφαρμογής"
+
+msgid "Application password created"
+msgstr "Δημιουργήθηκε κωδικός εφαρμογής"
+
+msgid "Application passwords of this account were removed."
+msgstr "Οι κωδικοί εφαρμογής αυτού του λογαριασμού καταργήθηκαν."
+
+msgid "Application passwords off"
+msgstr "Χωρίς κωδικούς εφαρμογής"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Κωδικοί εφαρμογής καταργήθηκαν από διαχειριστή"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Οι κωδικοί εφαρμογής συνδέονται χωρίς κωδικό 2FA. Για να τους επιτρέψετε ξανά, επιβεβαιώστε με τον κωδικό πρόσβασής σας. Οι άλλες ρυθμίσεις δεν το απαιτούν."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Οι κωδικοί εφαρμογής παρακάμπτουν το 2FA. Χωρίς αυτούς, κανείς δεν συνδέεται από αυτόν τον δρόμο."
+
+msgid "Application passwords stay disabled."
+msgstr "Οι κωδικοί εφαρμογής παραμένουν απενεργοποιημένοι."
+
+msgid "Apply Security Headers"
+msgstr "Εφαρμογή κεφαλίδων ασφαλείας"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Ρωτήστε τον πάροχο φιλοξενίας γιατί ο ιστότοπος δεν στέλνει email."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "Στην επόμενη σύνδεση, ο χρήστης μπορεί να ανοίξει μόνο τη σελίδα ρύθμισης του 2FA, έως ότου ρυθμίσει τη δική του εφαρμογή ταυτοποίησης. Δεν βλέπετε ποτέ το κλειδί του."
+
+msgid "Attack addresses recorded"
+msgstr "Καταγραφή επιτιθέμενων"
+
+msgid "Attack charts"
+msgstr "Γραφήματα επιθέσεων"
+
+msgid "Attack on a known hole"
+msgstr "Επίθεση σε γνωστό κενό ασφαλείας"
+
+msgid "Attack through XML-RPC"
+msgstr "Επίθεση μέσω XML-RPC"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Οι επιτιθέμενοι δοκιμάζουν πρώτα προφανή ονόματα, όπως admin ή το όνομα του ιστότοπου. Ένα άλλο όνομα τους δυσκολεύει."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Τα όρια προσπαθειών και ένα κρυφό πεδίο-παγίδα σταματούν τα bot. Ένας άνθρωπος εγγράφεται όπως πάντα."
+
+msgid "Authenticator app"
+msgstr "Εφαρμογή ταυτοποίησης"
+
+msgid "Authenticator app: on"
+msgstr "Εφαρμογή ταυτοποίησης: ενεργή"
+
+msgid "Authenticator phone changed"
+msgstr "Άλλαξε το τηλέφωνο της εφαρμογής ταυτοποίησης"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Τα μυστικά της εφαρμογής ταυτοποίησης κρυπτογραφούνται με το κλειδί εγκατάστασης από το wp-config.php. Φυλάξτε αντίγραφο αυτού του κλειδιού εκτός αυτού του διακομιστή."
+
+msgid "Author"
+msgstr "Συγγραφέας"
+
+msgid "Author names protected"
+msgstr "Προστασία ονομάτων"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Αυτόματη (γλώσσα προφίλ WordPress)"
+
+msgid "Automatic event analysis"
+msgstr "Αυτόματη ανάλυση συμβάντων"
+
+msgid "Automatically — %s"
+msgstr "Αυτόματα — %s"
+
+msgid "Available in PRO"
+msgstr "Διαθέσιμο στο PRO"
+
+msgid "Back"
+msgstr "Πίσω"
+
+msgid "Back to sign in"
+msgstr "Επιστροφή στη σύνδεση"
+
+msgid "Back to users"
+msgstr "Επιστροφή στους χρήστες"
+
+msgid "Backup"
+msgstr "Αντίγραφο ασφαλείας"
+
+msgid "Backup code"
+msgstr "Εφεδρικός κωδικός"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Αχρησιμοποίητος εφεδρικός κωδικός: %d"
+msgstr[1] "Αχρησιμοποίητοι εφεδρικοί κωδικοί: %d"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Παρακάτω βρίσκονται τα τρέχοντα στοιχεία που απαιτούνται για τη σύνδεση στον πίνακα ελέγχου του WordPress."
+
+msgid "Block XML-RPC"
+msgstr "Αποκλεισμός XML-RPC"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Αποκλείουν ή ελέγχουν την κίνηση που επιλέγετε, π.χ. αιτήματα προς το wp-login.php."
+
+msgid "Blocked for users with 2FA"
+msgstr "Αποκλεισμένο για χρήστες με 2FA"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Αποκλείει μια διεύθυνση για 15 λεπτά μετά από 20 αποτυχημένες συνδέσεις και ένα όνομα χρήστη από μία διεύθυνση μετά από 5. Ισχύει για τη σελίδα σύνδεσης, το XML-RPC και τους κωδικούς εφαρμογής. Τίποτα δεν αποκλείεται μόνιμα και ένας επιτιθέμενος δεν μπορεί να αποκλείσει ένα όνομα χρήστη για άλλους."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Αποκλείει την απαρίθμηση μέσω των δημόσιων αρχείων συγγραφέων. Οι σύνδεσμοι συγγραφέων ενδέχεται να μην είναι διαθέσιμοι όσο είναι ενεργοποιημένο."
+
+msgid "Bots and people send the same form."
+msgstr "Bot και άνθρωποι στέλνουν την ίδια φόρμα."
+
+msgid "Bots create one account after another."
+msgstr "Τα bot δημιουργούν τον έναν λογαριασμό μετά τον άλλον."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Τα bot στέλνουν εκατοντάδες κωδικούς πρόσβασης μέσω της παλιάς διεπαφής."
+
+msgid "Browser"
+msgstr "Πρόγραμμα περιήγησης"
+
+msgid "Browsing folders"
+msgstr "Περιήγηση σε φακέλους"
+
+msgid "By"
+msgstr "Από"
+
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+msgid "Cancel and sign in again"
+msgstr "Ακύρωση και νέα σύνδεση"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Δεν μπορείτε να σαρώσετε; Εισαγάγετε χειροκίνητα αυτό το κλειδί (βάσει χρόνου):"
+
+msgid "Central service"
+msgstr "Κεντρική υπηρεσία"
+
+msgid "Change Login URL"
+msgstr "Αλλαγή URL σύνδεσης"
+
+msgid "Change login address"
+msgstr "Αλλαγή διεύθυνσης σύνδεσης"
+
+msgid "Change of e-mail address"
+msgstr "Αλλαγή διεύθυνσης email"
+
+msgid "Change phone"
+msgstr "Αλλαγή τηλεφώνου"
+
+msgid "Change settings"
+msgstr "Αλλαγή ρυθμίσεων"
+
+msgid "Change the administrator username"
+msgstr "Αλλαγή ονόματος χρήστη του διαχειριστή"
+
+msgid "Changed login address"
+msgstr "Νέα διεύθυνση σύνδεσης"
+
+msgid "Changed: %s."
+msgstr "Άλλαξε: %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "Αλλάζει το όνομα χρήστη του λογαριασμού admin ή, αν δεν υπάρχει, του δικού σας λογαριασμού. Ο κωδικός πρόσβασης μένει ίδιος. Η απενεργοποίηση επαναφέρει το προηγούμενο όνομα. Σε δίκτυο, μόνο ο υπερδιαχειριστής μπορεί να το αλλάξει."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "Η αλλαγή της διεύθυνσης email λογαριασμού με σύνδεση δύο παραγόντων απαιτεί τον τρέχοντα κωδικό πρόσβασής σας και έναν τρέχοντα κωδικό. Αφήστε αυτά τα πεδία κενά για άλλες αλλαγές."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Η αλλαγή του URL σύνδεσης βοηθά στην προστασία του ιστότοπού σας από επιθέσεις brute-force που στοχεύουν στο προεπιλεγμένο σημείο wp-login.php. Αν το προεπιλεγμένο URL μείνει αμετάβλητο, οι επιτιθέμενοι μπορούν εύκολα να το στοχεύσουν για να επιχειρήσουν να σπάσουν κωδικούς πρόσβασης ή επιθέσεις credential stuffing."
+
+msgid "Check"
+msgstr "Ελέγξτε"
+
+msgid "Check every day"
+msgstr "Έλεγχος κάθε μέρα"
+
+msgid "Check first"
+msgstr "Ελέγξτε πρώτα"
+
+msgid "Check now"
+msgstr "Έλεγχος τώρα"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "Το «Έλεγχος τώρα» εκτελεί τον συνηθισμένο έλεγχο ενημερώσεων του WordPress και στη συνέχεια ρωτά τον δημόσιο κατάλογο του WordPress.org για κάθε πρόσθετο με βάση το όνομα του φακέλου του. Δείχνει την ηλικία των προσθέτων και όσα έχουν κλείσει, αλλά δεν αναζητά γνωστά κενά ασφαλείας σε συγκεκριμένη έκδοση. Ο καθημερινός έλεγχος εμφανίζει τα νέα προβλήματα στο καμπανάκι."
+
+msgid "Check these plugins: %s."
+msgstr "Ελέγξτε αυτά τα πρόσθετα: %s."
+
+msgid "Checked: %s."
+msgstr "Ελέγχθηκε: %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Έλεγχος προσθέτων: %1$d από %2$d"
+
+msgid "Checking…"
+msgstr "Έλεγχος…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "Ελέγχει τις εγγραφές λογαριασμών στη φόρμα του WordPress και στο WooCommerce, με όρια προσπαθειών και κρυφό πεδίο παγίδας. Όταν ενεργοποιηθεί, χρησιμοποιεί τις προτεινόμενες ρυθμίσεις· μπορείτε να τις αλλάξετε στις Σύνθετες ρυθμίσεις. Οι παραγγελίες χωρίς λογαριασμό δεν ελέγχονται ποτέ."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Ελέγχει αν τη φόρμα εγγραφής τη στέλνει άνθρωπος ή bot. Λειτουργεί και όταν ο ιστότοπος δεν περνά από το Cloudflare."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Επιλέξτε «Έλεγχος τώρα» για να ερωτηθεί το WordPress.org σχετικά με αυτό."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Διαλέξτε οποιαδήποτε επιλογή για να δείτε από τι προστατεύει και πού ενεργοποιείται."
+
+msgid "Close"
+msgstr "Κλείσιμο"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "Κλείστε τις περιττές εισόδους στο WordPress"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Κλείνει μια παλιά διεπαφή που χρησιμοποιείται συχνά για δοκιμές κωδικών πρόσβασης."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Το Cloudflare είναι εμπορικό σήμα ή/και σήμα κατατεθέν της Cloudflare, Inc. στις Ηνωμένες Πολιτείες και σε άλλες δικαιοδοσίες. Το Netsensai Shield είναι ανεξάρτητο προϊόν· η Cloudflare δεν το κατασκευάζει, δεν το συνιστά και δεν το υποστηρίζει."
+
+msgid "Cloudflare® services"
+msgstr "Υπηρεσίες Cloudflare®"
+
+msgid "Code from the app"
+msgstr "Κωδικός από την εφαρμογή"
+
+msgid "Code sent by email (weaker)"
+msgstr "Κωδικός με email (ασθενέστερος)"
+
+msgid "Codes could not be created."
+msgstr "Δεν ήταν δυνατή η δημιουργία κωδικών."
+
+msgid "Collecting user names"
+msgstr "Συλλογή ονομάτων χρήστη"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Συγκρίνετε το PRO και το προγραμματισμένο Cloud, διατηρώντας τις υπάρχουσες προστασίες Free σας."
+
+msgid "Compare plans"
+msgstr "Σύγκριση πακέτων"
+
+msgid "Content Security Policy (CSP)"
+msgstr "Πολιτική ασφαλείας περιεχομένου (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "Πολιτική περιεχομένου (CSP)"
+
+msgid "Contributor"
+msgstr "Συνεισφέρων"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Ελέγχει την επιπλέον πολιτική περιεχομένου του προγράμματος περιήγησης. Ελέγξτε το ενσωματωμένο περιεχόμενο μετά την αποθήκευση. Μια ρητή πολιτική διακομιστή μπορεί να εξακολουθεί να ισχύει."
+
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+msgid "Copied."
+msgstr "Αντιγράφηκε."
+
+msgid "Copy key"
+msgstr "Αντιγραφή κλειδιού"
+
+msgid "Copy link"
+msgstr "Αντιγραφή συνδέσμου"
+
+msgid "Copy login address"
+msgstr "Αντιγραφή διεύθυνσης σύνδεσης"
+
+msgid "Create new backup codes"
+msgstr "Δημιουργία νέων εφεδρικών κωδικών"
+
+msgid "Current code or backup code"
+msgstr "Τρέχων κωδικός ή εφεδρικός κωδικός"
+
+msgid "Current password"
+msgstr "Τρέχων κωδικός πρόσβασης"
+
+msgid "Custom rules"
+msgstr "Δικοί σας κανόνες"
+
+msgid "DDoS protection"
+msgstr "Προστασία από DDoS"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Ημερήσια γραφήματα δείχνουν πόσες προσπάθειες έγιναν και πότε."
+
+msgid "Dark"
+msgstr "Σκούρο"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Είσοδος στον πίνακα ελέγχου με κλεμμένο κωδικό πρόσβασης"
+
+msgid "Date"
+msgstr "Ημερομηνία"
+
+msgid "Deactivate the edition without priority"
+msgstr "Απενεργοποιήστε την έκδοση χωρίς προτεραιότητα"
+
+msgid "Detected"
+msgstr "Εντοπίστηκε"
+
+msgid "Device"
+msgstr "Συσκευή"
+
+msgid "Device removed"
+msgstr "Η συσκευή αφαιρέθηκε"
+
+msgid "Device trusted"
+msgstr "Η συσκευή ορίστηκε ως αξιόπιστη"
+
+msgid "Devices removed after password change"
+msgstr "Οι συσκευές αφαιρέθηκαν μετά την αλλαγή κωδικού πρόσβασης"
+
+msgid "Diagnostics"
+msgstr "Διαγνωστικά"
+
+msgid "Diagnostics and local events"
+msgstr "Διαγνωστικά και τοπικά συμβάντα"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "Η ευρετηρίαση καταλόγων επιτρέπει στους επιτιθέμενους να εμφανίζουν και να έχουν πρόσβαση σε αρχεία σε καταλόγους που δεν διαθέτουν αρχείο ευρετηρίου, εκθέτοντας ευαίσθητα αρχεία και ρυθμίσεις. Αν η ευρετηρίαση καταλόγων δεν απενεργοποιηθεί, οι επιτιθέμενοι μπορούν να εκτελέσουν επιθέσεις Directory Traversal και να αποκτήσουν πρόσβαση σε αρχεία ρυθμίσεων, αρχεία καταγραφής ή ακόμη και βάσεις δεδομένων."
+
+msgid "Disable Application Passwords"
+msgstr "Απενεργοποίηση κωδικών εφαρμογής"
+
+msgid "Disable Default Admin"
+msgstr "Απενεργοποίηση προεπιλεγμένου admin"
+
+msgid "Disable Directory Indexing"
+msgstr "Απενεργοποίηση ευρετηρίασης καταλόγων"
+
+msgid "Disable File Editor"
+msgstr "Απενεργοποίηση επεξεργαστή αρχείων"
+
+msgid "Disable WP API JSON"
+msgstr "Απενεργοποίηση WP API JSON"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "Απενεργοποίηση κωδικών εφαρμογής WordPress"
+
+msgid "Disable XML-RPC"
+msgstr "Απενεργοποίηση XML-RPC"
+
+msgid "Disable directory listing"
+msgstr "Απενεργοποίηση εμφάνισης περιεχομένου καταλόγων"
+
+msgid "Disable the file editor"
+msgstr "Απενεργοποίηση του επεξεργαστή αρχείων"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "Απενεργοποιεί την επεξεργασία θεμάτων και πρόσθετων στον πίνακα ελέγχου του WordPress."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Απενεργοποιεί αυτή την απομακρυσμένη διεπαφή. Ελέγξτε τυχόν εργαλεία δημοσίευσης που βασίζονται σε αυτήν."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "Η απενεργοποίηση του WP API JSON μπορεί να προστατεύσει τον ιστότοπό σας από μη εξουσιοδοτημένη πρόσβαση σε ευαίσθητα δεδομένα μέσω του API. Αν παραμείνει ενεργό, οι χάκερ μπορούν να εκμεταλλευτούν το WP API JSON για να συλλέξουν πληροφορίες για τη δομή του ιστότοπού σας ή να εκτελέσουν επιθέσεις απαρίθμησης χρηστών, κάτι που μπορεί να οδηγήσει σε επιθέσεις brute-force."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "Η απενεργοποίηση του XML-RPC αποκλείει μη εξουσιοδοτημένες προσπάθειες απομακρυσμένης πρόσβασης, κάτι που μπορεί να ενισχύσει την ασφάλεια. Αν το XML-RPC παραμείνει ενεργό, οι χάκερ ενδέχεται να επιχειρήσουν επιθέσεις DDoS στέλνοντας πολλαπλά αιτήματα ή επιθέσεις brute-force σε κωδικούς πρόσβασης, για να αποκτήσουν τον έλεγχο του ιστότοπού σας."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Η απενεργοποίηση των κωδικών εφαρμογής προστατεύει από τη δημιουργία μη εξουσιοδοτημένης πρόσβασης στο API του ιστότοπού σας. Αν παραμείνουν ενεργοί, οι χάκερ μπορούν να εκμεταλλευτούν τους κωδικούς εφαρμογής για να αποκτήσουν μόνιμη πρόσβαση στον ιστότοπό σας, εκτελώντας μη εξουσιοδοτημένα αιτήματα API ή ακόμη και αναβαθμίζοντας τα δικαιώματά τους."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "Η απενεργοποίηση του επεξεργαστή αρχείων στον πίνακα ελέγχου του WP αποτρέπει μη εξουσιοδοτημένες ή τυχαίες αλλαγές κώδικα. Αν παραμείνει ενεργός, επιτιθέμενοι που αποκτούν πρόσβαση στον πίνακα διαχείρισής σας θα μπορούσαν να εισαγάγουν κακόβουλο κώδικα στα αρχεία του θέματος ή του πρόσθετου, οδηγώντας σε αλλοίωση του ιστότοπου ή σε εγκατάσταση κακόβουλου λογισμικού."
+
+msgid "Do not enter passwords or codes."
+msgstr "Μην εισάγετε κωδικούς πρόσβασης ή κωδικούς."
+
+msgid "Do not update"
+msgstr "Μην το ενημερώσετε"
+
+msgid "Download as text file"
+msgstr "Λήψη ως αρχείο κειμένου"
+
+msgid "During the subscription"
+msgstr "Κατά τη διάρκεια της συνδρομής"
+
+msgid "During the subscription; security releases always"
+msgstr "Κατά τη διάρκεια της συνδρομής· οι εκδόσεις ασφαλείας πάντα"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Κάθε κωδικός λειτουργεί μία φορά. Φυλάξτε τους σε ασφαλές μέρος, μακριά από το τηλέφωνό σας."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Κάθε κωδικός λειτουργεί μία φορά. Φυλάξτε τους σε ασφαλές μέρος, μακριά από το τηλέφωνό σας. Δεν θα εμφανιστούν ξανά."
+
+msgid "Editor"
+msgstr "Συντάκτης"
+
+msgid "Email code (weaker backup): off"
+msgstr "Κωδικός email (ασθενέστερη εφεδρική μέθοδος): ανενεργός"
+
+msgid "Email code (weaker backup): on"
+msgstr "Κωδικός email (ασθενέστερη εφεδρική μέθοδος): ενεργός"
+
+msgid "Email codes are disabled."
+msgstr "Οι κωδικοί email είναι απενεργοποιημένοι."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "Οι κωδικοί email είναι ενεργοποιημένοι ως εφεδρική μέθοδος."
+
+msgid "Email codes off"
+msgstr "Κωδικοί email ανενεργοί"
+
+msgid "Email codes on"
+msgstr "Κωδικοί email ενεργοί"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Ενεργοποιήστε μόνο όταν το HTTPS λειτουργεί στον τομέα και σε κάθε υποτομέα. Το υπάρχον HSTS του Free διατηρείται χωριστά· η βασική του πολιτική ακολουθεί τις Κεφαλίδες ασφαλείας."
+
+msgid "Enabled on %s."
+msgstr "Ενεργοποιήθηκε στις %s."
+
+msgid "Encryption key"
+msgstr "Κλειδί κρυπτογράφησης"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Κρυπτογραφεί και επαληθεύει και τη σύνδεση ανάμεσα στο Cloudflare και τον διακομιστή σας."
+
+msgid "Encrypts the connection with your site."
+msgstr "Κρυπτογραφεί τη σύνδεση με τον ιστότοπό σας."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Εισαγάγετε έναν τρέχοντα κωδικό από την εφαρμογή ταυτοποίησης ή έναν αχρησιμοποίητο εφεδρικό κωδικό. Ένας κωδικός που έχει ήδη χρησιμοποιηθεί για σύνδεση θα λειτουργήσει ξανά μόνο μετά το επόμενο διάστημα των 30 δευτερολέπτων."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "Εισαγάγετε αιτιολογία για την απενεργοποίηση του 2FA (έως 120 χαρακτήρες)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "Εισαγάγετε ένα έγκυρο, μοναδικό όνομα χρήστη, διαφορετικό από το admin."
+
+msgid "Enter new admin login"
+msgstr "Εισαγάγετε νέο όνομα χρήστη διαχειριστή"
+
+msgid "Enter new login URL"
+msgstr "Εισαγάγετε νέο URL σύνδεσης"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Εισαγάγετε έναν από τους εφεδρικούς κωδικούς σας. Κάθε κωδικός λειτουργεί μία φορά."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Εισαγάγετε έναν από τους εφεδρικούς κωδικούς σας. Αν δεν έχετε, ζητήστε από άλλον διαχειριστή να επαναφέρει τη σύνδεση δύο παραγόντων του λογαριασμού σας."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "Εισαγάγετε τον 6ψήφιο κωδικό από το email. Το email είναι ασθενέστερη μέθοδος από μια εφαρμογή ταυτοποίησης."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Εισαγάγετε τον 6ψήφιο κωδικό από την εφαρμογή ταυτοποίησης."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Εισαγάγετε τον 6ψήφιο κωδικό που εμφανίζει η εφαρμογή και πατήστε «Ενεργοποίηση 2FA»."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Εισαγάγετε τον τρέχοντα κωδικό πρόσβασής σας και έναν τρέχοντα κωδικό, αν ο λογαριασμός σας χρησιμοποιεί 2FA."
+
+msgid "Erase personal data"
+msgstr "Διαγραφή προσωπικών δεδομένων"
+
+msgid "Error"
+msgstr "Σφάλμα"
+
+msgid "Event"
+msgstr "Συμβάν"
+
+msgid "Event analysis"
+msgstr "Ανάλυση συμβάντων"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Τα συμβάντα ταξινομούνται, ώστε να βλέπετε τι χρειάζεται προσοχή."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Κάθε bot ξέρει πού είναι η σελίδα σύνδεσης."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Κάθε αλλαγή απαιτεί τον τρέχοντα κωδικό πρόσβασής σας και έναν τρέχοντα κωδικό (ή έναν αχρησιμοποίητο εφεδρικό κωδικό)."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Κάθε συσκευή αυτού του χρήστη θα ζητήσει κωδικό στην επόμενη σύνδεση."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Κάθε υποτομέας πρέπει να λειτουργεί με HTTPS. Τα προγράμματα περιήγησης το θυμούνται για πολύ καιρό."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Ο καθένας ενεργοποιεί μόνος του το 2FA. Σε έναν κλέφτη αρκεί ένας λογαριασμός χωρίς αυτό."
+
+msgid "Existing Free protections"
+msgstr "Υπάρχουσες προστασίες Free"
+
+msgid "Exit full screen"
+msgstr "Έξοδος από πλήρη οθόνη"
+
+msgid "Expires"
+msgstr "Λήγει"
+
+msgid "Explore Cloud"
+msgstr "Δείτε τις δυνατότητες του Cloud"
+
+msgid "Export personal data"
+msgstr "Εξαγωγή προσωπικών δεδομένων"
+
+msgid "Failed sign-in limit"
+msgstr "Όριο αποτυχιών σύνδεσης"
+
+msgid "Fake accounts"
+msgstr "Ψεύτικοι λογαριασμοί"
+
+msgid "Feature"
+msgstr "Λειτουργία"
+
+msgid "File editor off"
+msgstr "Χωρίς επεξεργαστή αρχείων"
+
+msgid "Filter anonymous REST access"
+msgstr "Φιλτράρισμα ανώνυμης πρόσβασης REST"
+
+msgid "Fine"
+msgstr "Εντάξει"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Προσθέστε πρώτα την καταγραφή διευθύνσεων IP στην πολιτική απορρήτου σας."
+
+msgid "First steps"
+msgstr "Πρώτα βήματα"
+
+msgid "Flood of traffic"
+msgstr "Πλημμύρα κίνησης"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "Για προχωρημένους χρήστες. Η αναίρεση μπορεί να πάρει μήνες."
+
+msgid "For shops and sites where people create accounts."
+msgstr "Για καταστήματα και ιστότοπους όπου δημιουργούνται λογαριασμοί."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "Για την περίοδο της συνδρομής· στη συνέχεια παραμένουν οι προστασίες και οι ρυθμίσεις Free."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "Για την περίοδο της συνδρομής· τα αγορασμένα δικαιώματα PRO παραμένουν."
+
+msgid "Forbidden"
+msgstr "Απαγορεύεται η πρόσβαση."
+
+msgid "Force a password change"
+msgstr "Επιβολή αλλαγής κωδικού πρόσβασης"
+
+msgid "Forget trusted devices"
+msgstr "Ξεχάστε τις αξιόπιστες συσκευές"
+
+msgid "Free"
+msgstr "Δωρεάν"
+
+msgid "Free and PRO"
+msgstr "Free και PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Το Free κλείνει τα πιο συνηθισμένα αδύναμα σημεία και είναι πλήρες από μόνο του. Το PRO είναι για ιστότοπους που χρειάζονται περισσότερα. Επιλέξτε μια γραμμή για να δείτε τη διαφορά."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Το Free καλύπτει μόνο τον τομέα αυτού του ιστότοπου. Ένας παλιός σύνδεσμος http προς υποτομέα περνά χωρίς κρυπτογράφηση."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Το Free δεν καταγράφει από πού προέρχονται οι προσπάθειες."
+
+msgid "Free edition"
+msgstr "Έκδοση Free"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Το Free δεν έχει χρονικό όριο και δεν χρειάζεται άδεια. Το PRO είναι ξεχωριστό πρόσθετο με συνδρομή· όταν λήξει, οι προστασίες και οι ρυθμίσεις του Free παραμένουν."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Το Free είναι ενεργό σε όλο το δίκτυο και έχει προτεραιότητα. Η επίλυση της σύγκρουσης θα απενεργοποιήσει το PRO χωρίς να αφαιρέσει τις ρυθμίσεις του."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Το Free προστατεύει τον ιστότοπο, αλλά δεν δείχνει πόσες προσπάθειες έγιναν."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "Από εκεί και πέρα συνδέεστε με το νέο όνομα. Ο κωδικός πρόσβασης μένει ίδιος."
+
+msgid "Full check: %s."
+msgstr "Πλήρης έλεγχος: %s."
+
+msgid "Full screen"
+msgstr "Πλήρης οθόνη"
+
+msgid "Get Shield PRO"
+msgstr "Αγορά Shield PRO"
+
+msgid "Go to homepage"
+msgstr "Μετάβαση στην αρχική σελίδα"
+
+msgid "Go to login"
+msgstr "Μετάβαση στη σύνδεση"
+
+msgid "Go to this option"
+msgstr "Μετάβαση στην επιλογή"
+
+msgid "Grace period (days)"
+msgstr "Περίοδος χάριτος (ημέρες)"
+
+msgid "HSTS for subdomains"
+msgstr "HSTS για υποτομείς"
+
+msgid "HSTS preload directive"
+msgstr "Οδηγία HSTS preload"
+
+msgid "Help and access"
+msgstr "Βοήθεια και πρόσβαση"
+
+msgid "Hidden errors"
+msgstr "Κρυφά σφάλματα"
+
+msgid "Hidden folder lists"
+msgstr "Κρυφές λίστες φακέλων"
+
+msgid "Hidden server"
+msgstr "Κρυφός διακομιστής"
+
+msgid "Hide this offer"
+msgstr "Απόκρυψη αυτής της προσφοράς"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Αποκρύπτει τις προεπιλεγμένες διαδρομές σύνδεσης. Δεν περιορίζει τις προσπάθειες εισαγωγής κωδικού πρόσβασης. Φυλάξτε τη διεύθυνση ανάκτησής σας."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Κρύβει την προεπιλεγμένη σελίδα σύνδεσης από απλά bot. Δεν περιορίζει τις δοκιμές κωδικών πρόσβασης."
+
+msgid "History"
+msgstr "Ιστορικό"
+
+msgid "How to get the Turnstile keys"
+msgstr "Πώς θα αποκτήσετε τα κλειδιά Turnstile"
+
+msgid "I do not have it"
+msgstr "Δεν το έχω"
+
+msgid "I have saved the codes"
+msgstr "Έχω αποθηκεύσει τους κωδικούς"
+
+msgid "I have this on"
+msgstr "Το έχω ενεργό"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Αν ένας χρήστης του ιστότοπού σας ζητήσει αντίγραφο ή διαγραφή των δεδομένων του, χρησιμοποιήστε τα εργαλεία του WordPress. Περιλαμβάνουν και όσα αποθηκεύει το Shield."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Αν η σύγκρουση παραμένει, απενεργοποιήστε χειροκίνητα την έκδοση χωρίς προτεραιότητα στην οθόνη Πρόσθετα."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Αν δεν κάνατε εσείς αυτή την αλλαγή, αλλάξτε αμέσως τον κωδικό πρόσβασής σας."
+
+msgid "Import %d users from Two-Factor"
+msgstr "Εισαγωγή %d χρηστών από το Two-Factor"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Εισαγωγή από το πρόσθετο Two-Factor"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "Εισήχθησαν %1$d από %2$d χρήστες. Οι χρήστες διατηρούν τις καταχωρίσεις της εφαρμογής ταυτοποίησης και τους εφεδρικούς κωδικούς τους."
+
+msgid "Imported from Two-Factor"
+msgstr "Εισήχθη από το Two-Factor"
+
+msgid "In Free"
+msgstr "Στο Free"
+
+msgid "In PRO"
+msgstr "Στο PRO"
+
+msgid "In development"
+msgstr "Σε ανάπτυξη"
+
+msgid "In preparation"
+msgstr "Σε προετοιμασία"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "Στη διαχείριση αρχείων του παρόχου φιλοξενίας σας ανοίξτε το wp-content/plugins και μετονομάστε τον φάκελο %1$s. Το Shield απενεργοποιείται και μπορείτε να συνδεθείτε ξανά από το %2$s. Έπειτα επαναφέρετε το όνομα και ενεργοποιήστε ξανά το Shield."
+
+msgid "Inactive"
+msgstr "Ανενεργό"
+
+msgid "Included"
+msgstr "Περιλαμβάνεται"
+
+msgid "Information"
+msgstr "Πληροφορίες"
+
+msgid "Installed, not active"
+msgstr "Εγκατεστημένο, μη ενεργό"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Οι ενσωματώσεις που συνδέονται με κωδικό εφαρμογής θα πάψουν να λειτουργούν."
+
+msgid "Internet: customers and attacks"
+msgstr "Διαδίκτυο: πελάτες και επιθέσεις"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Μη έγκυρο αίτημα επίλυσης σύγκρουσης έκδοσης. Ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+
+msgid "Invalid nonce."
+msgstr "Μη έγκυρο nonce."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Μη έγκυρος ή ήδη χρησιμοποιημένος κωδικός. Απομένουν προσπάθειες: %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Μη έγκυρη τιμή ή κατειλημμένη διαδρομή σύνδεσης. Η προηγούμενη ρύθμιση διατηρήθηκε."
+
+msgid "Invitation sent"
+msgstr "Η πρόσκληση εστάλη"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Η πρόσκληση εστάλη. Ο λογαριασμός πρέπει επίσης να ρυθμίσει το 2FA στην επόμενη σύνδεση. Το μήνυμα δεν περιέχει κλειδί ή κωδικό QR."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "Δεν χρησιμοποιεί το WordPress.org, οπότε η ηλικία του δεν μπορεί να ελεγχθεί εδώ."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "Δεν λαμβάνει διορθώσεις από εκεί. Αφαιρέστε το και επιλέξτε ένα άλλο στη θέση του."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "Περιμένει εδώ και %d ημέρα."
+msgstr[1] "Περιμένει εδώ και %d ημέρες."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "Δεν υπάρχει στον κατάλογο του WordPress.org και δεν δηλώνει άλλη πηγή ενημερώσεων. Ρωτήστε τον δημιουργό του πώς θα λαμβάνετε διορθώσεις."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "Είναι ανενεργό, αλλά τα αρχεία του βρίσκονται ακόμη στον διακομιστή. Αφαιρέστε το αν δεν το χρειάζεστε."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "Χρειάζεται PHP %s ή νεότερη. Την έκδοση μπορεί να την αλλάξει ο πάροχος φιλοξενίας σας."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "Απαιτεί WordPress %s ή νεότερο. Ενημερώστε πρώτα το WordPress."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "Συνδέεται χωρίς κωδικό 2FA. Αν δεν ήσασταν εσείς, ανακαλέστε το στο προφίλ σας."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "Συνήθως λειτουργεί μόνο του, χωρίς να αντιγράφετε γράμματα ή να διαλέγετε εικόνες. Στο Shield προστατεύει τη φόρμα εγγραφής από τη μαζική δημιουργία ψεύτικων λογαριασμών."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "Ημερομηνία τελευταίας έκδοσης: %s. Ίσως λοιπόν να μη διορθώνει πια κανείς τα κενά ασφαλείας. Σκεφτείτε να το αντικαταστήσετε με κάποιο που εξακολουθεί να αναπτύσσεται."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Φυλάξτε τους εφεδρικούς κωδικούς σε ασφαλές μέρος. Η ρύθμιση αφορά τον δικό σας λογαριασμό."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Φυλάξτε τα σε ασφαλές μέρος, ειδικά αν αλλάξατε τη διεύθυνση σύνδεσης. Χωρίς αυτήν δεν θα βρείτε τη σελίδα σύνδεσης."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Φυλάξτε αυτό το μήνυμα σε ασφαλές μέρος και μην το κοινοποιείτε σε τρίτους."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Διατηρεί τα δικαιώματα του WordPress για τους συνδεδεμένους χρήστες. Ελέγξτε τις φόρμες, το κατάστημα και τις δημόσιες ενσωματώσεις σας μετά την αλλαγή αυτής της ρύθμισης."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Κρατά για 30 ημέρες την πλήρη διεύθυνση IP των αποτυχημένων συνδέσεων και των αιτημάτων που απορρίφθηκαν και τις εμφανίζει στην καρτέλα Διαγνωστικά. Η διεύθυνση IP είναι προσωπικό δεδομένο: περιγράψτε το στην πολιτική απορρήτου σας πριν το ενεργοποιήσετε."
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "Last used"
+msgstr "Τελευταία χρήση"
+
+msgid "Leaked password detection"
+msgstr "Εντοπισμός διαρροών κωδικών"
+
+msgid "Learn more"
+msgstr "Μάθετε περισσότερα"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "Μην το ενεργοποιήσετε αν χρησιμοποιείτε το Jetpack ή την εφαρμογή του WordPress για κινητά."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "Μην το ενεργοποιήσετε αν ο ιστότοπός σας χρησιμοποιεί σελίδες συγγραφέων."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Επιτρέπει σε έναν χρήστη να παραλείψει τον κωδικό σε μια συσκευή που επέλεξε να θεωρήσει αξιόπιστη, για το πολύ τόσες ημέρες. Η συσκευή δεν παραλείπει ποτέ τον κωδικό πρόσβασης. Οι χρήστες μπορούν να καταργούν τις συσκευές τους, και ένας διαχειριστής μπορεί να καταργήσει όλες τις συσκευές ενός λογαριασμού."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Σας επιτρέπει να επαναφέρετε τον ιστότοπο μετά από βλάβη ή παραβίαση. Το πρόσθετο δεν μπορεί να το εντοπίσει."
+
+msgid "Level 1: Basic Security"
+msgstr "Επίπεδο 1: Βασική ασφάλεια"
+
+msgid "Level 2: Intermediate Security"
+msgstr "Επίπεδο 2: Ενδιάμεση ασφάλεια"
+
+msgid "Level 3: Advanced Security"
+msgstr "Επίπεδο 3: Προηγμένη ασφάλεια"
+
+msgid "License"
+msgstr "Άδεια"
+
+msgid "License activated"
+msgstr "Η άδεια ενεργοποιήθηκε"
+
+msgid "License deactivated"
+msgstr "Η άδεια απενεργοποιήθηκε"
+
+msgid "Limit failed sign-ins"
+msgstr "Περιορισμός αποτυχημένων συνδέσεων"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Περιορίζει πόσα αιτήματα μπορεί να στείλει μία διεύθυνση, π.χ. στη σελίδα σύνδεσης."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Σύνδεσμος για μηνυματική εφαρμογή (η διεύθυνση σύνδεσης· δεν περιέχει κλειδί ή κωδικό QR)"
+
+msgid "List of attacking addresses"
+msgstr "Λίστα διευθύνσεων επίθεσης"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Φορτώνει τα στοιχεία της σελίδας μέσω HTTPS και αποκλείει παρωχημένα αντικείμενα και την αλλαγή της βασικής διεύθυνσης συνδέσμων."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Τοπική προστασία WordPress, υπό τον έλεγχό σας."
+
+msgid "Local diagnostics"
+msgstr "Τοπικά διαγνωστικά"
+
+msgid "Local protection"
+msgstr "Τοπική προστασία"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Η τοπική προστασία δεν στέλνει προεπιλεγμένα συμβάντα ασφαλείας στην NETSENSAI. Οι ρυθμίσεις, η παρακολούθηση μετονομασιών λογαριασμών και οι απορριφθείσες ειδοποιήσεις αποθηκεύονται στο WordPress. Όταν αλλάζει η διεύθυνση σύνδεσης ή το όνομα χρήστη ενός διαχειριστή, ή όταν το ζητήσει ο ίδιος, το WordPress στέλνει τα στοιχεία σύνδεσής του, χωρίς τον κωδικό πρόσβασης, στη διεύθυνση email του λογαριασμού του. Το PRO διατηρεί σωρευτικούς συγκεντρωτικούς μετρητές έως ρητή διαγραφή δεδομένων, ημερήσιους μετρητές για έως 120 ημέρες και ψευδωνυμοποιημένα παράθυρα ανίχνευσης για έως 10 λεπτά· αυτά δεν αποτελούν απόδειξη ότι αποκρούστηκαν επιθέσεις. Η προαιρετική αποστολή στο Cloud απαιτεί ρητή σύνδεση και στέλνει τον τύπο συμβάντος, την ώρα, το πλήθος και τα αναγνωριστικά εγκατάστασης και πελάτη, χωρίς περιεχόμενο αιτημάτων, κωδικούς πρόσβασης, cookies ή στοιχεία καρτών. Η τοπική ουρά περιορίζεται σε 100 συμβάντα και σε ηλικία 24 ωρών, και καθαρίζεται κάθε ώρα όταν εκτελείται το WordPress cron. Τα αρχεία καταγραφής της φιλοξενίας, τα κλειδιά διακομιστή, η διατήρηση από την πλευρά της υπηρεσίας και τα αντίγραφα ασφαλείας διαχειρίζονται χωριστά. Ο φορέας λειτουργίας πρέπει να προσθέσει τον πραγματικό πάροχο της υπηρεσίας, τον σκοπό και τους όρους διατήρησης πριν ενεργοποιήσει πραγματική υπηρεσία. Η απεγκατάσταση διατηρεί τις ρυθμίσεις και τα δικαιώματα, εκτός αν έχει επιλεγεί ρητή διαγραφή. Τα εργαλεία απορρήτου του WordPress εξάγουν ή αφαιρούν τις σχετικές προτιμήσεις· η αναγκαία παρακολούθηση ανάκτησης πρόσβασης αναφέρεται ως διατηρούμενη."
+
+msgid "Login address"
+msgstr "Διεύθυνση σύνδεσης"
+
+msgid "Login address suffix"
+msgstr "Κατάληξη διεύθυνσης σύνδεσης"
+
+msgid "Looking for updates…"
+msgstr "Αναζήτηση ενημερώσεων…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Δυσχεραίνει την ανακάλυψη ονομάτων χρηστών και αναγνωριστικών λογαριασμών από μη συνδεδεμένους επισκέπτες μέσω των αρχείων συγγραφέων και του REST API. Δεν αποκρύπτει τα ονόματα συγγραφέων που έχουν δημοσιευτεί σκόπιμα στον ιστότοπο."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Δυσκολεύει την πλαστογράφηση της διεύθυνσης του τομέα σας."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Δυσκολεύει την εύρεση ονομάτων χρήστη από τις σελίδες συγγραφέων."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Δυσκολεύει τα απλά bot που αναγνωρίζει το Cloudflare."
+
+msgid "Manage"
+msgstr "Διαχείριση"
+
+msgid "Manage 2FA of this user"
+msgstr "Διαχείριση 2FA αυτού του χρήστη"
+
+msgid "Manage my 2FA"
+msgstr "Διαχείριση του 2FA μου"
+
+msgid "Manage two-factor sign-in"
+msgstr "Διαχείριση σύνδεσης δύο παραγόντων"
+
+msgid "Many registration attempts"
+msgstr "Πολλές προσπάθειες εγγραφής"
+
+msgid "Mark all as read"
+msgstr "Σήμανση όλων ως αναγνωσμένων"
+
+msgid "Mark as read"
+msgstr "Σήμανση ως αναγνωσμένης"
+
+msgid "Missing"
+msgstr "Λείπει"
+
+msgid "Monitoring"
+msgstr "Παρακολούθηση"
+
+msgid "Monthly reports"
+msgstr "Μηνιαίες αναφορές"
+
+msgid "Monthly security reports"
+msgstr "Μηνιαίες αναφορές ασφαλείας"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "Οι περισσότερες επιθέσεις ξεκινούν με δοκιμές κωδικών πρόσβασης. Περισσότερο βοηθούν η σύνδεση δύο παραγόντων και το όριο αποτυχημένων προσπαθειών."
+
+msgid "Move to notifications"
+msgstr "Μετακίνηση στις ειδοποιήσεις"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Μεταφέρει τα κλειδιά της εφαρμογής ταυτοποίησης και τους εφεδρικούς κωδικούς στο Shield (κρυπτογραφημένα). Κανείς δεν χρειάζεται να σαρώσει νέο κωδικό QR. Τα δεδομένα του Two-Factor δεν διαγράφονται· η επανάληψη της εισαγωγής παραλείπει τους χρήστες που υπάρχουν ήδη στο Shield."
+
+msgid "My 2FA"
+msgstr "Το 2FA μου"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD: ο καθαρισμός δεν ολοκληρώθηκε. Τα δεδομένα διατηρήθηκαν για νέα προσπάθεια· ελέγξτε τη βάση δεδομένων και τα δικαιώματα των αρχείων."
+
+msgid "NETSENSAI information and contact"
+msgstr "Πληροφορίες και επικοινωνία NETSENSAI"
+
+msgid "Need attention"
+msgstr "Χρειάζονται προσοχή"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Τα Netsensai Shield Free και PRO είναι και τα δύο σημειωμένα ως ενεργά. Μπορεί να λειτουργεί μόνο μία έκδοση. Επιλύστε αυτή τη σύγκρουση πριν αλλάξετε έκδοση. Δεν έχει αφαιρεθεί καμία ρύθμιση."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Τα Netsensai Shield Free και PRO δεν μπορούν να είναι ενεργά ταυτόχρονα. Απενεργοποιήστε την ενεργή αυτή τη στιγμή έκδοση πριν ενεργοποιήσετε αυτή την έκδοση."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Το Netsensai Shield Free απενεργοποιήθηκε για την επίλυση σύγκρουσης εκδόσεων. Το PRO παραμένει ενεργό. Όλες οι ρυθμίσεις διατηρήθηκαν."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Το Netsensai Shield Free δεν φορτώθηκε, για να αποφευχθεί σύγκρουση εκδόσεων. Επιλύστε τη σύγκρουση στην οθόνη διαχείρισης πρόσθετων."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Το Netsensai Shield PRO απενεργοποιήθηκε για την επίλυση σύγκρουσης εκδόσεων. Το Free παραμένει ενεργό. Όλες οι ρυθμίσεις διατηρήθηκαν."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Το Netsensai Shield δεν μπόρεσε να ξεκινήσει, επειδή η εγκατάστασή του είναι ατελής. Επανεγκαταστήστε αυτή την έκδοση πριν την ενεργοποιήσετε. Δεν έχει αφαιρεθεί καμία ρύθμιση."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Το Netsensai Shield απαιτεί βάση δεδομένων MySQL ή MariaDB. Αυτή η βάση δεν υποστηρίζει τα ονομαστικά κλειδώματα (GET_LOCK) που χρησιμοποιεί το Shield για την προστασία των ρυθμίσεών του, γι' αυτό το πρόσθετο δεν ενεργοποιήθηκε."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Το Netsensai Shield στέλνει αυτό το μήνυμα μετά από κάθε αλλαγή της διεύθυνσης σύνδεσης ή του ονόματος χρήστη."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Το Netsensai-Shield προστατεύει αυτόν τον ιστότοπο"
+
+msgid "New"
+msgstr "Νέο"
+
+msgid "New administrator username"
+msgstr "Νέο όνομα χρήστη διαχειριστή"
+
+msgid "New application password"
+msgstr "Νέος κωδικός εφαρμογής"
+
+msgid "New backup codes"
+msgstr "Νέοι εφεδρικοί κωδικοί"
+
+msgid "New backup codes created"
+msgstr "Δημιουργήθηκαν νέοι εφεδρικοί κωδικοί"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "Δημιουργήθηκαν νέοι εφεδρικοί κωδικοί. Οι προηγούμενοι κωδικοί δεν λειτουργούν πλέον."
+
+msgid "New username for the account %s"
+msgstr "Νέο όνομα χρήστη για τον λογαριασμό %s"
+
+msgid "Next"
+msgstr "Επόμενο"
+
+msgid "No changes in this step."
+msgstr "Δεν υπάρχουν αλλαγές σε αυτό το βήμα."
+
+msgid "No changes to save"
+msgstr "Δεν υπάρχουν αλλαγές για αποθήκευση"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Δεν υπάρχει διαθέσιμο κλειδί κρυπτογράφησης, γι' αυτό δεν μπορεί να ενεργοποιηθεί το 2FA. Δείτε τις ρυθμίσεις 2FA του Shield."
+
+msgid "No events yet."
+msgstr "Δεν υπάρχουν ακόμη συμβάντα."
+
+msgid "No longer developed"
+msgstr "Δεν αναπτύσσεται πλέον"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Δεν υπάρχουν ακόμη ειδοποιήσεις. Εδώ θα εμφανίζονται οι ολοκληρωμένες ενέργειες και τα συμβάντα ασφαλείας."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Δεν υπάρχουν αξιόπιστες συσκευές. Μπορείτε να ορίσετε μια συσκευή ως αξιόπιστη στην οθόνη κωδικού κατά τη σύνδεση."
+
+msgid "No unsaved changes."
+msgstr "Δεν υπάρχουν μη αποθηκευμένες αλλαγές."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Δεν υπάρχει κλειδί προς χρήση. Ορίστε το NETSENSAI_SHIELD_2FA_KEYS στο wp-config.php ή ρυθμίστε μοναδικά salts του WordPress· μέχρι τότε κανείς δεν μπορεί να ενεργοποιήσει το 2FA."
+
+msgid "No users found."
+msgstr "Δεν βρέθηκαν χρήστες."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "Κανείς δεν μπορεί ακόμη να ρυθμίσει 2FA σε αυτόν τον ιστότοπο: δεν υπάρχει κλειδί κρυπτογράφησης προς χρήση. Δείτε τις ρυθμίσεις 2FA."
+
+msgid "Not Found"
+msgstr "Δεν βρέθηκε"
+
+msgid "Not active"
+msgstr "Μη ενεργό"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Δεν είναι ακόμη ενεργό. Το πεδίο εφαρμογής, οι τιμές και οι όροι θα επιβεβαιωθούν πριν από την έναρξη."
+
+msgid "Not available:"
+msgstr "Μη διαθέσιμα:"
+
+msgid "Not checked yet"
+msgstr "Δεν έχει ελεγχθεί ακόμη"
+
+msgid "Not detected"
+msgstr "Δεν εντοπίστηκε"
+
+msgid "Not found."
+msgstr "Δεν βρέθηκε."
+
+msgid "Not included"
+msgstr "Δεν περιλαμβάνεται"
+
+msgid "Not known"
+msgstr "Άγνωστα"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Δεν έχει ενεργοποιηθεί ακόμη τίποτα. Οι ρυθμίσεις προστασίας ανοίγουν μετά την ενεργοποίηση."
+
+msgid "Nothing works"
+msgstr "Δεν λειτουργεί τίποτα"
+
+msgid "Notification history"
+msgstr "Ιστορικό ειδοποιήσεων"
+
+msgid "Notifications"
+msgstr "Ειδοποιήσεις"
+
+msgid "Notifications, unread: %d"
+msgstr "Ειδοποιήσεις, μη αναγνωσμένες: %d"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Off"
+msgstr "Ανενεργό"
+
+msgid "Offers"
+msgstr "Προσφορές"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Τα παλιά και εγκαταλελειμμένα πρόσθετα είναι συνηθισμένος τρόπος εισβολής σε ιστότοπους WordPress. Εδώ βλέπετε ποια χρειάζονται ενημέρωση ή αντικατάσταση."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Τα παλιά πρόσθετα και θέματα είναι συχνός δρόμος για παραβίαση ιστότοπων WordPress."
+
+msgid "On"
+msgstr "Ενεργό"
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Ένα από τα πεδία στην καρτέλα Προστασία έχει λάθος τιμή. Διορθώστε την εκεί και αποθηκεύστε ξανά."
+
+msgid "Open"
+msgstr "Άνοιγμα"
+
+msgid "Open 2FA settings"
+msgstr "Άνοιγμα ρυθμίσεων 2FA"
+
+msgid "Open Cloudflare"
+msgstr "Άνοιγμα του Cloudflare"
+
+msgid "Open Site Health"
+msgstr "Άνοιγμα Υγείας ιστότοπου"
+
+msgid "Open WordPress Site Health"
+msgstr "Ανοίξτε την Υγεία ιστότοπου του WordPress"
+
+msgid "Open help and access"
+msgstr "Άνοιγμα βοήθειας και πρόσβασης"
+
+msgid "Open in Plugins"
+msgstr "Άνοιγμα στα Πρόσθετα"
+
+msgid "Open license settings"
+msgstr "Άνοιγμα ρυθμίσεων άδειας"
+
+msgid "Open plugin control"
+msgstr "Άνοιγμα ελέγχου προσθέτων"
+
+msgid "Open protection settings"
+msgstr "Άνοιγμα ρυθμίσεων προστασίας"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Ανοίξτε την εφαρμογή ταυτοποίησης και προσθέστε έναν λογαριασμό σαρώνοντας αυτόν τον κωδικό QR."
+
+msgid "Open updates"
+msgstr "Άνοιγμα ενημερώσεων"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Ανοίξτε τη διεύθυνση σύνδεσής σας, επιλέξτε ανάκτηση κωδικού πρόσβασης και εισαγάγετε το όνομα χρήστη ή το email σας."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Ενέργειες σχετικά με τη σύνδεση δύο παραγόντων τις τελευταίες 90 ημέρες. Το αρχείο καταγραφής δεν περιέχει κλειδιά, κωδικούς ή κωδικούς πρόσβασης."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "Προαιρετικό PRO και προγραμματισμένο Cloud"
+
+msgid "Outdated version"
+msgstr "Παλιά έκδοση"
+
+msgid "POST required."
+msgstr "Απαιτείται αίτημα POST."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "Το PRO προσθέτει"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "Το PRO έχει προτεραιότητα σε αυτή τη διαμόρφωση. Η επίλυση της σύγκρουσης θα απενεργοποιήσει το Free χωρίς να αφαιρέσει τις ρυθμίσεις του."
+
+msgid "PRO is not active."
+msgstr "Το PRO δεν είναι ενεργό."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "Οι περίοδοι ενημερώσεων και υποστήριξης του PRO, τα όρια ιστότοπων, η διατήρηση δεδομένων της υπηρεσίας, το χρονοδιάγραμμα επισκοπήσεων, το SLA και το πεδίο παρεμβάσεων απαιτούν επιβεβαίωση από τον πάροχο. Τα υπάρχοντα αγορασμένα δικαιώματα διατηρούνται."
+
+msgid "Paid IT interventions"
+msgstr "Επί πληρωμή παρεμβάσεις IT"
+
+msgid "Password change forced by an administrator"
+msgstr "Αλλαγή κωδικού πρόσβασης επιβλήθηκε από διαχειριστή"
+
+msgid "Password guessing"
+msgstr "Δοκιμές κωδικών πρόσβασης"
+
+msgid "Password recovery"
+msgstr "Ανάκτηση κωδικού πρόσβασης"
+
+msgid "Periodic security review"
+msgstr "Περιοδική επισκόπηση ασφαλείας"
+
+msgid "Permission denied."
+msgstr "Δεν έχετε δικαίωμα πρόσβασης."
+
+msgid "Phone changed"
+msgstr "Άλλαξε το τηλέφωνο"
+
+msgid "Plan and license"
+msgstr "Πακέτο και άδεια"
+
+msgid "Plan comparison"
+msgstr "Σύγκριση πακέτων"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Προγραμματισμένη προσφορά. Η διαθεσιμότητα της υπηρεσίας και οι όροι πρέπει να επιβεβαιωθούν πριν από την αγορά."
+
+msgid "Planned service, not active yet"
+msgstr "Προγραμματισμένη υπηρεσία, δεν είναι ακόμη ενεργή"
+
+msgid "Planned — not an active service"
+msgstr "Προγραμματισμένη — δεν είναι ενεργή υπηρεσία"
+
+msgid "Please refresh the page and try again."
+msgstr "Ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+
+msgid "Plugin activation blocked"
+msgstr "Η ενεργοποίηση του πρόσθετου αποκλείστηκε"
+
+msgid "Plugin control"
+msgstr "Έλεγχος προσθέτων"
+
+msgid "Plugin unavailable"
+msgstr "Το πρόσθετο δεν είναι διαθέσιμο"
+
+msgid "Plugins"
+msgstr "Πρόσθετα"
+
+msgid "Plugins need attention"
+msgstr "Τα πρόσθετα χρειάζονται προσοχή"
+
+msgid "Plugins up to date"
+msgstr "Ενημερωμένα πρόσθετα"
+
+msgid "Policy"
+msgstr "Πολιτική"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "Ετοιμάστε και τα δύο κλειδιά και προσθέστε το Turnstile στην πολιτική απορρήτου σας."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Προετοιμάζει τον τομέα για τη λίστα HTTPS που είναι ενσωματωμένη στα προγράμματα περιήγησης."
+
+msgid "Preparing your key…"
+msgstr "Προετοιμασία του κλειδιού σας…"
+
+msgid "Presentation"
+msgstr "Παρουσίαση"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "Διατηρεί την προηγούμενη πολιτική Free με includeSubDomains και preload. Απενεργοποιήστε την μόνο αφού ελέγξετε την κληρονομημένη ρύθμιση HTTPS· τα προγράμματα περιήγησης μπορεί να θυμούνται προηγούμενη πολιτική."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "Αποτρέπει την πιστοποίηση με κωδικούς εφαρμογής του WordPress. Οι ενσωματώσεις που τους χρησιμοποιούν θα χρειαστεί να χρησιμοποιήσουν άλλη υποστηριζόμενη μέθοδο."
+
+msgid "Previous login address"
+msgstr "Προηγούμενη διεύθυνση σύνδεσης"
+
+msgid "Previous username"
+msgstr "Προηγούμενο όνομα χρήστη"
+
+msgid "Price"
+msgstr "Τιμή"
+
+msgid "Print"
+msgstr "Εκτύπωση"
+
+msgid "Priority support"
+msgstr "Υποστήριξη προτεραιότητας"
+
+msgid "Protect Usernames"
+msgstr "Προστασία ονομάτων χρήστη"
+
+msgid "Protect author usernames"
+msgstr "Προστασία ονομάτων συγγραφέων"
+
+msgid "Protect registration from bots"
+msgstr "Προστασία εγγραφής από bots"
+
+msgid "Protect signing in"
+msgstr "Προστατέψτε τη σύνδεση"
+
+msgid "Protection"
+msgstr "Προστασία"
+
+msgid "Protection map"
+msgstr "Χάρτης προστασίας"
+
+msgid "Protection setting changed"
+msgstr "Η ρύθμιση προστασίας άλλαξε"
+
+msgid "Protection settings"
+msgstr "Ρυθμίσεις προστασίας"
+
+msgid "Protection settings saved"
+msgstr "Οι ρυθμίσεις προστασίας αποθηκεύτηκαν"
+
+msgid "Protection turned off"
+msgstr "Η προστασία απενεργοποιήθηκε"
+
+msgid "QR code for the authenticator app"
+msgstr "Κωδικός QR για την εφαρμογή ταυτοποίησης"
+
+msgid "Questions?"
+msgstr "Έχετε ερωτήσεις;"
+
+msgid "REST API filter"
+msgstr "Φίλτρο REST API"
+
+msgid "Rate the plugin"
+msgstr "Αξιολογήστε το πρόσθετο"
+
+msgid "Read"
+msgstr "Αναγνωσμένες"
+
+msgid "Reason"
+msgstr "Αιτιολογία"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Αιτιολογία (προαιρετικά, εμφανίζεται στο ιστορικό)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Αιτιολογία (υποχρεωτική, εμφανίζεται στο ιστορικό)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Αναγνωρίζει συνδέσεις με κωδικό πρόσβασης γνωστό από διαρροές. Μόνο εντοπίζει· τον αποκλεισμό τον κάνει ο κανόνας που θα προσθέσετε."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Συνιστάται αν ο λογαριασμός μπορεί να έχει καταληφθεί: όποιος γνωρίζει τον κωδικό πρόσβασης θα μπορούσε να ρυθμίσει πρώτος το 2FA. Ο τρέχων κωδικός πρόσβασης παύει να λειτουργεί και ο χρήστης λαμβάνει σύνδεσμο επαναφοράς μέσω email."
+
+msgid "Recommended plan"
+msgstr "Προτεινόμενο πακέτο"
+
+msgid "Record attacking addresses"
+msgstr "Καταγραφή διευθύνσεων επίθεσης"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "Η καταγραφή διευθύνσεων επίθεσης, όταν είναι ενεργή, κρατά για 30 ημέρες την πλήρη διεύθυνση IP (το IPv6 ως δίκτυο /64), το είδος του συμβάντος, τον αριθμό των συμβάντων και την ώρα του πρώτου και του τελευταίου, ώστε να αναγνωρίζονται και να σταματούν επιθέσεις σε αυτόν τον ιστότοπο. Τα ονόματα χρηστών και το περιεχόμενο των αιτημάτων δεν διατηρούνται και η λίστα δεν αποστέλλεται πουθενά. Ένας διαχειριστής μπορεί να τη διαγράψει οποτεδήποτε."
+
+msgid "Recover password"
+msgstr "Ανάκτηση κωδικού πρόσβασης"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "Απορρίπτει ανώνυμα αιτήματα προς τη διεπαφή του WordPress, όπως τη συλλογή ονομάτων χρήστη."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Απορρίπτει αιτήματα που ταιριάζουν με γνωστές επιθέσεις σε ιστότοπους."
+
+msgid "Registration"
+msgstr "Εγγραφή"
+
+msgid "Registration and files"
+msgstr "Εγγραφή και αρχεία"
+
+msgid "Registration protection"
+msgstr "Προστασία εγγραφών"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "Η προστασία εγγραφών επιτρέπει πλέον σε κάθε διεύθυνση μόνο μία προσπάθεια για λίγο. Ελέγξτε τις προσπάθειες στα Διαγνωστικά."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "Η προστασία εγγραφών, όταν είναι ενεργή, κρατά για 30 ημέρες ένα σύντομο ιστορικό αποκλεισμένων προσπαθειών εγγραφής: την ώρα, μια αποκρυμμένη διεύθυνση IP και μόνο τον τομέα της διεύθυνσης email. Τα όρια προσπαθειών αποθηκεύονται έως 24 ώρες ως hash με κλειδί (HMAC), ποτέ ως απλές διευθύνσεις. Αν είναι ενεργός ο προαιρετικός έλεγχος Cloudflare Turnstile, η φόρμα εγγραφής φορτώνει ένα σενάριο από την Cloudflare, και το αποτέλεσμα του ελέγχου και η διεύθυνση IP του επισκέπτη στέλνονται στην Cloudflare για επαλήθευση."
+
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+msgid "Remove all trusted devices"
+msgstr "Αφαίρεση όλων των αξιόπιστων συσκευών"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "Αφαιρεί το 2FA και την απαίτησή του για τον χρήστη, και τερματίζει τις συνεδρίες του. Χρησιμοποιήστε το μόνο όταν δικαιολογείται: ο λογαριασμός τότε προστατεύεται μόνο από τον κωδικό πρόσβασής του."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "Η κατάργηση όλων των δεδομένων κατά την απεγκατάσταση παραμένει απενεργοποιημένη."
+
+msgid "Renamed admin account"
+msgstr "Μετονομασία του admin"
+
+msgid "Request limit"
+msgstr "Όριο αιτημάτων"
+
+msgid "Require 2FA"
+msgstr "Απαίτηση 2FA"
+
+msgid "Require 2FA for roles"
+msgstr "Απαίτηση 2FA για ρόλους"
+
+msgid "Require and send invitation"
+msgstr "Απαίτηση και αποστολή πρόσκλησης"
+
+msgid "Require setup at next sign-in"
+msgstr "Απαίτηση ρύθμισης στην επόμενη σύνδεση"
+
+msgid "Required on %1$s by %2$s"
+msgstr "Απαιτείται στις %1$s από %2$s"
+
+msgid "Requirement"
+msgstr "Απαίτηση"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Απαιτεί έγκυρο HTTPS για τον τομέα και για όλους τους υποτομείς. Αυτό ρυθμίζει μόνο την κεφαλίδα· δεν υποβάλλει ούτε επιβεβαιώνει την καταχώριση σε λίστα preload προγραμμάτων περιήγησης."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "Η απαίτηση 2FA για ολόκληρους ρόλους, με περίοδο χάριτος, είναι διαθέσιμη στο Shield PRO. Σε κάθε έκδοση μπορείτε να απαιτήσετε 2FA για έναν μεμονωμένο λογαριασμό στην καρτέλα Χρήστες."
+
+msgid "Reset 2FA"
+msgstr "Επαναφορά 2FA"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Απομένουν αυτή την ώρα λειτουργίες επαναφοράς και απενεργοποίησης: %1$d από %2$d."
+
+msgid "Resume the animation"
+msgstr "Συνέχιση κινούμενης εικόνας"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Διατήρηση παλαιού HSTS του Free"
+
+msgid "Role"
+msgstr "Ρόλος"
+
+msgid "Save 2FA policy"
+msgstr "Αποθήκευση πολιτικής 2FA"
+
+msgid "Save and continue"
+msgstr "Αποθήκευση και συνέχεια"
+
+msgid "Save settings"
+msgstr "Αποθήκευση ρυθμίσεων"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Αποθηκεύστε αυτές τις ρυθμίσεις ως εξουσιοδοτημένος διαχειριστής."
+
+msgid "Save to a file"
+msgstr "Αποθήκευση σε αρχείο"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Αποθηκεύστε τους εφεδρικούς κωδικούς σας: εμφανίζονται μόνο μία φορά."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "Η αποθήκευση της πολιτικής απαιτεί τον τρέχοντα κωδικό πρόσβασής σας και έναν τρέχοντα κωδικό, αν ο λογαριασμός σας χρησιμοποιεί 2FA."
+
+msgid "Saving…"
+msgstr "Αποθήκευση…"
+
+msgid "Scope and price require confirmation"
+msgstr "Το πεδίο εφαρμογής και η τιμή απαιτούν επιβεβαίωση"
+
+msgid "Search users"
+msgstr "Αναζήτηση χρηστών"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "Αναζητήστε «Netsensai Shield» στην αλληλογραφία σας. Το πιο πρόσφατο μήνυμα περιέχει την τρέχουσα διεύθυνση σύνδεσης και το όνομα χρήστη σας."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Τα μυστικά κρυπτογραφούνται με κλειδί που προκύπτει από τα salts του WordPress. Η αλλαγή των salts θα καταστήσει μη χρησιμοποιήσιμη κάθε ρύθμιση εφαρμογής ταυτοποίησης (οι χρήστες θα συνδέονται τότε με εφεδρικούς κωδικούς και θα ρυθμίζουν ξανά το 2FA). Προσθέστε το NETSENSAI_SHIELD_2FA_KEYS στο wp-config.php (wp shield 2fa keygen), και στη συνέχεια εκτελέστε wp shield 2fa rekey."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "Τα μυστικά δεν μπορούν να κρυπτογραφηθούν σε αυτόν τον ιστότοπο. Δείτε τις ρυθμίσεις 2FA."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "Τα μυστικά δεν μπορούν να κρυπτογραφηθούν σε αυτόν τον ιστότοπο: ορίστε το NETSENSAI_SHIELD_2FA_KEYS στο wp-config.php (wp shield 2fa keygen) ή ρυθμίστε μοναδικά salts του WordPress."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Τα μυστικά χρησιμοποιούν κλειδί που προκύπτει από τα salts του WordPress. Προσθέστε ένα αποκλειστικό κλειδί στο wp-config.php (δείτε τις ρυθμίσεις 2FA του Shield)."
+
+msgid "Security"
+msgstr "Ασφάλεια"
+
+msgid "Security Options"
+msgstr "Επιλογές ασφαλείας"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Τα συμβάντα ασφαλείας από τους ιστότοπούς σας αποστέλλονται σε ένα ενιαίο σύστημα παρακολούθησης."
+
+msgid "Security headers"
+msgstr "Κεφαλίδες ασφαλείας"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Οι κεφαλίδες ασφαλείας εμποδίζουν άλλους ιστότοπους να εμφανίζουν τις σελίδες σας σε πλαίσιο (clickjacking), εμποδίζουν τα προγράμματα περιήγησης να μαντεύουν τους τύπους αρχείων και περιορίζουν τα δεδομένα που στέλνονται σε άλλους ιστότοπους. Στις σελίδες HTTPS ενεργοποιούν επίσης ένα βασικό HSTS, μόνο για τον τρέχοντα τομέα. Από μόνες τους δεν αποκλείουν τις επιθέσεις XSS (cross-site scripting)."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Δείτε τις τρέχουσες τιμές στο κατάστημα Netsensai"
+
+msgid "See how it works"
+msgstr "Δείτε πώς λειτουργεί"
+
+msgid "Select recommended"
+msgstr "Επιλογή προτεινόμενων"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Επιλεγμένες ειδοποιήσεις που ελέγχονται από ειδικό"
+
+msgid "Send a code by email"
+msgstr "Αποστολή κωδικού με email"
+
+msgid "Send the invitation again"
+msgstr "Αποστολή ξανά της πρόσκλησης"
+
+msgid "Send to my e-mail"
+msgstr "Αποστολή στο email μου"
+
+msgid "Sending…"
+msgstr "Αποστολή…"
+
+msgid "Separate quote"
+msgstr "Ξεχωριστή προσφορά"
+
+msgid "Server and browser"
+msgstr "Διακομιστής και πρόγραμμα περιήγησης"
+
+msgid "Service connection consent"
+msgstr "Συγκατάθεση σύνδεσης με την υπηρεσία"
+
+msgid "Set rules for the server and the browser"
+msgstr "Ορίστε κανόνες για τον διακομιστή και το πρόγραμμα περιήγησης"
+
+msgid "Set up 2FA"
+msgstr "Ρύθμιση 2FA"
+
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+msgid "Settings and personal data"
+msgstr "Ρυθμίσεις και προσωπικά δεδομένα"
+
+msgid "Settings saved."
+msgstr "Οι ρυθμίσεις αποθηκεύτηκαν."
+
+msgid "Setup could not be saved. Try again."
+msgstr "Η ρύθμιση δεν μπόρεσε να αποθηκευτεί. Δοκιμάστε ξανά."
+
+msgid "Setup could not be started. Try again."
+msgstr "Η ρύθμιση δεν μπόρεσε να ξεκινήσει. Δοκιμάστε ξανά."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "Τώρα απαιτείται ρύθμιση για αυτόν τον λογαριασμό. Ο χρήστης πρέπει να ρυθμίσει το 2FA στην επόμενη σύνδεση."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "Απαιτείται ρύθμιση για αυτόν τον λογαριασμό, αλλά δεν ήταν δυνατή η αποστολή του email πρόσκλησης. Αντιγράψτε τον σύνδεσμο και στείλτε τον μόνοι σας."
+
+msgid "Setup required"
+msgstr "Απαιτείται ρύθμιση"
+
+msgid "Shield 2FA"
+msgstr "2FA Shield"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "Το 2FA του Shield συνεχίζει να λειτουργεί, αλλά δεν ήταν δυνατή η αναβάθμιση του αρχείου καταγραφής ασφαλείας του, οπότε οι ενέργειες των διαχειριστών καταγράφονται χωρίς τον χρήστη που τις εκτέλεσε. Η αναβάθμιση επαναλαμβάνεται κάθε ώρα· ελέγξτε τα δικαιώματα της βάσης δεδομένων."
+
+msgid "Shield 2FA sections"
+msgstr "Ενότητες 2FA Shield"
+
+msgid "Shield 2FA settings"
+msgstr "Ρυθμίσεις 2FA Shield"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Οι πίνακες 2FA του Shield δεν είναι διαθέσιμοι"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Το Shield PRO δεν είναι ενεργό. Οι λογαριασμοί με 2FA συνεχίζουν να συνδέονται με 2FA. Οι απαιτήσεις ρόλων και οι αλλαγές πολιτικής επανέρχονται αφού ενεργοποιήσετε την άδεια."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Το Shield PRO έχει πλέον άδεια σε αυτόν τον ιστότοπο."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Το Shield το στέλνει και μόνο του μετά από κάθε αλλαγή της διεύθυνσης σύνδεσης ή του ονόματος χρήστη σας. Δεν περιέχει ποτέ τον κωδικό πρόσβασης."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Το Shield δημιουργείται από τη NETSENSAI. Στον ιστότοπό μας θα βρείτε πληροφορίες για το πρόσθετο και τα στοιχεία επικοινωνίας μας."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Το Shield λειτουργεί μόνο σε αυτόν τον ιστότοπο. Μια σύνδεση σε άλλον ιστότοπο του δικτύου παρακάμπτει εδώ τον κωδικό 2FA, επειδή η συνεδρία είναι κοινή. Ενεργοποιήστε το Shield για ολόκληρο το δίκτυο."
+
+msgid "Shield sections"
+msgstr "Ενότητες Shield"
+
+msgid "Show less"
+msgstr "Εμφάνιση λιγότερων"
+
+msgid "Show more"
+msgstr "Εμφάνιση περισσότερων"
+
+msgid "Show plugins"
+msgstr "Εμφάνιση προσθέτων"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Δείχνει από πού προέρχονται οι προσπάθειες. Δεν αποκλείει τίποτα."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Συνδεθείτε με το όνομα χρήστη και τον κωδικό πρόσβασής σας. Θα μεταφερθείτε απευθείας στη σελίδα ρύθμισης, όπου εμφανίζεται ο δικός σας κωδικός QR. Σαρώστε τον με μια εφαρμογή ταυτοποίησης, για παράδειγμα Microsoft Authenticator, Google Authenticator ή 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Τα στοιχεία σύνδεσης στάλθηκαν"
+
+msgid "Sign-in details were not sent"
+msgstr "Τα στοιχεία σύνδεσης δεν στάλθηκαν"
+
+msgid "Sign-in without Shield"
+msgstr "Σύνδεση χωρίς Shield"
+
+msgid "Signing in"
+msgstr "Σύνδεση"
+
+msgid "Skip to the map"
+msgstr "Μετάβαση στον χάρτη"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Όποιος αποκτήσει τον έλεγχο ενός λογαριασμού δεν μπορεί να αλλάξει τον κώδικα προσθέτων και θεμάτων από τον πίνακα ελέγχου."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Κάποιος που απέκτησε τον έλεγχο ενός λογαριασμού προσθέτει δικό του κώδικα από τον πίνακα ελέγχου."
+
+msgid "Start with the license"
+msgstr "Ξεκινήστε από την άδεια"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "Η κατάσταση διαβάζεται χωρίς να ανοίγει κανένα κλειδί. Το Shield δεν εμφανίζει ποτέ το κλειδί ή τον κωδικό QR άλλου προσώπου: κάθε χρήστης ρυθμίζει το δικό του."
+
+msgid "Stop fake accounts"
+msgstr "Σταματήστε τους ψεύτικους λογαριασμούς"
+
+msgid "Stop the animation"
+msgstr "Διακοπή κινούμενης εικόνας"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Σταματά τα bot που δημιουργούν μαζικά ψεύτικους λογαριασμούς."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Σταματά τις πλημμύρες κίνησης πριν φτάσουν στον διακομιστή σας. Λειτουργεί όταν η κίνηση περνά από το Cloudflare."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Σταματά τις δοκιμές κωδικών πρόσβασης: μετά από μια σειρά λαθών, η διεύθυνση αποκλείεται για 15 λεπτά."
+
+msgid "Subscriber"
+msgstr "Συνδρομητής"
+
+msgid "Success"
+msgstr "Επιτυχία"
+
+msgid "Supported PHP"
+msgstr "Υποστηριζόμενη PHP"
+
+msgid "Switch to the new phone"
+msgstr "Μετάβαση στο νέο τηλέφωνο"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Λέει στο πρόγραμμα περιήγησης τι να απορρίπτει, π.χ. την εμφάνιση του ιστότοπού σας μέσα σε ξένη σελίδα."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "Η υπηρεσία DNS δεν έδωσε σαφή απάντηση. Δοκιμάστε ξανά αργότερα."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "Η καρτέλα Διαγνωστικά δείχνει τις διευθύνσεις και τον αριθμό των προσπαθειών. Η επιλογή καταγράφει, δεν αποκλείει."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "Ο κωδικός QR δημιουργείται στο πρόγραμμα περιήγησής σας. Το κλειδί δεν αποστέλλεται σε καμία εξωτερική υπηρεσία."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "Το πρόσθετο Two-Factor είναι ενεργό και εξακολουθεί να διαχειρίζεται τη σύνδεση. Ένας διαχειριστής μπορεί να εισαγάγει τις ρυθμίσεις του στο Shield και στη συνέχεια να το απενεργοποιήσει."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "Το πρόσθετο Two-Factor είναι ενεργό και εξακολουθεί να διαχειρίζεται τη σύνδεση. Εισαγάγετε τα δεδομένα του στις ρυθμίσεις 2FA του Shield και στη συνέχεια απενεργοποιήστε το."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "Το πρόσθετο Two-Factor είναι ενεργό, επομένως το Shield δεν ζητά κωδικό από κανέναν. %d λογαριασμός με 2FA στο Shield συνδέεται τώρα μόνο με τον κωδικό πρόσβασής του, εκτός αν έχει ρυθμιστεί και στο Two-Factor. Απενεργοποιήστε ένα από τα δύο πρόσθετα."
+msgstr[1] "Το πρόσθετο Two-Factor είναι ενεργό, επομένως το Shield δεν ζητά κωδικό από κανέναν. %d λογαριασμοί με 2FA στο Shield συνδέονται τώρα μόνο με τον κωδικό πρόσβασής τους, εκτός αν έχουν ρυθμιστεί και στο Two-Factor. Απενεργοποιήστε ένα από τα δύο πρόσθετα."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "Ο κωδικός πρόσβασης του λογαριασμού από μόνος του δεν λειτουργεί ποτέ μέσω XML-RPC ή REST για χρήστες με 2FA."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Δεν ήταν δυνατή η επαλήθευση του λογαριασμού διαχειριστή. Δεν άλλαξε κανένας λογαριασμός."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "Το ανώνυμο αίτημα απορρίπτεται. Οι συνδεδεμένοι χρήστες εργάζονται όπως πριν."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "Το πρόγραμμα περιήγησης αλλάζει το http σε HTTPS και απορρίπτει τα παρωχημένα αντικείμενα και την αλλαγμένη διεύθυνση."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "Το πρόγραμμα περιήγησης συνδέεται μόνο μέσω HTTPS, και στους υποτομείς."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "Το πρόγραμμα περιήγησης δεν εμφανίζει τον ιστότοπό σας μέσα σε ξένη σελίδα."
+
+msgid "The check is finished."
+msgstr "Ο έλεγχος ολοκληρώθηκε."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "Ο έλεγχος στέλνει μόνο το όνομα του domain σας στη δημόσια υπηρεσία DNS της Cloudflare."
+
+msgid "The code could not be prepared. Try again."
+msgstr "Ο κωδικός δεν μπόρεσε να προετοιμαστεί. Δοκιμάστε ξανά."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "Ο κωδικός δεν ταιριάζει. Ελέγξτε την ώρα στο τηλέφωνό σας και εισαγάγετε τον τρέχοντα κωδικό."
+
+msgid "The current password is not correct."
+msgstr "Ο τρέχων κωδικός πρόσβασης είναι λανθασμένος."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "Το προσαρμοσμένο URL σύνδεσης απαιτεί φιλικούς μόνιμους συνδέσμους. Μέχρι να ρυθμιστούν, η τυπική σύνδεση του WordPress παραμένει διαθέσιμη."
+
+msgid "The daily check is off."
+msgstr "Ο καθημερινός έλεγχος είναι ανενεργός."
+
+msgid "The daily check is on."
+msgstr "Ο καθημερινός έλεγχος είναι ενεργός."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "Η βάση δεδομένων αυτού του ιστότοπου δεν επιτρέπει ασφαλή αλλαγή του ονόματος χρήστη. Δεν άλλαξε κανένας λογαριασμός."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "Το προεπιλεγμένο όνομα χρήστη «admin» αποτελεί κύριο στόχο για επιτιθέμενους. Η αλλαγή του καθιστά πολύ δυσκολότερη την εκμετάλλευση των κοινών στοιχείων σύνδεσης από τους επιτιθέμενους. Η διατήρηση του προεπιλεγμένου ονόματος admin αυξάνει την ευπάθεια σε επιθέσεις brute force."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "Η συσκευή αφαιρέθηκε. Θα χρειάζεται κωδικό στην επόμενη σύνδεση."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "Η διεύθυνση email του λογαριασμού σας άλλαξε, οπότε οι κωδικοί σύνδεσης δεν στέλνονται πλέον με email. Χρησιμοποιήστε την εφαρμογή ταυτοποίησης ή έναν εφεδρικό κωδικό.\n\nΑν δεν κάνατε εσείς αυτή την αλλαγή, επικοινωνήστε αμέσως με τον διαχειριστή του ιστότοπου."
+
+msgid "The e-mail address was not changed."
+msgstr "Η διεύθυνση email δεν άλλαξε."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "Ο επεξεργαστής στον πίνακα ελέγχου είναι ανενεργός, οπότε ο κώδικας δεν αλλάζει από εκεί."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "Δεν ήταν δυνατή η αποστολή του email. Χρησιμοποιήστε την εφαρμογή ταυτοποίησης ή έναν εφεδρικό κωδικό."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "Η υπάρχουσα προστασία συνεχίζει να λειτουργεί. Οι αλλαγές θα είναι δυνατές μετά την ενεργοποίηση."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "Η διεπαφή είναι κλειστή, οπότε οι προσπάθειες καταλήγουν σε άρνηση."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "Η άδεια ανοίγει τις ρυθμίσεις PRO και τις ενημερώσεις. Θα βρείτε το κλειδί στο μήνυμα που στάλθηκε μετά την αγορά."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "Ο διακομιστής email απέρριψε το μήνυμα. Ελέγξτε ότι η διεύθυνση αποστολέα στις ρυθμίσεις email του ιστότοπου ανήκει στο γραμματοκιβώτιό σας."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "Ο διακομιστής email απέρριψε τη σύνδεση. Ελέγξτε το όνομα χρήστη και τον κωδικό πρόσβασης στις ρυθμίσεις email του ιστότοπου."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "Ο χάρτης δείχνει ρυθμίσεις, όχι το αποτέλεσμα κάποιας δοκιμής. Τα κινούμενα σημεία είναι παραδείγματα, όχι η δική σας κίνηση."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "Το μήνυμα θα σταλεί στο %s, τη διεύθυνση του λογαριασμού σας."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "Το μήνυμα είναι καθ’ οδόν προς το %s. Αν δεν φτάσει σε λίγα λεπτά, ελέγξτε τον φάκελο ανεπιθύμητων."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "Το όνομα admin υπάρχει, οπότε μένει να βρεθεί μόνο ο κωδικός πρόσβασης."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "Το νέο τηλέφωνο είναι ενεργό και το παλιό δεν λειτουργεί πλέον. Οι αξιόπιστες συσκευές και οι άλλες συνεδρίες σας τερματίστηκαν. Αποθηκεύστε τώρα τους νέους εφεδρικούς κωδικούς σας — εμφανίζονται μόνο μία φορά."
+
+msgid "The new rules for user roles now apply."
+msgstr "Οι νέοι κανόνες για τους ρόλους χρηστών ισχύουν πλέον."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "Η παλιά διεύθυνση απαντά 404 και εσείς χρησιμοποιείτε τη δική σας. Η επιλογή κρύβει τη σελίδα, δεν περιορίζει τις δοκιμές κωδικών πρόσβασης."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "Η λειτουργία δεν μπόρεσε να επιβεβαιωθεί. Ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Ο κωδικός πρόσβασης αυτού του λογαριασμού άλλαξε σε τυχαίο και ο χρήστης έλαβε σύνδεσμο επαναφοράς μέσω email."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Ο κωδικός πρόσβασης αυτού του λογαριασμού άλλαξε σε τυχαίο, αλλά δεν ήταν δυνατή η αποστολή του συνδέσμου επαναφοράς. Χρησιμοποιήστε το «Αποστολή επαναφοράς κωδικού» στην οθόνη Χρήστες."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "Η αλλαγή τηλεφώνου ακυρώθηκε. Η τρέχουσα εφαρμογή σας συνεχίζει να λειτουργεί."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "Η προτίμηση δεν μπόρεσε να αποθηκευτεί. Δοκιμάστε ξανά."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "Η προηγούμενη εφαρμογή και οι εφεδρικοί κωδικοί δεν λειτουργούν πλέον."
+
+msgid "The previous backup codes no longer work."
+msgstr "Οι προηγούμενοι εφεδρικοί κωδικοί δεν λειτουργούν πλέον."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "Το αίτημα απέτυχε. Ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "Το δεύτερο βήμα σύνδεσης δεν μπόρεσε να ξεκινήσει. Δοκιμάστε ξανά."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "Ο διακομιστής αρνείται να δείξει τη λίστα. Ένα αρχείο με γνωστή ακριβή διεύθυνση μπορεί ακόμη να ανοίξει."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Η φόρμα σύνδεσης έληξε. Συνδεθείτε ξανά."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "Ο ιστότοπος δεν μπορεί να συνδεθεί με τον διακομιστή email. Ελέγξτε τη διεύθυνση, τη θύρα και την κρυπτογράφηση στις ρυθμίσεις email του ιστότοπου."
+
+msgid "The username could not be changed. Please retry."
+msgstr "Το όνομα χρήστη δεν μπόρεσε να αλλάξει. Δοκιμάστε ξανά."
+
+msgid "The very first visit may still start with http."
+msgstr "Η πρώτη κιόλας επίσκεψη μπορεί ακόμη να ξεκινήσει με http."
+
+msgid "The way around is closed too."
+msgstr "Έκλεισε και αυτός ο πλάγιος δρόμος."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Οι συνεδρίες και οι αξιόπιστες συσκευές τους θα τερματιστούν και το κλειδί εφαρμογής τους θα αφαιρεθεί. Θα πρέπει να ρυθμίσουν ξανά το 2FA στην επόμενη σύνδεση."
+
+msgid "There has been no full check yet."
+msgstr "Δεν έχει γίνει ακόμη πλήρης έλεγχος."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "Δεν υπάρχει λογαριασμός με το όνομα admin. Ο επιτιθέμενος πρέπει να μαντέψει και το όνομα."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "Αυτές οι επιλογές δεν αλλάζουν την εμφάνιση του ιστότοπου, αλλά κάποιες χρειάζονται έλεγχο μετά την αποθήκευση."
+
+msgid "This account already has 2FA."
+msgstr "Αυτός ο λογαριασμός έχει ήδη 2FA."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Αυτός ο λογαριασμός δεν έχει 2FA ούτε απαίτηση που να απενεργοποιηθεί."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Αυτός ο λογαριασμός δεν έχει ενεργό 2FA για επαναφορά."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Αυτός ο λογαριασμός χρησιμοποιεί σύνδεση δύο παραγόντων. Συνδεθείτε μέσω της σελίδας σύνδεσης ή χρησιμοποιήστε κωδικό εφαρμογής για ενσωματώσεις."
+
+msgid "This device is no longer on the list."
+msgstr "Αυτή η συσκευή δεν βρίσκεται πλέον στη λίστα."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Αυτό το μήνυμα δεν περιέχει κλειδί, κωδικό ή κωδικό QR. Κανείς, ούτε οι διαχειριστές, δεν μπορεί να δει το κλειδί σας."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Αυτό το μήνυμα δημιουργήθηκε από το Netsensai Shield κατόπιν αιτήματος του διαχειριστή του ιστότοπου."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Αυτή η σελίδα δεν εκτελεί εξωτερικό έλεγχο ασφαλείας. Η αποτελεσματικότητα των κεφαλίδων, οι κανόνες Apache και η συμμετοχή στη λίστα preload δεν επαληθεύονται εδώ."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Αυτή η σελίδα προστατεύεται από το NETSENSAI Shield."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Αυτό το βήμα σύνδεσης έχει λήξει. Συνδεθείτε ξανά."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Αυτή η σύνδεση έχει ήδη ολοκληρωθεί ή έχει λήξει. Συνδεθείτε ξανά."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Αυτός ο ιστότοπος δεν έχει ρύθμιση email που να λειτουργεί. Στο μενού Πρόσθετα > Προσθήκη αναζητήστε «SMTP», εγκαταστήστε ένα τέτοιο πρόσθετο και εισαγάγετε τα στοιχεία του γραμματοκιβωτίου σας."
+
+msgid "This site no longer uses the license."
+msgstr "Αυτός ο ιστότοπος δεν χρησιμοποιεί πλέον την άδεια."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Αυτό το βήμα ανοίγει μετά την ενεργοποίηση της άδειας. Η προστασία που ήδη λειτουργεί παραμένει ενεργή."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Αυτό το όνομα χρήστη χρησιμοποιείται ήδη. Δεν άλλαξε κανένας λογαριασμός."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "Ο ρόλος αυτού του χρήστη απαιτεί 2FA, οπότε η ρύθμιση θα ζητηθεί ξανά μετά την περίοδο χάριτος."
+
+msgid "Threat notifications"
+msgstr "Ειδοποιήσεις απειλών"
+
+msgid "To replace: %d"
+msgstr "Αντικατάσταση: %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "Πάρα πολλές προσπάθειες για αυτή τη σύνδεση. Συνδεθείτε ξανά."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "Πάρα πολλές αλλαγές αυτού του είδους την τελευταία ώρα. Δοκιμάστε ξανά αργότερα."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "Ελέγχονται πάρα πολλοί κωδικοί ταυτόχρονα. Περιμένετε λίγο και δοκιμάστε ξανά."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "Στάλθηκαν πάρα πολλοί κωδικοί. Περιμένετε λίγα λεπτά ή χρησιμοποιήστε άλλη μέθοδο."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "Πάρα πολλοί αποτυχημένοι κωδικοί (%1$d). Η σύνδεση είναι κλειδωμένη. Δοκιμάστε ξανά σε %2$s."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "Πάρα πολλές αποτυχημένες προσπάθειες σύνδεσης. Περιμένετε 15 λεπτά και δοκιμάστε ξανά."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "Πάρα πολλές λανθασμένες προσπάθειες. Περιμένετε λίγα λεπτά και δοκιμάστε ξανά."
+
+msgid "Traffic through Cloudflare"
+msgstr "Κίνηση μέσω Cloudflare"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Θεωρήστε αυτή τη συσκευή αξιόπιστη για %d ημέρα"
+msgstr[1] "Θεωρήστε αυτή τη συσκευή αξιόπιστη για %d ημέρες"
+
+msgid "Trust this device for 30 days"
+msgstr "Θεωρήστε αυτή τη συσκευή αξιόπιστη για 30 ημέρες"
+
+msgid "Trusted devices"
+msgstr "Αξιόπιστες συσκευές"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Αξιόπιστες συσκευές (ημέρες, 0 = ανενεργό)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Οι αξιόπιστες συσκευές απαιτούν HTTPS, γι' αυτό προς το παρόν είναι ανενεργές σε αυτόν τον ιστότοπο."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "Οι αξιόπιστες συσκευές αυτού του λογαριασμού αφαιρέθηκαν. Θα χρειάζεται κωδικός στην επόμενη σύνδεσή του."
+
+msgid "Trusted devices removed"
+msgstr "Οι αξιόπιστες συσκευές αφαιρέθηκαν"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Αξιόπιστες συσκευές αφαιρέθηκαν από διαχειριστή"
+
+msgid "Trusted devices were forgotten."
+msgstr "Οι αξιόπιστες συσκευές ξεχάστηκαν."
+
+msgid "Trusted since"
+msgstr "Αξιόπιστη από"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel ή Authenticated Origin Pulls. Κανείς δεν παρακάμπτει το Cloudflare με απευθείας σύνδεση στον διακομιστή."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Ενεργοποιήστε το στο Cloudflare, στην ενότητα DNS, και μετά προσθέστε την εγγραφή DS στην εταιρεία από την οποία αγοράσατε το domain."
+
+msgid "Turn off 2FA"
+msgstr "Απενεργοποίηση 2FA"
+
+msgid "Turn off email codes"
+msgstr "Απενεργοποίηση κωδικών email"
+
+msgid "Turn off two-factor sign-in"
+msgstr "Απενεργοποίηση σύνδεσης δύο παραγόντων"
+
+msgid "Turn on email codes"
+msgstr "Ενεργοποίηση κωδικών email"
+
+msgid "Turn on two-factor sign-in"
+msgstr "Ενεργοποίηση σύνδεσης δύο παραγόντων"
+
+msgid "Turned off"
+msgstr "Ανενεργά"
+
+msgid "Turned off by the user"
+msgstr "Απενεργοποιήθηκε από τον χρήστη"
+
+msgid "Turned off: %s."
+msgstr "Απενεργοποιήθηκε: %s."
+
+msgid "Turned on"
+msgstr "Ενεργοποιήθηκε"
+
+msgid "Turned on: %s."
+msgstr "Ενεργοποιήθηκε: %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "Για την απενεργοποίηση χρειάζεται ο κωδικός πρόσβασής σας. Κάντε την από την καρτέλα Προστασία."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Το Turnstile ελέγχει ποιος στέλνει τη φόρμα. Τα bot μένουν έξω, ο άνθρωπος περνά."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Το Turnstile είναι ένα δωρεάν εργαλείο του Cloudflare που ελέγχει αν μια φόρμα τη στέλνει άνθρωπος ή bot."
+
+msgid "Turnstile secret key"
+msgstr "Μυστικό κλειδί Turnstile"
+
+msgid "Turnstile site key"
+msgstr "Κλειδί ιστότοπου Turnstile"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "Απαιτείται ρύθμιση σύνδεσης δύο παραγόντων για αυτόν τον λογαριασμό, αλλά δεν μπορεί να ξεκινήσει: ο ιστότοπος δεν έχει κλειδί κρυπτογράφησης προς χρήση. Ένας διαχειριστής πρέπει να ορίσει το NETSENSAI_SHIELD_2FA_KEYS στο wp-config.php."
+
+msgid "Two-factor setup is required for this account."
+msgstr "Απαιτείται ρύθμιση σύνδεσης δύο παραγόντων για αυτόν τον λογαριασμό."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "Απαιτείται ρύθμιση σύνδεσης δύο παραγόντων για αυτόν τον λογαριασμό. Συνδεθείτε μέσω της σελίδας σύνδεσης για να τη ρυθμίσετε."
+
+msgid "Two-factor sign-in"
+msgstr "Σύνδεση δύο παραγόντων"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "Σύνδεση δύο παραγόντων (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "Σύνδεση δύο παραγόντων (2FA): πίνακας χρηστών, προσκλήσεις, αξιόπιστες συσκευές"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "Σύνδεση δύο παραγόντων (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "Η σύνδεση δύο παραγόντων ζητά έναν κωδικό από το τηλέφωνό σας μετά τον κωδικό πρόσβασης. Λειτουργεί με τα Google Authenticator, Microsoft Authenticator, Authy, 1Password και άλλες εφαρμογές TOTP."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "Η σύνδεση δύο παραγόντων ζητά έναν κωδικό από το τηλέφωνό σας μετά τον κωδικό πρόσβασης. Λειτουργεί με τα Microsoft Authenticator, Google Authenticator, 2FAS και άλλες εφαρμογές TOTP."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "Η σύνδεση δύο παραγόντων είναι ήδη ενεργή για αυτόν τον λογαριασμό."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "Η σύνδεση δύο παραγόντων είναι ανενεργή για τον λογαριασμό σας."
+
+msgid "Two-factor sign-in is on."
+msgstr "Η σύνδεση δύο παραγόντων είναι ενεργή."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "Η σύνδεση δύο παραγόντων είναι ενεργή. Αποθηκεύστε τώρα τους εφεδρικούς κωδικούς σας — εμφανίζονται μόνο μία φορά."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "Η σύνδεση δύο παραγόντων απαιτείται για τον λογαριασμό σας. Χρησιμοποιήστε το «Αλλαγή τηλεφώνου» ή ζητήστε από διαχειριστή να την επαναφέρει."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "Οι ρυθμίσεις σύνδεσης δύο παραγόντων διατηρήθηκαν, ώστε ο λογαριασμός να παραμένει προστατευμένος. Ο χρήστης ή ένας διαχειριστής μπορεί να τις απενεργοποιήσει."
+
+msgid "Two-factor sign-in turned off"
+msgstr "Η σύνδεση δύο παραγόντων απενεργοποιήθηκε"
+
+msgid "Two-factor sign-in turned on"
+msgstr "Η σύνδεση δύο παραγόντων ενεργοποιήθηκε"
+
+msgid "Two-factor sign-in was reset"
+msgstr "Η σύνδεση δύο παραγόντων επαναφέρθηκε"
+
+msgid "Two-step sign-in"
+msgstr "Σύνδεση δύο παραγόντων"
+
+msgid "Unknown device"
+msgstr "Άγνωστη συσκευή"
+
+msgid "Unknown language choice."
+msgstr "Άγνωστη επιλογή γλώσσας."
+
+msgid "Unknown update source"
+msgstr "Άγνωστη πηγή ενημερώσεων"
+
+msgid "Unread: %d"
+msgstr "Μη αναγνωσμένες: %d"
+
+msgid "Up to date."
+msgstr "Ενημερωμένο."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "Ενημερωμένο. Ημερομηνία τελευταίας έκδοσης: %s."
+
+msgid "Update available"
+msgstr "Νέα ενημέρωση"
+
+msgid "Update waiting"
+msgstr "Αναμένει ενημέρωση"
+
+msgid "Updates"
+msgstr "Ενημερώσεις"
+
+msgid "Updates close known holes."
+msgstr "Οι ενημερώσεις κλείνουν γνωστά κενά ασφαλείας."
+
+msgid "Updates from its author"
+msgstr "Ενημερώσεις από δημιουργό"
+
+msgid "Updates waiting: %d"
+msgstr "Ενημερώσεις: %d"
+
+msgid "Usage rights"
+msgstr "Δικαιώματα χρήσης"
+
+msgid "Use a backup code"
+msgstr "Χρήση εφεδρικού κωδικού"
+
+msgid "Use a code sent by email"
+msgstr "Χρήση κωδικού που στάλθηκε με email"
+
+msgid "Use the authenticator app"
+msgstr "Χρήση της εφαρμογής ταυτοποίησης"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Χρησιμοποιήστε τα παρακάτω στοιχεία στην επόμενη σύνδεσή σας. Τα προηγούμενα δεν λειτουργούν πλέον."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Χρήσιμο όταν οι πελάτες μπορούν να δημιουργούν λογαριασμό στον ιστότοπο ή στο κατάστημα. Αλλιώς, παραλείψτε αυτό το βήμα."
+
+msgid "User"
+msgstr "Χρήστης"
+
+msgid "Username"
+msgstr "Όνομα χρήστη"
+
+msgid "Users"
+msgstr "Χρήστες"
+
+msgid "Verify"
+msgstr "Επαλήθευση"
+
+msgid "Version %s is available."
+msgstr "Η έκδοση %s είναι διαθέσιμη."
+
+msgid "View plans"
+msgstr "Προβολή πακέτων"
+
+msgid "Visible"
+msgstr "Ορατά"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Οι επισκέπτες δεν μπορούν να περιηγηθούν στους φακέλους του διακομιστή σας."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Οι επισκέπτες συνδέονται στο Cloudflare και μόνο το Cloudflare συνδέεται στον διακομιστή σας."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Οι επισκέπτες δεν βλέπουν τα τεχνικά μηνύματα του διακομιστή."
+
+msgid "WAF firewall"
+msgstr "Τείχος προστασίας WAF"
+
+msgid "Warning"
+msgstr "Προειδοποίηση"
+
+msgid "Warning:"
+msgstr "Προειδοποίηση:"
+
+msgid "Wazuh monitoring"
+msgstr "Παρακολούθηση Wazuh"
+
+msgid "Website"
+msgstr "Ιστότοπος"
+
+msgid "Website address"
+msgstr "Διεύθυνση ιστότοπου"
+
+msgid "What does PRO add?"
+msgstr "Τι προσθέτει το PRO;"
+
+msgid "When"
+msgstr "Πότε"
+
+msgid "When bots still fill in the registration form."
+msgstr "Όταν τα bot συνεχίζουν να συμπληρώνουν τη φόρμα εγγραφής."
+
+msgid "When older content still uses http addresses."
+msgstr "Όταν παλαιότερο περιεχόμενο χρησιμοποιεί ακόμη διευθύνσεις http."
+
+msgid "When several people work on the site."
+msgstr "Όταν εργάζονται πολλά άτομα στον ιστότοπο."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "Όταν ο τομέας είναι στη λίστα των προγραμμάτων περιήγησης, κρυπτογραφείται ακόμη και η πρώτη επίσκεψη. Η επιλογή προετοιμάζει τον τομέα· την υποβολή την κάνετε εσείς."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "Όταν έχετε και υποτομείς, για παράδειγμα ένα κατάστημα."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "Όταν διαγράφετε το πρόσθετο, οι ρυθμίσεις του παραμένουν στο WordPress. Μετά από νέα εγκατάσταση όλα λειτουργούν όπως πριν."
+
+msgid "When you want to know where the attempts come from."
+msgstr "Όταν θέλετε να ξέρετε από πού προέρχονται οι προσπάθειες."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "Όταν θέλετε να δείτε αν οι επιθέσεις αυξάνονται."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Αν αυτή η έκδοση PHP λαμβάνει ακόμη διορθώσεις ασφαλείας. Την έκδοση μπορεί να την αλλάξει ο πάροχος φιλοξενίας σας."
+
+msgid "Will be saved:"
+msgstr "Θα αποθηκευτούν:"
+
+msgid "With this option"
+msgstr "Με αυτή την επιλογή"
+
+msgid "Withdrawn"
+msgstr "Αποσύρθηκε"
+
+msgid "Without this option"
+msgstr "Χωρίς αυτή την επιλογή"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "Το WordPress δεν μπόρεσε να στείλει το μήνυμα. Αποθηκεύστε τα στοιχεία σε αρχείο."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "Το WordPress έχει διεπαφές που πολλοί ιστότοποι δεν χρειάζονται. Αφήστε ενεργό μόνο ό,τι χρησιμοποιείτε."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "Το WordPress δεν έχει αναζητήσει ακόμη ενημερώσεις."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "Τελευταία αναζήτηση ενημερώσεων από το WordPress: %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "Το WordPress θα έπρεπε να αναζητά ενημερώσεις δύο φορές την ημέρα, αλλά δεν το έχει κάνει για περισσότερες από 3 ημέρες. Ίσως δεν λειτουργούν οι προγραμματισμένες εργασίες του."
+
+msgid "WordPress up to date"
+msgstr "Ενημερωμένο WordPress"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "Το WordPress.org έκλεισε αυτό το πρόσθετο λόγω προβλήματος ασφαλείας."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "Το WordPress.org έκλεισε αυτό το πρόσθετο (%s) λόγω προβλήματος ασφαλείας."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "Το WordPress.org έκλεισε αυτό το πρόσθετο (%s)."
+
+msgid "WordPress.org closed this plugin."
+msgstr "Το WordPress.org έκλεισε αυτό το πρόσθετο."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "Το WordPress.org δεν απάντησε σε όλα τα ερωτήματα. Τα προηγούμενα αποτελέσματα παραμένουν. Δοκιμάστε ξανά αργότερα."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "Το WordPress.org έχει διαφορετικό πρόσθετο με το ίδιο όνομα φακέλου: %s. Μια ενημέρωση θα αντικαθιστούσε το δικό σας με εκείνο. Μετονομάστε τον φάκελο του προσθέτου σας ή ρωτήστε τον δημιουργό του."
+
+msgid "Works with Cloudflare"
+msgstr "Λειτουργεί με Cloudflare"
+
+msgid "Worth turning on"
+msgstr "Αξίζει να το έχετε"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Σημειώστε τη νέα διεύθυνση πριν φύγετε από τον πίνακα ελέγχου. Η παλιά θα πάψει να λειτουργεί."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Γράφει έναν κανόνα Apache όπου υποστηρίζεται. Ο διακομιστής πρέπει να επιτρέπει τις αντικαταστάσεις .htaccess· ελέγξτε την απάντηση ξεχωριστά."
+
+msgid "XML-RPC blocked"
+msgstr "Αποκλεισμός XML-RPC"
+
+msgid "You already have in Free"
+msgstr "Τα έχετε ήδη στο Free"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "Δεν επιτρέπεται να διαχειρίζεστε τη σύνδεση δύο παραγόντων για αυτόν τον χρήστη."
+
+msgid "You are not allowed to perform this action."
+msgstr "Δεν επιτρέπεται να εκτελέσετε αυτή την ενέργεια."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Ανοίξατε αυτή τη σελίδα μέσω του Access. Ελέγξτε ξεχωριστά αν καλύπτει και το wp-login.php."
+
+msgid "You cannot sign in?"
+msgstr "Δεν μπορείτε να συνδεθείτε;"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "Επιλέγετε τους ρόλους που πρέπει να χρησιμοποιούν 2FA και δίνετε χρόνο για τη ρύθμιση."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "Δεν έχετε το τηλέφωνο με τους κωδικούς σύνδεσης"
+
+msgid "You do not remember the login address"
+msgstr "Δεν θυμάστε τη διεύθυνση σύνδεσης"
+
+msgid "You do not remember the password"
+msgstr "Δεν θυμάστε τον κωδικό πρόσβασης"
+
+msgid "You have signed in. You can continue your work."
+msgstr "Συνδεθήκατε. Μπορείτε να συνεχίσετε την εργασία σας."
+
+msgid "You have unsaved changes."
+msgstr "Έχετε μη αποθηκευμένες αλλαγές."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "Έχετε μη αποθηκευμένες αλλαγές. Να αλλάξει η γλώσσα και να απορριφθούν;"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "Μαθαίνετε για μια απειλή χωρίς να ανοίξετε τον πίνακα."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Πρέπει να έχετε συνδεθεί για να αποκτήσετε πρόσβαση σε αυτό το τελικό σημείο."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "Χρειάζεστε έναν δωρεάν λογαριασμό Cloudflare και δύο κλειδιά. Ο ιστότοπός σας δεν είναι ανάγκη να περνά από το Cloudflare. Το Turnstile στέλνει δεδομένα επισκεπτών στο Cloudflare, γι’ αυτό προσθέστε το στην πολιτική απορρήτου σας."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "Βλέπετε ότι κάποιος προσπαθεί, αλλά όχι από πού."
+
+msgid "Your access details"
+msgstr "Τα στοιχεία πρόσβασής σας"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Ο λογαριασμός σας δεν έχει έγκυρη διεύθυνση email. Προσθέστε την στο προφίλ σας στο WordPress."
+
+msgid "Your account is now protected by its password only."
+msgstr "Ο λογαριασμός σας προστατεύεται πλέον μόνο από τον κωδικό πρόσβασής σας."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Ο λογαριασμός σας απαιτεί πλέον κωδικό σε κάθε σύνδεση."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Ο λογαριασμός σας κλειδώθηκε για 5 λεπτά. Αν δεν ήσασταν εσείς, αλλάξτε τον κωδικό πρόσβασής σας."
+
+msgid "Your backup codes"
+msgstr "Οι εφεδρικοί κωδικοί σας"
+
+msgid "Your current plan"
+msgstr "Το τρέχον πακέτο σας"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Τα νέα στοιχεία σύνδεσης είναι καθ’ οδόν προς τη διεύθυνση email σας."
+
+msgid "Your other sessions were ended."
+msgstr "Οι άλλες συνεδρίες σας τερματίστηκαν."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "Ο δικός σας λογαριασμός δεν έχει σύνδεση δύο παραγόντων, οπότε μόνο ο κωδικός πρόσβασής σας προστατεύει αυτές τις ενέργειες. Ενεργοποιήστε το 2FA για τον λογαριασμό σας."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Ο κωδικός πρόσβασής σας άλλαξε, οπότε κάθε συσκευή χρειάζεται ξανά κωδικό."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Ο κωδικός πρόσβασής σας δεν συμπεριλήφθηκε σε αυτό το email. Το Netsensai Shield δεν στέλνει ποτέ κωδικούς πρόσβασης, διακριτικά ή δεδομένα συνεδρίας."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Ο ρόλος σας απαιτεί σύνδεση δύο παραγόντων. Ρυθμίστε την μέσα σε %d ημέρα."
+msgstr[1] "Ο ρόλος σας απαιτεί σύνδεση δύο παραγόντων. Ρυθμίστε την μέσα σε %d ημέρες."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Ο κωδικός σύνδεσής σας είναι: %1$s\n\nΙσχύει για %2$d λεπτά και μπορεί να χρησιμοποιηθεί μία φορά. Αν δεν επιχειρήσατε να συνδεθείτε, αλλάξτε τον κωδικό πρόσβασής σας."
+
+msgid "Your sign-in details"
+msgstr "Τα στοιχεία σύνδεσής σας"
+
+msgid "Your sign-in details have changed"
+msgstr "Τα στοιχεία σύνδεσής σας άλλαξαν"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Τα στοιχεία σύνδεσής σας άλλαξαν, αλλά το WordPress δεν μπόρεσε να στείλει το μήνυμα. Αποθηκεύστε τα σε αρχείο από την καρτέλα Βοήθεια."
+
+msgid "Your site"
+msgstr "Ο ιστότοπός σας"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Εμφάνιση του ιστότοπού σας μέσα σε ξένη σελίδα"
+
+msgid "Your store"
+msgstr "Το κατάστημά σας"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] Ρυθμίστε τη σύνδεση δύο παραγόντων"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Κωδικός σύνδεσης"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] Οι κωδικοί σύνδεσης με email απενεργοποιήθηκαν"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Στοιχεία πρόσβασης ιστότοπου"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Τα στοιχεία σύνδεσής σας άλλαξαν"
+
+msgid "already configured in Shield"
+msgstr "έχει ήδη ρυθμιστεί στο Shield"
+
+msgid "attack (example)"
+msgstr "επίθεση (παράδειγμα)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "η εφαρμογή ταυτοποίησης δεν είναι ενεργοποιημένη στο Two-Factor"
+
+msgid "backup codes"
+msgstr "εφεδρικοί κωδικοί"
+
+msgid "changed"
+msgstr "άλλαξε"
+
+msgid "create new codes soon"
+msgstr "δημιουργήστε σύντομα νέους κωδικούς"
+
+msgid "database write failed"
+msgstr "η εγγραφή στη βάση δεδομένων απέτυχε"
+
+msgid "imported before; a later reset stays in force"
+msgstr "εισήχθη και νωρίτερα· μια μεταγενέστερη επαναφορά παραμένει σε ισχύ"
+
+msgid "invalid authenticator key"
+msgstr "μη έγκυρο κλειδί εφαρμογής ταυτοποίησης"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "Απρ"
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "Αυγ"
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "Δεκ"
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "Φεβ"
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "Ιαν"
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "Ιουλ"
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "Ιουν"
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "Μαρ"
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "Μαΐ"
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "Νοε"
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "Οκτ"
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "Σεπ"
+
+msgctxt "month name"
+msgid "April"
+msgstr "Απριλίου"
+
+msgctxt "month name"
+msgid "August"
+msgstr "Αυγούστου"
+
+msgctxt "month name"
+msgid "December"
+msgstr "Δεκεμβρίου"
+
+msgctxt "month name"
+msgid "February"
+msgstr "Φεβρουαρίου"
+
+msgctxt "month name"
+msgid "January"
+msgstr "Ιανουαρίου"
+
+msgctxt "month name"
+msgid "July"
+msgstr "Ιουλίου"
+
+msgctxt "month name"
+msgid "June"
+msgstr "Ιουνίου"
+
+msgctxt "month name"
+msgid "March"
+msgstr "Μαρτίου"
+
+msgctxt "month name"
+msgid "May"
+msgstr "Μαΐου"
+
+msgctxt "month name"
+msgid "November"
+msgstr "Νοεμβρίου"
+
+msgctxt "month name"
+msgid "October"
+msgstr "Οκτωβρίου"
+
+msgctxt "month name"
+msgid "September"
+msgstr "Σεπτεμβρίου"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "χωρίς εφαρμογή ταυτοποίησης (μόνο email ή εφεδρικοί κωδικοί) — πρέπει να ρυθμιστεί το 2FA στο Shield"
+
+msgid "no encryption key configured"
+msgstr "δεν έχει ρυθμιστεί κλειδί κρυπτογράφησης"
+
+msgid "not known"
+msgstr "άγνωστο"
+
+msgid "off"
+msgstr "ανενεργό"
+
+msgid "on"
+msgstr "ενεργό"
+
+msgid "temporarily locked"
+msgstr "προσωρινά κλειδωμένο"
+
+msgid "turned off"
+msgstr "ανενεργό"
+
+msgid "user no longer exists"
+msgstr "ο χρήστης δεν υπάρχει πλέον"
+
+msgid "visitors"
+msgstr "επισκέπτες"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "Παρ"
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "Δευ"
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "Σάβ"
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "Κυρ"
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "Πέμ"
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "Τρί"
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "Τετ"
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "Παρασκευή"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "Δευτέρα"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "Σάββατο"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "Κυριακή"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "Πέμπτη"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "Τρίτη"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "Τετάρτη"

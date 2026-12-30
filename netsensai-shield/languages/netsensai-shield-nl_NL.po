@@ -1,0 +1,2791 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: nl_NL\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "%1$d van %2$d opties ingeschakeld"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Niets hield dit tegen. Dit zou helpen: %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Tegengehouden door: %2$s."
+
+msgid "%d settings enabled"
+msgstr "%d instellingen ingeschakeld"
+
+msgid "%d times"
+msgstr "%d keer"
+
+msgid "(opens in a new tab)"
+msgstr "(wordt geopend in een nieuw tabblad)"
+
+msgid "1. Scan the QR code"
+msgstr "1. Scan de QR-code"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Aanmelding en accounts"
+
+msgid "2. Confirm with a code"
+msgstr "2. Bevestig met een code"
+
+msgid "2. WordPress access"
+msgstr "2. Toegang tot WordPress"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "2FA wordt beheerd door de plugin Two-Factor totdat de gegevens zijn geïmporteerd en die plugin is gedeactiveerd."
+
+msgid "2FA of %s"
+msgstr "2FA van %s"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "De 2FA van dit account is gereset. De sessies en vertrouwde apparaten zijn beëindigd; bij de volgende aanmelding moet de gebruiker 2FA opnieuw instellen."
+
+msgid "2FA of this account was turned off."
+msgstr "De 2FA van dit account is uitgeschakeld."
+
+msgid "2FA of users"
+msgstr "2FA van gebruikers"
+
+msgid "2FA policy saved"
+msgstr "2FA-beleid opgeslagen"
+
+msgid "2FA required by role, with a grace period"
+msgstr "2FA vereist voor rollen, met een overgangsperiode"
+
+msgid "2FA required for chosen roles"
+msgstr "2FA verplicht voor gekozen rollen"
+
+msgid "2FA reset"
+msgstr "2FA-reset"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "2FA-reset (WP-CLI)"
+
+msgid "2FA status"
+msgstr "2FA-status"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "2FA houdt de gewone aanmelding tegen, maar een toepassingswachtwoord omzeilt dat."
+
+msgid "2FA turned off by an administrator"
+msgstr "2FA uitgeschakeld door een beheerder"
+
+msgid "3. Server and browser"
+msgstr "3. Server en browser"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Daarna ontvangt u back-upcodes voor het geval uw telefoon niet beschikbaar is."
+
+msgid "404 Not Found"
+msgstr "404 Niet gevonden"
+
+msgid "5 failed sign-in codes detected"
+msgstr "5 mislukte aanmeldcodes gedetecteerd"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "Een bot opent de map en ziet alle bestanden."
+
+msgid "A bot tries password after password until one fits."
+msgstr "Een bot probeert het ene wachtwoord na het andere, tot er een past."
+
+msgid "A code was sent to the email address of this account."
+msgstr "Er is een code verzonden naar het e-mailadres van dit account."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "Een databasebewerking is mislukt. Probeer het wissen opnieuw."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "Een vreemde pagina toont uw website binnenin en verleidt de bezoeker tot een klik."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "Er is een historische of onvolledige editie geïnstalleerd. Deactiveer de ongewenste editie handmatig en installeer of werk beide edities bij voordat u tussen de edities wisselt."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "Er is nog een verouderde HSTS-configuratie met includeSubDomains en preload actief. De header wordt tijdelijk behouden om de website niet te verstoren. Verplaats deze geavanceerde HSTS-configuratie naar de webserver, Cloudflare of een beheerde oplossing voordat u deze uitschakelt."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Er is zojuist een bericht verzonden. Wacht een minuut voordat je er nog een verstuurt."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "Een pagina kan afbeeldingen via http, verouderde objecten en een verwisseld basisadres voor links laden."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "Er wacht een telefoonwijziging. Voer de code uit de nieuwe app in om die af te ronden, of annuleer en behoud de huidige app."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "Een regelmatig overzicht van wat er op uw websites is gebeurd."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "Een opgeslagen waarde van 0 houdt vertrouwde apparaten uitgeschakeld. Stel 30 in om bij de aanmelding “Dit apparaat vertrouwen voor 30 dagen” aan te bieden."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "Een eenvoudig adres verraadt de naam van de auteur, vaak dezelfde als de aanmeldnaam."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "Een gestolen wachtwoord is genoeg om in het dashboard te komen."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "Een gestolen wachtwoord is niet genoeg om aan te melden. U bevestigt ook met een code van uw telefoon."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "Een bezoeker die niet is aangemeld, krijgt een 404-pagina in plaats van de naam."
+
+msgid "Access blocked"
+msgstr "Toegang geblokkeerd"
+
+msgid "Access for the dashboard"
+msgstr "Access voor het dashboard"
+
+msgid "Access from outside"
+msgstr "Toegang van buitenaf"
+
+msgid "According to you"
+msgstr "Volgens u"
+
+msgid "Account"
+msgstr "Account"
+
+msgid "Account locked after failed codes"
+msgstr "Account vergrendeld na mislukte codes"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "De registratie van accountnaamwijzigingen is behouden om herstel van toegang veilig te houden. Een beheerder moet die accountwijziging afhandelen voordat de registratie wordt verwijderd."
+
+msgid "Activate 2FA"
+msgstr "2FA activeren"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Activeer Shield PRO om dit te wijzigen."
+
+msgid "Activate license"
+msgstr "Licentie activeren"
+
+msgid "Activated"
+msgstr "Geactiveerd"
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "Aanvullende HSTS voor alle subdomeinen"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Voegt een tweede aanmeldstap toe met een authenticator-app (QR-code), back-upcodes en een optionele e-mailcode. Ingebouwd in Shield; er is geen andere plugin nodig."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Voegt beveiligingsheaders voor de browser toe. Test ingesloten inhoud en scripts na het opslaan. Serverinstellingen en cache-instellingen kunnen de uiteindelijke respons beïnvloeden."
+
+msgid "Administrator"
+msgstr "Beheerder"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "Na een reeks fouten wordt het adres 15 minuten geblokkeerd."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "Na afloop kunnen gebruikers met deze rollen zonder 2FA alleen de pagina voor het instellen van 2FA openen."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "Controleer na het opslaan ingesloten video's, kaarten en betalingen."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "Open na het opslaan de belangrijkste pagina's en controleer of er niets is verdwenen."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "Test na het opslaan uw formulieren, winkel en integraties terwijl u niet bent aangemeld."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "Na het eerste bezoek kiest de browser vanzelf HTTPS, ook voor subdomeinen."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "Deactiveer de plugin Two-Factor na de import. Tot die tijd verzorgt deze plugin de aanmelding en blijft 2FA van Shield inactief."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "Na het wachtwoord vraagt de website om een code van uw telefoon. Die heeft de dief niet."
+
+msgid "Alerts"
+msgstr "Waarschuwingen"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "All protection settings stay as they were."
+msgstr "Alle beveiligingsinstellingen blijven ongewijzigd."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Toegestaan als afzonderlijke aanmeldgegevens voor integraties"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Verwijder ook de toepassingswachtwoorden van deze gebruiker"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "Een extra Cloudflare-aanmelding vóór wp-admin."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "Een extra controle voor het registratieformulier. Dit werkt alleen samen met registratiebescherming."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "Een beheerder vraagt u om tweestapsaanmelding in te stellen voor uw account."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "Een beheerder heeft de vertrouwde apparaten van uw account verwijderd."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "Een beheerder vereist tweestapsaanmelding voor dit account."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "Een beheerder heeft uw 2FA gereset. Stel het opnieuw in."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "Een beheerder heeft 2FA voor uw account uitgeschakeld."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "Een ingeschakelde instelling is een configuratie en geen bewijs dat elk verzoek is beschermd. Sla de wijzigingen op en controleer daarna de betreffende functie."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "Een oude http-link gaat zonder versleuteling, en iemand op hetzelfde netwerk kan meelezen."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "Er is al een andere accountwijziging bezig. Probeer het opnieuw."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Een andere plugin heeft zich zonder de 2FA-code bij uw account aangemeld. Herkent u dit niet, wijzig dan uw wachtwoord."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "Iedereen kan de website om een lijst van auteurs vragen."
+
+msgid "Appearance"
+msgstr "Weergave"
+
+msgid "Application Passwords"
+msgstr "Toepassingswachtwoorden"
+
+msgid "Application password created"
+msgstr "Toepassingswachtwoord aangemaakt"
+
+msgid "Application passwords of this account were removed."
+msgstr "De toepassingswachtwoorden van dit account zijn verwijderd."
+
+msgid "Application passwords off"
+msgstr "Toepassingswachtwoorden uit"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Toepassingswachtwoorden verwijderd door een beheerder"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Toepassingswachtwoorden melden zich aan zonder 2FA-code. Om ze weer toe te staan, bevestigt u dit met uw wachtwoord. Andere instellingen vereisen dit niet."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Toepassingswachtwoorden omzeilen 2FA. Zonder die wachtwoorden kan niemand zich langs die weg aanmelden."
+
+msgid "Application passwords stay disabled."
+msgstr "Toepassingswachtwoorden blijven uitgeschakeld."
+
+msgid "Apply Security Headers"
+msgstr "Beveiligingsheaders toepassen"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Vraag je hostingprovider waarom de site geen e-mail verstuurt."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "Bij de volgende aanmelding kan deze gebruiker alleen de pagina voor het instellen van 2FA openen totdat hij of zij de eigen authenticator-app heeft ingesteld. U ziet hun sleutel nooit."
+
+msgid "Attack addresses recorded"
+msgstr "Aanvalsadressen vastgelegd"
+
+msgid "Attack charts"
+msgstr "Grafieken van aanvallen"
+
+msgid "Attack on a known hole"
+msgstr "Aanval op een bekend lek"
+
+msgid "Attack through XML-RPC"
+msgstr "Aanval via XML-RPC"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Aanvallers proberen eerst voor de hand liggende namen, zoals admin of de naam van de site. Een andere naam maakt het raden moeilijker."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Limieten voor pogingen en een verborgen valveld houden de bots tegen. Een mens registreert zich zoals gewoonlijk."
+
+msgid "Authenticator app"
+msgstr "Authenticator-app"
+
+msgid "Authenticator app: on"
+msgstr "Authenticator-app: aan"
+
+msgid "Authenticator phone changed"
+msgstr "Telefoon voor authenticator-app gewijzigd"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Geheimen van de authenticator-app worden versleuteld met de installatiesleutel uit wp-config.php. Bewaar een kopie van die sleutel buiten deze server."
+
+msgid "Author"
+msgstr "Auteur"
+
+msgid "Author names protected"
+msgstr "Auteursnamen beschermd"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Automatisch (taal van het WordPress-profiel)"
+
+msgid "Automatic event analysis"
+msgstr "Automatische gebeurtenisanalyse"
+
+msgid "Automatically — %s"
+msgstr "Automatisch — %s"
+
+msgid "Available in PRO"
+msgstr "Beschikbaar in PRO"
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Back to sign in"
+msgstr "Terug naar aanmelden"
+
+msgid "Back to users"
+msgstr "Terug naar gebruikers"
+
+msgid "Backup"
+msgstr "Back-up"
+
+msgid "Backup code"
+msgstr "Back-upcode"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Back-upcode: %d ongebruikt"
+msgstr[1] "Back-upcodes: %d ongebruikt"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Hieronder staan de actuele gegevens die nodig zijn om u aan te melden bij uw WordPress-dashboard."
+
+msgid "Block XML-RPC"
+msgstr "XML-RPC blokkeren"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Blokkeren of controleren bepaald verkeer, bijvoorbeeld verzoeken aan wp-login.php."
+
+msgid "Blocked for users with 2FA"
+msgstr "Geblokkeerd voor gebruikers met 2FA"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Blokkeert een adres 15 minuten na 20 mislukte aanmeldingen, en één gebruikersnaam vanaf één adres na 5. Geldt voor de aanmeldpagina, XML-RPC en toepassingswachtwoorden. Niets wordt blijvend geblokkeerd en een aanvaller kan een gebruikersnaam niet voor anderen blokkeren."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Blokkeert het opsommen van auteurs via openbare auteursarchieven. Links naar auteurs kunnen onbeschikbaar worden zolang deze optie is ingeschakeld."
+
+msgid "Bots and people send the same form."
+msgstr "Bots en mensen versturen hetzelfde formulier."
+
+msgid "Bots create one account after another."
+msgstr "Bots maken het ene account na het andere aan."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Bots sturen honderden wachtwoorden via de oude interface."
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Browsing folders"
+msgstr "Door mappen bladeren"
+
+msgid "By"
+msgstr "Door"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Cancel and sign in again"
+msgstr "Annuleren en opnieuw aanmelden"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Kunt u niet scannen? Voer deze sleutel handmatig in (op tijd gebaseerd):"
+
+msgid "Central service"
+msgstr "Centrale dienst"
+
+msgid "Change Login URL"
+msgstr "Aanmeld-URL wijzigen"
+
+msgid "Change login address"
+msgstr "Aanmeldadres wijzigen"
+
+msgid "Change of e-mail address"
+msgstr "Wijziging van het e-mailadres"
+
+msgid "Change phone"
+msgstr "Telefoon wijzigen"
+
+msgid "Change settings"
+msgstr "Instellingen wijzigen"
+
+msgid "Change the administrator username"
+msgstr "De gebruikersnaam van de beheerder wijzigen"
+
+msgid "Changed login address"
+msgstr "Gewijzigd aanmeldadres"
+
+msgid "Changed: %s."
+msgstr "Gewijzigd: %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "Wijzigt de gebruikersnaam van het account admin of, als dat niet bestaat, van uw eigen account. Het wachtwoord blijft hetzelfde. Uitschakelen herstelt de vorige naam. In een netwerk kan alleen de superbeheerder dit wijzigen."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "Voor het wijzigen van het e-mailadres van een account met tweestapsaanmelding zijn uw huidige wachtwoord en een actuele code nodig. Laat deze velden leeg voor andere wijzigingen."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Het wijzigen van de aanmeld-URL helpt uw website te beschermen tegen brute-forceaanvallen die zijn gericht op het standaardeindpunt wp-login.php. Als de standaard-URL ongewijzigd blijft, kunnen aanvallers die gemakkelijk als doelwit kiezen voor pogingen tot wachtwoordkraken of credential-stuffingaanvallen."
+
+msgid "Check"
+msgstr "Controleren"
+
+msgid "Check every day"
+msgstr "Elke dag controleren"
+
+msgid "Check first"
+msgstr "Eerst controleren"
+
+msgid "Check now"
+msgstr "Nu controleren"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "“Nu controleren” voert de gewone updatecontrole van WordPress uit en vraagt daarna elke plugin op mapnaam na in de openbare WordPress.org-directory. U ziet hoe oud plugins zijn en of ze zijn gesloten; er wordt niet gezocht naar bekende lekken in een bepaalde versie. De dagelijkse controle meldt nieuwe problemen onder de bel."
+
+msgid "Check these plugins: %s."
+msgstr "Controleer deze plugins: %s."
+
+msgid "Checked: %s."
+msgstr "Gecontroleerd: %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Plugins controleren: %1$d van %2$d"
+
+msgid "Checking…"
+msgstr "Controleren…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "Controleert accountregistraties in het WordPress-formulier en in WooCommerce, met pogingslimieten en een verborgen valveld. Na inschakelen worden de aanbevolen instellingen gebruikt; u kunt ze wijzigen onder Geavanceerde instellingen. Bestellingen zonder account worden nooit gecontroleerd."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Controleert of een mens of een bot het registratieformulier verstuurt. Dit werkt ook als de website niet via Cloudflare loopt."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Kies “Nu controleren” om deze plugin bij WordPress.org na te vragen."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Kies een optie om te zien waartegen die beschermt en waar u die inschakelt."
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "Sluit onnodige ingangen tot WordPress"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Sluit een oude interface die vaak wordt gebruikt om wachtwoorden te raden."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Cloudflare is een handelsmerk en/of gedeponeerd handelsmerk van Cloudflare, Inc. in de Verenigde Staten en andere rechtsgebieden. Netsensai Shield is een onafhankelijk product; Cloudflare maakt het niet, beveelt het niet aan en ondersteunt het niet."
+
+msgid "Cloudflare® services"
+msgstr "Cloudflare®-diensten"
+
+msgid "Code from the app"
+msgstr "Code uit de app"
+
+msgid "Code sent by email (weaker)"
+msgstr "Code per e-mail verzonden (zwakker)"
+
+msgid "Codes could not be created."
+msgstr "De codes konden niet worden aangemaakt."
+
+msgid "Collecting user names"
+msgstr "Gebruikersnamen verzamelen"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Vergelijk PRO en het geplande Cloud terwijl u uw bestaande Free-beveiligingen behoudt."
+
+msgid "Compare plans"
+msgstr "Pakketten vergelijken"
+
+msgid "Content Security Policy (CSP)"
+msgstr "Content Security Policy (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "Inhoudsbeleid (CSP)"
+
+msgid "Contributor"
+msgstr "Bijdrager"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Bepaalt het aanvullende contentbeleid van de browser. Test ingesloten inhoud na het opslaan. Een expliciet serverbeleid kan nog steeds van toepassing zijn."
+
+msgid "Copied"
+msgstr "Gekopieerd"
+
+msgid "Copied."
+msgstr "Gekopieerd."
+
+msgid "Copy key"
+msgstr "Sleutel kopiëren"
+
+msgid "Copy link"
+msgstr "Link kopiëren"
+
+msgid "Copy login address"
+msgstr "Aanmeldadres kopiëren"
+
+msgid "Create new backup codes"
+msgstr "Nieuwe back-upcodes aanmaken"
+
+msgid "Current code or backup code"
+msgstr "Huidige code of back-upcode"
+
+msgid "Current password"
+msgstr "Huidig wachtwoord"
+
+msgid "Custom rules"
+msgstr "Eigen regels"
+
+msgid "DDoS protection"
+msgstr "DDoS-bescherming"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Dagelijkse grafieken tonen hoeveel pogingen er waren en wanneer."
+
+msgid "Dark"
+msgstr "Donker"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Aanmelding bij het dashboard met een gestolen wachtwoord"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Deactivate the edition without priority"
+msgstr "De editie zonder prioriteit deactiveren"
+
+msgid "Detected"
+msgstr "Gedetecteerd"
+
+msgid "Device"
+msgstr "Apparaat"
+
+msgid "Device removed"
+msgstr "Apparaat verwijderd"
+
+msgid "Device trusted"
+msgstr "Apparaat vertrouwd"
+
+msgid "Devices removed after password change"
+msgstr "Apparaten verwijderd na wachtwoordwijziging"
+
+msgid "Diagnostics"
+msgstr "Diagnose"
+
+msgid "Diagnostics and local events"
+msgstr "Diagnose en lokale gebeurtenissen"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "Directory-indexering stelt aanvallers in staat bestanden in mappen zonder indexbestand weer te geven en te openen, waardoor gevoelige bestanden en configuraties openliggen. Als directory-indexering niet is uitgeschakeld, kunnen aanvallers Directory Traversal-aanvallen uitvoeren en toegang krijgen tot configuratiebestanden, logs of zelfs databases."
+
+msgid "Disable Application Passwords"
+msgstr "Toepassingswachtwoorden uitschakelen"
+
+msgid "Disable Default Admin"
+msgstr "Standaard-admin uitschakelen"
+
+msgid "Disable Directory Indexing"
+msgstr "Directory-indexering uitschakelen"
+
+msgid "Disable File Editor"
+msgstr "Bestandseditor uitschakelen"
+
+msgid "Disable WP API JSON"
+msgstr "WP API JSON uitschakelen"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "WordPress-toepassingswachtwoorden uitschakelen"
+
+msgid "Disable XML-RPC"
+msgstr "XML-RPC uitschakelen"
+
+msgid "Disable directory listing"
+msgstr "Mapweergave uitschakelen"
+
+msgid "Disable the file editor"
+msgstr "De bestandseditor uitschakelen"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "Schakelt het bewerken van thema's en plugins in het WordPress-dashboard uit."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Schakelt deze externe interface uit. Controleer alle publicatietools die hiervan afhankelijk zijn."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "Het uitschakelen van WP API JSON kan uw website beschermen tegen ongeautoriseerde toegang tot gevoelige gegevens via de API. Blijft deze ingeschakeld, dan kunnen hackers WP API JSON misbruiken om informatie over de structuur van uw website te verzamelen of gebruikers op te sommen, wat kan leiden tot brute-forceaanvallen."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "Het uitschakelen van XML-RPC blokkeert ongeautoriseerde pogingen tot toegang op afstand, wat de beveiliging kan verbeteren. Blijft XML-RPC ingeschakeld, dan kunnen hackers DDoS-aanvallen proberen uit te voeren door veel verzoeken te sturen, of brute-forceaanvallen op wachtwoorden om de controle over uw website te krijgen."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Het uitschakelen van toepassingswachtwoorden beveiligt tegen het ongeautoriseerd aanmaken van toegang tot de API van uw website. Blijven ze ingeschakeld, dan kunnen hackers toepassingswachtwoorden misbruiken om blijvend toegang tot uw website te krijgen, waarmee ze ongeautoriseerde API-verzoeken kunnen uitvoeren of zelfs hun rechten kunnen uitbreiden."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "Het uitschakelen van de bestandseditor in het WP-dashboard voorkomt ongeautoriseerde of onbedoelde codewijzigingen. Blijft deze ingeschakeld, dan kunnen aanvallers die toegang krijgen tot uw beheerpaneel kwaadaardige code in de bestanden van uw thema of plugin injecteren, wat kan leiden tot het ontsieren van de website of het verspreiden van malware."
+
+msgid "Do not enter passwords or codes."
+msgstr "Voer geen wachtwoorden of codes in."
+
+msgid "Do not update"
+msgstr "Niet updaten"
+
+msgid "Download as text file"
+msgstr "Downloaden als tekstbestand"
+
+msgid "During the subscription"
+msgstr "Gedurende het abonnement"
+
+msgid "During the subscription; security releases always"
+msgstr "Gedurende het abonnement; beveiligingsreleases altijd"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Elke code werkt één keer. Bewaar ze op een veilige plek, los van uw telefoon."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Elke code werkt één keer. Bewaar ze op een veilige plek, los van uw telefoon. Ze worden niet opnieuw getoond."
+
+msgid "Editor"
+msgstr "Redacteur"
+
+msgid "Email code (weaker backup): off"
+msgstr "E-mailcode (zwakkere back-up): uit"
+
+msgid "Email code (weaker backup): on"
+msgstr "E-mailcode (zwakkere back-up): aan"
+
+msgid "Email codes are disabled."
+msgstr "E-mailcodes zijn uitgeschakeld."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "E-mailcodes zijn ingeschakeld als back-upmethode."
+
+msgid "Email codes off"
+msgstr "E-mailcodes uit"
+
+msgid "Email codes on"
+msgstr "E-mailcodes aan"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Schakel dit alleen in als HTTPS werkt op het domein en op elk subdomein. Bestaande Free-HSTS blijft apart behouden; het basisbeleid volgt de instelling Beveiligingsheaders."
+
+msgid "Enabled on %s."
+msgstr "Ingeschakeld op %s."
+
+msgid "Encryption key"
+msgstr "Versleutelingssleutel"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Versleutelt en controleert ook de verbinding tussen Cloudflare en uw server."
+
+msgid "Encrypts the connection with your site."
+msgstr "Versleutelt de verbinding met uw website."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Voer een actuele code uit uw authenticator-app of een ongebruikte back-upcode in. Een code die al is gebruikt voor de aanmelding, werkt pas weer na de volgende periode van 30 seconden."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "Voer een reden in voor het uitschakelen van 2FA (maximaal 120 tekens)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "Voer een geldige, unieke gebruikersnaam in die anders is dan admin."
+
+msgid "Enter new admin login"
+msgstr "Voer een nieuwe aanmeldnaam voor de beheerder in"
+
+msgid "Enter new login URL"
+msgstr "Voer een nieuwe aanmeld-URL in"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Voer een van uw back-upcodes in. Elke code werkt één keer."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Voer een van je back-upcodes in. Heb je er geen, vraag dan een andere beheerder om de tweestapsaanmelding van je account te resetten."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "Voer de 6-cijferige code uit de e-mail in. E-mail is een zwakkere methode dan een authenticator-app."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Voer de 6-cijferige code uit uw authenticator-app in."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Voer de zescijferige code in die de app toont en druk op “2FA activeren”."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Voer uw huidige wachtwoord in en een actuele code als uw account 2FA gebruikt."
+
+msgid "Erase personal data"
+msgstr "Persoonsgegevens wissen"
+
+msgid "Error"
+msgstr "Fout"
+
+msgid "Event"
+msgstr "Gebeurtenis"
+
+msgid "Event analysis"
+msgstr "Gebeurtenisanalyse"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Gebeurtenissen zijn gesorteerd, zodat u ziet wat aandacht nodig heeft."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Elke bot weet waar de aanmeldpagina is."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Elke wijziging vereist uw huidige wachtwoord en een actuele code (of een ongebruikte back-upcode)."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Elk apparaat van deze gebruiker vraagt bij de volgende aanmelding om een code."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Elk subdomein moet via HTTPS werken. Browsers onthouden dit lange tijd."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Iedereen zet 2FA zelf aan. Eén account zonder 2FA is genoeg voor een dief."
+
+msgid "Existing Free protections"
+msgstr "Bestaande Free-beveiligingen"
+
+msgid "Exit full screen"
+msgstr "Volledig scherm afsluiten"
+
+msgid "Expires"
+msgstr "Verloopt"
+
+msgid "Explore Cloud"
+msgstr "Bekijk Cloud-mogelijkheden"
+
+msgid "Export personal data"
+msgstr "Persoonsgegevens exporteren"
+
+msgid "Failed sign-in limit"
+msgstr "Limiet mislukte aanmeldingen"
+
+msgid "Fake accounts"
+msgstr "Nepaccounts"
+
+msgid "Feature"
+msgstr "Functie"
+
+msgid "File editor off"
+msgstr "Bestandseditor uit"
+
+msgid "Filter anonymous REST access"
+msgstr "Anonieme REST-toegang filteren"
+
+msgid "Fine"
+msgstr "In orde"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Vermeld eerst in uw privacybeleid dat IP-adressen worden vastgelegd."
+
+msgid "First steps"
+msgstr "Eerste stappen"
+
+msgid "Flood of traffic"
+msgstr "Golf van verkeer"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "Voor gevorderde gebruikers. Terugdraaien kan maanden duren."
+
+msgid "For shops and sites where people create accounts."
+msgstr "Voor webshops en sites waar mensen accounts aanmaken."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "Voor de duur van het abonnement; daarna blijven de Free-beveiligingen en -instellingen behouden."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "Voor de duur van het abonnement; gekochte PRO-rechten blijven behouden."
+
+msgid "Forbidden"
+msgstr "Verboden"
+
+msgid "Force a password change"
+msgstr "Wachtwoordwijziging afdwingen"
+
+msgid "Forget trusted devices"
+msgstr "Vertrouwde apparaten vergeten"
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Free and PRO"
+msgstr "Free en PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Free dicht de meest voorkomende zwakke plekken en is op zichzelf compleet. PRO is voor sites die meer nodig hebben. Kies een regel om het verschil te zien."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Free dekt alleen het domein van deze site. Een oude http-link naar een subdomein gaat zonder versleuteling."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Free legt niet vast waar de pogingen vandaan komen."
+
+msgid "Free edition"
+msgstr "Free-editie"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Free heeft geen tijdslimiet en geen licentie nodig. PRO is een aparte plugin met abonnement; als dat stopt, blijven de beveiliging en instellingen van Free behouden."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Free is netwerkbreed actief en heeft voorrang. Het oplossen van het conflict deactiveert PRO zonder de instellingen te verwijderen."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Free beschermt de site, maar toont niet hoeveel pogingen er waren."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "Daarna meldt u zich aan met de nieuwe naam. Het wachtwoord blijft hetzelfde."
+
+msgid "Full check: %s."
+msgstr "Volledige controle: %s."
+
+msgid "Full screen"
+msgstr "Volledig scherm"
+
+msgid "Get Shield PRO"
+msgstr "Shield PRO aanschaffen"
+
+msgid "Go to homepage"
+msgstr "Naar de homepage"
+
+msgid "Go to login"
+msgstr "Naar de aanmelding"
+
+msgid "Go to this option"
+msgstr "Naar deze optie"
+
+msgid "Grace period (days)"
+msgstr "Overgangsperiode (dagen)"
+
+msgid "HSTS for subdomains"
+msgstr "HSTS voor subdomeinen"
+
+msgid "HSTS preload directive"
+msgstr "HSTS-preloadrichtlijn"
+
+msgid "Help and access"
+msgstr "Hulp en toegang"
+
+msgid "Hidden errors"
+msgstr "Verborgen foutmeldingen"
+
+msgid "Hidden folder lists"
+msgstr "Mapinhoud verborgen"
+
+msgid "Hidden server"
+msgstr "Verborgen server"
+
+msgid "Hide this offer"
+msgstr "Deze aanbieding verbergen"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Verbergt de standaard aanmeldpaden. Dit beperkt niet het aantal wachtwoordpogingen. Bewaar uw hersteladres."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Verbergt de standaard aanmeldpagina voor eenvoudige bots. Het raden van wachtwoorden wordt hiermee niet beperkt."
+
+msgid "History"
+msgstr "Geschiedenis"
+
+msgid "How to get the Turnstile keys"
+msgstr "Zo krijgt u de Turnstile-sleutels"
+
+msgid "I do not have it"
+msgstr "Dit heb ik toch niet"
+
+msgid "I have saved the codes"
+msgstr "Ik heb de codes opgeslagen"
+
+msgid "I have this on"
+msgstr "Dit staat bij mij aan"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Vraagt een gebruiker van je site om een kopie of verwijdering van zijn gegevens, gebruik dan de hulpmiddelen van WordPress. Die omvatten ook wat Shield opslaat."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Als het conflict blijft bestaan, deactiveert u de editie zonder prioriteit handmatig op het scherm Plugins."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Heb jij dit niet gewijzigd, wijzig dan meteen je wachtwoord."
+
+msgid "Import %d users from Two-Factor"
+msgstr "%d gebruikers importeren uit Two-Factor"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Importeren uit de plugin Two-Factor"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "%1$d van %2$d gebruikers geïmporteerd. Gebruikers behouden hun items voor de authenticator-app en hun back-upcodes."
+
+msgid "Imported from Two-Factor"
+msgstr "Geïmporteerd uit Two-Factor"
+
+msgid "In Free"
+msgstr "In Free"
+
+msgid "In PRO"
+msgstr "In PRO"
+
+msgid "In development"
+msgstr "In ontwikkeling"
+
+msgid "In preparation"
+msgstr "In voorbereiding"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "Open in het bestandsbeheer van je hostingprovider wp-content/plugins en hernoem de map %1$s. Shield gaat uit en je kunt je weer aanmelden via %2$s. Herstel daarna de naam en zet Shield weer aan."
+
+msgid "Inactive"
+msgstr "Inactief"
+
+msgid "Included"
+msgstr "Inbegrepen"
+
+msgid "Information"
+msgstr "Informatie"
+
+msgid "Installed, not active"
+msgstr "Geïnstalleerd, niet actief"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Integraties die zich aanmelden met een toepassingswachtwoord, werken dan niet meer."
+
+msgid "Internet: customers and attacks"
+msgstr "Internet: klanten en aanvallen"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Ongeldig verzoek voor een editieconflict. Vernieuw deze pagina en probeer het opnieuw."
+
+msgid "Invalid nonce."
+msgstr "Ongeldige nonce."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Ongeldige of al gebruikte code. Resterende pogingen: %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Ongeldige waarde of een bezet aanmeldpad. De vorige instelling is behouden."
+
+msgid "Invitation sent"
+msgstr "Uitnodiging verzonden"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Uitnodiging verzonden. Het account moet bij de volgende aanmelding ook 2FA instellen. Het bericht bevat geen sleutel of QR-code."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "Deze plugin gebruikt WordPress.org niet, dus de ouderdom kan hier niet worden gecontroleerd."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "De plugin krijgt daar geen fixes meer vandaan. Verwijder de plugin en kies een vervanger."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "Wacht al %d dag."
+msgstr[1] "Wacht al %d dagen."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "Deze plugin staat niet in de WordPress.org-directory en meldt geen andere bron voor updates. Vraag de maker hoe u fixes krijgt."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "De plugin is gedeactiveerd, maar de bestanden staan nog op de server. Verwijder de plugin als u die niet nodig hebt."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "Hiervoor is PHP %s of nieuwer nodig. Uw hostingprovider kan de versie wijzigen."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "Vereist WordPress %s of nieuwer. Werk eerst WordPress bij."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "Het meldt zich aan zonder 2FA-code. Als dat niet u was, trekt u het in via uw profiel."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "Meestal werkt het vanzelf, zonder letters over te typen of afbeeldingen te kiezen. In Shield beschermt het het registratieformulier tegen nepaccounts die massaal worden aangemaakt."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "De laatste versie is van %s, dus mogelijk dicht niemand nog lekken. Overweeg een vervanger die nog wel wordt ontwikkeld."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Bewaar de back-upcodes op een veilige plek. Deze instelling geldt voor uw account."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Bewaar ze op een veilige plek, vooral als je het aanmeldadres hebt gewijzigd. Zonder dat adres vind je de aanmeldpagina niet."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Bewaar dit bericht op een veilige plek en deel het niet met derden."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Behoudt de WordPress-rechten voor aangemelde gebruikers. Controleer uw formulieren, winkel en openbare integraties na het wijzigen van deze instelling."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Bewaart 30 dagen het volledige IP-adres van mislukte aanmeldingen en geweigerde verzoeken en toont ze op het tabblad Diagnose. Een IP-adres is een persoonsgegeven: beschrijf dit in uw privacybeleid voordat u het inschakelt."
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Last used"
+msgstr "Laatst gebruikt"
+
+msgid "Leaked password detection"
+msgstr "Detectie wachtwoordlekken"
+
+msgid "Learn more"
+msgstr "Meer informatie"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "Laat dit uit als u Jetpack of de mobiele app van WordPress gebruikt."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "Laat dit uit als uw website auteurspagina's gebruikt."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Laat een gebruiker de code overslaan op een apparaat dat hij of zij heeft gekozen als vertrouwd, voor maximaal zoveel dagen. Het apparaat slaat het wachtwoord nooit over. Gebruikers kunnen hun apparaten verwijderen, en een beheerder kan alle apparaten van een account verwijderen."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Hiermee kunt u de website herstellen na een storing of inbraak. De plugin kan een back-up niet detecteren."
+
+msgid "Level 1: Basic Security"
+msgstr "Niveau 1: Basisbeveiliging"
+
+msgid "Level 2: Intermediate Security"
+msgstr "Niveau 2: Gemiddelde beveiliging"
+
+msgid "Level 3: Advanced Security"
+msgstr "Niveau 3: Geavanceerde beveiliging"
+
+msgid "License"
+msgstr "Licentie"
+
+msgid "License activated"
+msgstr "Licentie geactiveerd"
+
+msgid "License deactivated"
+msgstr "Licentie gedeactiveerd"
+
+msgid "Limit failed sign-ins"
+msgstr "Mislukte aanmeldingen beperken"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Beperkt hoeveel verzoeken één adres mag versturen, bijvoorbeeld naar de aanmeldpagina."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Link voor een berichtenapp (het aanmeldadres; het bevat geen sleutel of QR-code)"
+
+msgid "List of attacking addresses"
+msgstr "Lijst met aanvallende adressen"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Laadt pagina-elementen via HTTPS en blokkeert verouderde objecten en een verwisseld basisadres voor links."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Lokale WordPress-bescherming, onder uw controle."
+
+msgid "Local diagnostics"
+msgstr "Lokale diagnose"
+
+msgid "Local protection"
+msgstr "Lokale bescherming"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Lokale bescherming stuurt standaard geen beveiligingsgebeurtenissen naar NETSENSAI. Instellingen, de registratie van accountnaamwijzigingen en gesloten meldingen worden opgeslagen in WordPress. Als het aanmeldadres of de gebruikersnaam van een beheerder verandert, of als die erom vraagt, stuurt WordPress de aanmeldgegevens zonder wachtwoord naar het e-mailadres van het account. PRO bewaart cumulatieve geaggregeerde tellers tot de gegevens expliciet worden verwijderd, dagelijkse tellers tot 120 dagen en pseudonieme detectievensters tot 10 minuten; deze zijn geen bewijs dat aanvallen zijn geblokkeerd. Optionele verzending naar Cloud vereist een expliciete verbinding en verstuurt het type gebeurtenis, het tijdstip, het aantal en de installatie- en clientidentificaties, zonder inhoud van verzoeken, wachtwoorden, cookies of kaartgegevens. De lokale wachtrij is beperkt tot 100 gebeurtenissen en een leeftijdsgrens van 24 uur; die wordt elk uur opgeschoond wanneer WordPress-cron wordt uitgevoerd. Hostinglogs, serversleutels, bewaring aan de kant van de dienst en back-ups worden afzonderlijk beheerd. De exploitant moet de daadwerkelijke dienstverlener, het doel en de bewaartermijnen toevoegen voordat hij een echte dienst inschakelt. Bij verwijdering blijven instellingen en rechten behouden, tenzij expliciet wissen is gekozen. De privacytools van WordPress exporteren of verwijderen de bijbehorende voorkeuren; de noodzakelijke registratie voor herstel van toegang wordt gemeld als behouden."
+
+msgid "Login address"
+msgstr "Aanmeldadres"
+
+msgid "Login address suffix"
+msgstr "Achtervoegsel van het aanmeldadres"
+
+msgid "Looking for updates…"
+msgstr "Updates zoeken…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Maakt het voor niet-aangemelde bezoekers moeilijker om accountgebruikersnamen en -id's te ontdekken via auteursarchieven en de REST API. Auteursnamen die bewust op de website zijn gepubliceerd, worden niet verborgen."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Maakt het moeilijker om het adres van uw domein te vervalsen."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Maakt het moeilijker om gebruikersnamen uit auteurspagina's af te leiden."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Maakt het eenvoudige bots die Cloudflare herkent lastiger."
+
+msgid "Manage"
+msgstr "Beheren"
+
+msgid "Manage 2FA of this user"
+msgstr "2FA van deze gebruiker beheren"
+
+msgid "Manage my 2FA"
+msgstr "Mijn 2FA beheren"
+
+msgid "Manage two-factor sign-in"
+msgstr "Tweestapsaanmelding beheren"
+
+msgid "Many registration attempts"
+msgstr "Veel registratiepogingen"
+
+msgid "Mark all as read"
+msgstr "Alles als gelezen markeren"
+
+msgid "Mark as read"
+msgstr "Als gelezen markeren"
+
+msgid "Missing"
+msgstr "Ontbreekt"
+
+msgid "Monitoring"
+msgstr "Monitoring"
+
+msgid "Monthly reports"
+msgstr "Maandrapporten"
+
+msgid "Monthly security reports"
+msgstr "Maandelijkse beveiligingsrapporten"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "De meeste aanvallen beginnen met het raden van het wachtwoord. Tweestapsaanmelding en de limiet voor mislukte pogingen helpen het meest."
+
+msgid "Move to notifications"
+msgstr "Naar meldingen verplaatsen"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Verplaatst authenticatorsleutels en back-upcodes naar Shield (versleuteld). Niemand hoeft een nieuwe QR-code te scannen. Gegevens van Two-Factor worden niet verwijderd; als de import opnieuw wordt uitgevoerd, worden gebruikers die al in Shield staan overgeslagen."
+
+msgid "My 2FA"
+msgstr "Mijn 2FA"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD: opschonen is niet voltooid. De gegevens zijn bewaard voor een nieuwe poging; controleer de database en de bestandsrechten."
+
+msgid "NETSENSAI information and contact"
+msgstr "Informatie en contact NETSENSAI"
+
+msgid "Need attention"
+msgstr "Aandacht nodig"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Netsensai Shield Free en PRO zijn beide als actief gemarkeerd. Er kan maar één editie draaien. Los dit conflict op voordat u van editie wisselt. Er zijn geen instellingen verwijderd."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Netsensai Shield Free en PRO kunnen niet tegelijk actief zijn. Deactiveer de momenteel actieve editie voordat u deze editie activeert."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Netsensai Shield Free is gedeactiveerd om een editieconflict op te lossen. PRO blijft actief. Alle instellingen zijn behouden."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Netsensai Shield Free is niet geladen om een editieconflict te voorkomen. Los het conflict op in het beheerscherm voor plugins."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Netsensai Shield PRO is gedeactiveerd om een editieconflict op te lossen. Free blijft actief. Alle instellingen zijn behouden."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Netsensai Shield kon niet starten omdat de installatie onvolledig is. Installeer deze editie opnieuw voordat u deze activeert. Er zijn geen instellingen verwijderd."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Netsensai Shield vereist een MySQL- of MariaDB-database. Deze database ondersteunt de benoemde vergrendelingen (GET_LOCK) niet die Shield gebruikt om zijn instellingen te beschermen, daarom is de plugin niet geactiveerd."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Netsensai Shield stuurt dit bericht na elke wijziging van het aanmeldadres of de gebruikersnaam."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Netsensai-Shield beschermt deze website"
+
+msgid "New"
+msgstr "Nieuw"
+
+msgid "New administrator username"
+msgstr "Nieuwe gebruikersnaam van de beheerder"
+
+msgid "New application password"
+msgstr "Nieuw toepassingswachtwoord"
+
+msgid "New backup codes"
+msgstr "Nieuwe back-upcodes"
+
+msgid "New backup codes created"
+msgstr "Nieuwe back-upcodes aangemaakt"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "Nieuwe back-upcodes zijn aangemaakt. Eerdere codes werken niet meer."
+
+msgid "New username for the account %s"
+msgstr "Nieuwe gebruikersnaam voor het account %s"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "No changes in this step."
+msgstr "Geen wijzigingen in deze stap."
+
+msgid "No changes to save"
+msgstr "Geen wijzigingen om op te slaan"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Er is geen versleutelingssleutel beschikbaar, dus 2FA kan niet worden ingeschakeld. Zie Shield 2FA-instellingen."
+
+msgid "No events yet."
+msgstr "Nog geen gebeurtenissen."
+
+msgid "No longer developed"
+msgstr "Niet meer ontwikkeld"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Nog geen meldingen. Voltooide acties en beveiligingsgebeurtenissen verschijnen hier."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Geen vertrouwde apparaten. U kunt een apparaat vertrouwen op het codescherm bij de aanmelding."
+
+msgid "No unsaved changes."
+msgstr "Geen niet-opgeslagen wijzigingen."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Geen bruikbare sleutel. Definieer NETSENSAI_SHIELD_2FA_KEYS in wp-config.php of stel unieke WordPress-salts in; tot die tijd kan niemand 2FA inschakelen."
+
+msgid "No users found."
+msgstr "Geen gebruikers gevonden."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "Op deze website kan nog niemand 2FA instellen: er is geen bruikbare versleutelingssleutel. Zie de Shield 2FA-instellingen."
+
+msgid "Not Found"
+msgstr "Niet gevonden"
+
+msgid "Not active"
+msgstr "Niet actief"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Nog niet actief. Omvang, prijzen en voorwaarden worden voor de lancering bevestigd."
+
+msgid "Not available:"
+msgstr "Niet beschikbaar:"
+
+msgid "Not checked yet"
+msgstr "Nog niet gecontroleerd"
+
+msgid "Not detected"
+msgstr "Niet gedetecteerd"
+
+msgid "Not found."
+msgstr "Niet gevonden."
+
+msgid "Not included"
+msgstr "Niet inbegrepen"
+
+msgid "Not known"
+msgstr "Onbekend"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Er is nog niets ingeschakeld. Beveiligingsinstellingen worden beschikbaar na activering."
+
+msgid "Nothing works"
+msgstr "Niets werkt"
+
+msgid "Notification history"
+msgstr "Geschiedenis van meldingen"
+
+msgid "Notifications"
+msgstr "Meldingen"
+
+msgid "Notifications, unread: %d"
+msgstr "Meldingen, ongelezen: %d"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Off"
+msgstr "Uit"
+
+msgid "Offers"
+msgstr "Aanbiedingen"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Via oude en verlaten plugins wordt vaak ingebroken op WordPress-websites. Hier ziet u welke plugins een update of een vervanger nodig hebben."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Via oude plugins en thema's wordt vaak ingebroken op WordPress-websites."
+
+msgid "On"
+msgstr "Aan"
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Een van de velden op het tabblad Bescherming heeft een onjuiste waarde. Corrigeer die daar en sla opnieuw op."
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Open 2FA settings"
+msgstr "2FA-instellingen openen"
+
+msgid "Open Cloudflare"
+msgstr "Cloudflare openen"
+
+msgid "Open Site Health"
+msgstr "Sitediagnose openen"
+
+msgid "Open WordPress Site Health"
+msgstr "WordPress-sitestatus openen"
+
+msgid "Open help and access"
+msgstr "Hulp en toegang openen"
+
+msgid "Open in Plugins"
+msgstr "Openen in Plugins"
+
+msgid "Open license settings"
+msgstr "Licentie-instellingen openen"
+
+msgid "Open plugin control"
+msgstr "Plugincontrole openen"
+
+msgid "Open protection settings"
+msgstr "Beveiligingsinstellingen openen"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Open de authenticator-app en voeg een account toe door deze QR-code te scannen."
+
+msgid "Open updates"
+msgstr "Updates openen"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Open je aanmeldadres, kies wachtwoordherstel en voer je gebruikersnaam of e-mailadres in."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Handelingen met betrekking tot tweestapsaanmelding in de afgelopen 90 dagen. Het logboek bevat geen sleutels, codes of wachtwoorden."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "Optioneel PRO en het geplande Cloud"
+
+msgid "Outdated version"
+msgstr "Verouderde versie"
+
+msgid "POST required."
+msgstr "POST-verzoek vereist."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "PRO voegt toe"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "PRO heeft in deze configuratie voorrang. Het oplossen van het conflict deactiveert Free zonder de instellingen te verwijderen."
+
+msgid "PRO is not active."
+msgstr "PRO is niet actief."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "De periodes voor PRO-updates en -ondersteuning, de limieten voor websites, de bewaring van dienstgegevens, het controleschema, de SLA en de omvang van interventies moeten door de aanbieder worden bevestigd. Bestaande gekochte rechten blijven behouden."
+
+msgid "Paid IT interventions"
+msgstr "Betaalde IT-interventies"
+
+msgid "Password change forced by an administrator"
+msgstr "Wachtwoordwijziging afgedwongen door een beheerder"
+
+msgid "Password guessing"
+msgstr "Wachtwoorden raden"
+
+msgid "Password recovery"
+msgstr "Wachtwoordherstel"
+
+msgid "Periodic security review"
+msgstr "Periodieke beveiligingsbeoordeling"
+
+msgid "Permission denied."
+msgstr "Toegang geweigerd."
+
+msgid "Phone changed"
+msgstr "Telefoon gewijzigd"
+
+msgid "Plan and license"
+msgstr "Pakket en licentie"
+
+msgid "Plan comparison"
+msgstr "Vergelijking van pakketten"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Geplande aanbieding. Beschikbaarheid van de dienst en voorwaarden moeten voor aankoop worden bevestigd."
+
+msgid "Planned service, not active yet"
+msgstr "Geplande dienst, nog niet actief"
+
+msgid "Planned — not an active service"
+msgstr "Gepland — geen actieve dienst"
+
+msgid "Please refresh the page and try again."
+msgstr "Vernieuw de pagina en probeer het opnieuw."
+
+msgid "Plugin activation blocked"
+msgstr "Activering van de plugin geblokkeerd"
+
+msgid "Plugin control"
+msgstr "Plugincontrole"
+
+msgid "Plugin unavailable"
+msgstr "Plugin niet beschikbaar"
+
+msgid "Plugins"
+msgstr "Plugins"
+
+msgid "Plugins need attention"
+msgstr "Plugins hebben aandacht nodig"
+
+msgid "Plugins up to date"
+msgstr "Plugins zijn bijgewerkt"
+
+msgid "Policy"
+msgstr "Beleid"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "Houd beide sleutels bij de hand en vermeld Turnstile in uw privacybeleid."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Bereidt het domein voor op de HTTPS-lijst die in browsers is ingebouwd."
+
+msgid "Preparing your key…"
+msgstr "Uw sleutel wordt voorbereid…"
+
+msgid "Presentation"
+msgstr "Presentatie"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "Behoudt het vorige Free-beleid met includeSubDomains en preload. Schakel dit pas uit nadat u de overgenomen HTTPS-configuratie hebt gecontroleerd; browsers kunnen een eerder beleid onthouden."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "Voorkomt authenticatie met WordPress-toepassingswachtwoorden. Integraties die deze gebruiken, hebben een andere ondersteunde methode nodig."
+
+msgid "Previous login address"
+msgstr "Vorig aanmeldadres"
+
+msgid "Previous username"
+msgstr "Vorige gebruikersnaam"
+
+msgid "Price"
+msgstr "Prijs"
+
+msgid "Print"
+msgstr "Afdrukken"
+
+msgid "Priority support"
+msgstr "Prioritaire ondersteuning"
+
+msgid "Protect Usernames"
+msgstr "Gebruikersnamen beschermen"
+
+msgid "Protect author usernames"
+msgstr "Auteur-gebruikersnamen beschermen"
+
+msgid "Protect registration from bots"
+msgstr "Registratie beschermen tegen bots"
+
+msgid "Protect signing in"
+msgstr "Beveilig het aanmelden"
+
+msgid "Protection"
+msgstr "Bescherming"
+
+msgid "Protection map"
+msgstr "Beschermingskaart"
+
+msgid "Protection setting changed"
+msgstr "Beveiligingsinstelling gewijzigd"
+
+msgid "Protection settings"
+msgstr "Beveiligingsinstellingen"
+
+msgid "Protection settings saved"
+msgstr "Beveiligingsinstellingen opgeslagen"
+
+msgid "Protection turned off"
+msgstr "Bescherming uitgeschakeld"
+
+msgid "QR code for the authenticator app"
+msgstr "QR-code voor de authenticator-app"
+
+msgid "Questions?"
+msgstr "Vragen?"
+
+msgid "REST API filter"
+msgstr "REST API-filter"
+
+msgid "Rate the plugin"
+msgstr "Beoordeel de plugin"
+
+msgid "Read"
+msgstr "Gelezen"
+
+msgid "Reason"
+msgstr "Reden"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Reden (optioneel, zichtbaar in de geschiedenis)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Reden (verplicht, zichtbaar in de geschiedenis)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Herkent aanmeldingen met een wachtwoord dat bekend is uit datalekken. Deze functie detecteert alleen; het blokkeren gebeurt door een regel die u toevoegt."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Aanbevolen als het account mogelijk is overgenomen: iedereen die het wachtwoord kent, zou als eerste 2FA kunnen instellen. Het huidige wachtwoord werkt dan niet meer en de gebruiker ontvangt per e-mail een resetlink."
+
+msgid "Recommended plan"
+msgstr "Aanbevolen pakket"
+
+msgid "Record attacking addresses"
+msgstr "Aanvallende adressen vastleggen"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "Het vastleggen van aanvallende adressen bewaart, als het is ingeschakeld, 30 dagen het volledige IP-adres (IPv6 als /64-netwerk), het soort gebeurtenis, het aantal gebeurtenissen en het tijdstip van de eerste en laatste, om aanvallen op deze site te herkennen en te stoppen. Gebruikersnamen en de inhoud van verzoeken worden niet bewaard en de lijst wordt nergens naartoe gestuurd. Een beheerder kan de lijst op elk moment verwijderen."
+
+msgid "Recover password"
+msgstr "Wachtwoord herstellen"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "Weigert anonieme verzoeken aan de WordPress-interface, zoals het verzamelen van gebruikersnamen."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Weigert verzoeken die overeenkomen met bekende aanvallen op websites."
+
+msgid "Registration"
+msgstr "Registratie"
+
+msgid "Registration and files"
+msgstr "Registratie en bestanden"
+
+msgid "Registration protection"
+msgstr "Registratiebescherming"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "Registratiebescherming staat nu voor enige tijd elk adres maar één poging toe. Controleer de pogingen onder Diagnose."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "Registratiebescherming bewaart, wanneer ingeschakeld, 30 dagen lang een korte geschiedenis van geblokkeerde registratiepogingen: het tijdstip, een gemaskeerd IP-adres en alleen het domein van het e-mailadres. Limieten voor pogingen worden tot 24 uur opgeslagen als hashes met een sleutel (HMAC), nooit als gewone adressen. Als de optionele Cloudflare Turnstile-controle is ingeschakeld, laadt het registratieformulier een script van Cloudflare, en het controleresultaat en het IP-adres van de bezoeker worden naar Cloudflare gestuurd voor verificatie."
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Remove all trusted devices"
+msgstr "Alle vertrouwde apparaten verwijderen"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "Verwijdert hun 2FA en de vereiste, en beëindigt hun sessies. Gebruik dit alleen als dat gerechtvaardigd is: het account wordt dan alleen door het wachtwoord beschermd."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "Het verwijderen van alle gegevens bij het deïnstalleren blijft uitgeschakeld."
+
+msgid "Renamed admin account"
+msgstr "Account admin hernoemd"
+
+msgid "Request limit"
+msgstr "Limiet voor verzoeken"
+
+msgid "Require 2FA"
+msgstr "2FA vereisen"
+
+msgid "Require 2FA for roles"
+msgstr "2FA vereisen voor rollen"
+
+msgid "Require and send invitation"
+msgstr "Vereisen en uitnodiging verzenden"
+
+msgid "Require setup at next sign-in"
+msgstr "Instelling vereisen bij de volgende aanmelding"
+
+msgid "Required on %1$s by %2$s"
+msgstr "Vereist vanaf %1$s door %2$s"
+
+msgid "Requirement"
+msgstr "Vereiste"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Vereist geldig HTTPS voor het domein en alle subdomeinen. Dit configureert alleen de header; het dient niet in en bevestigt ook niet de opname in een preloadlijst van browsers."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "2FA voor volledige rollen vereisen, met een overgangsperiode, is beschikbaar in Shield PRO. In elke editie kunt u 2FA voor één account vereisen op het tabblad Gebruikers."
+
+msgid "Reset 2FA"
+msgstr "2FA resetten"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Resterende reset- en uitschakelhandelingen in dit uur: %1$d van %2$d."
+
+msgid "Resume the animation"
+msgstr "Animatie hervatten"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Verouderde Free-HSTS behouden"
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Save 2FA policy"
+msgstr "2FA-beleid opslaan"
+
+msgid "Save and continue"
+msgstr "Opslaan en doorgaan"
+
+msgid "Save settings"
+msgstr "Instellingen opslaan"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Sla deze instellingen op als geautoriseerde beheerder."
+
+msgid "Save to a file"
+msgstr "Opslaan in een bestand"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Sla uw back-upcodes op: ze worden maar één keer getoond."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "Voor het opslaan van het beleid hebt u uw huidige wachtwoord nodig, en een actuele code als uw account 2FA gebruikt."
+
+msgid "Saving…"
+msgstr "Opslaan…"
+
+msgid "Scope and price require confirmation"
+msgstr "Omvang en prijs moeten worden bevestigd"
+
+msgid "Search users"
+msgstr "Gebruikers zoeken"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "Zoek in je mailbox naar ‘Netsensai Shield’. Het nieuwste bericht bevat je huidige aanmeldadres en gebruikersnaam."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Geheimen worden versleuteld met een sleutel die is afgeleid van de WordPress-salts. Het wijzigen van de salts maakt elke instelling van een authenticator-app onbruikbaar (gebruikers melden zich dan aan met back-upcodes en stellen 2FA opnieuw in). Voeg NETSENSAI_SHIELD_2FA_KEYS toe aan wp-config.php (wp shield 2fa keygen) en voer daarna wp shield 2fa rekey uit."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "Geheimen kunnen op deze website niet worden versleuteld. Zie de Shield 2FA-instellingen."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "Geheimen kunnen op deze website niet worden versleuteld: definieer NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) of stel unieke WordPress-salts in."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Geheimen gebruiken een sleutel die is afgeleid van de WordPress-salts. Voeg een eigen sleutel toe in wp-config.php (zie Shield 2FA-instellingen)."
+
+msgid "Security"
+msgstr "Beveiliging"
+
+msgid "Security Options"
+msgstr "Beveiligingsopties"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Beveiligingsgebeurtenissen van uw websites gaan naar één monitoringsysteem."
+
+msgid "Security headers"
+msgstr "Beveiligingsheaders"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Beveiligingsheaders voorkomen dat andere sites je pagina’s in een frame tonen (clickjacking), voorkomen dat browsers bestandstypen raden en beperken de gegevens die naar andere sites worden gestuurd. Op HTTPS-pagina’s schakelen ze ook een basis-HSTS in, alleen voor het huidige domein. Op zichzelf blokkeren ze geen cross-site scripting (XSS)-aanvallen."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Bekijk de actuele prijzen in de Netsensai-winkel"
+
+msgid "See how it works"
+msgstr "Bekijk hoe het werkt"
+
+msgid "Select recommended"
+msgstr "Aanbevolen selecteren"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Geselecteerde waarschuwingen beoordeeld door een specialist"
+
+msgid "Send a code by email"
+msgstr "Een code per e-mail verzenden"
+
+msgid "Send the invitation again"
+msgstr "De uitnodiging opnieuw verzenden"
+
+msgid "Send to my e-mail"
+msgstr "Naar mijn e-mail sturen"
+
+msgid "Sending…"
+msgstr "Verzenden…"
+
+msgid "Separate quote"
+msgstr "Aparte offerte"
+
+msgid "Server and browser"
+msgstr "Server en browser"
+
+msgid "Service connection consent"
+msgstr "Toestemming voor verbinding met de dienst"
+
+msgid "Set rules for the server and the browser"
+msgstr "Stel regels in voor de server en de browser"
+
+msgid "Set up 2FA"
+msgstr "2FA instellen"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "Settings and personal data"
+msgstr "Instellingen en persoonsgegevens"
+
+msgid "Settings saved."
+msgstr "Instellingen opgeslagen."
+
+msgid "Setup could not be saved. Try again."
+msgstr "De instelling kon niet worden opgeslagen. Probeer het opnieuw."
+
+msgid "Setup could not be started. Try again."
+msgstr "De instelling kon niet worden gestart. Probeer het opnieuw."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "Instelling is nu vereist voor dit account. De gebruiker moet bij de volgende aanmelding 2FA instellen."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "Instelling is vereist voor dit account, maar de uitnodigingsmail kon niet worden verzonden. Kopieer de link en verstuur deze zelf."
+
+msgid "Setup required"
+msgstr "Instelling vereist"
+
+msgid "Shield 2FA"
+msgstr "Shield 2FA"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "Shield 2FA blijft werken, maar het beveiligingslogboek kon niet worden bijgewerkt, daardoor worden beheerdersacties geregistreerd zonder de uitvoerende gebruiker. De update wordt elk uur opnieuw geprobeerd; controleer de databasebevoegdheden."
+
+msgid "Shield 2FA sections"
+msgstr "Secties van Shield 2FA"
+
+msgid "Shield 2FA settings"
+msgstr "Shield 2FA-instellingen"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Shield 2FA-tabellen niet beschikbaar"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Shield PRO is niet actief. Accounts met 2FA blijven zich daarmee aanmelden. Vereisten per rol en beleidswijzigingen keren terug nadat u de licentie hebt geactiveerd."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Shield PRO heeft nu een licentie op deze website."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Shield stuurt het ook zelf na elke wijziging van je aanmeldadres of gebruikersnaam. Het bevat nooit het wachtwoord."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Shield wordt gemaakt door NETSENSAI. Op onze website vind je informatie over de plugin en onze contactgegevens."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Shield draait alleen op deze website. Een aanmelding op een andere website van het netwerk slaat hier de 2FA-code over, omdat de sessie wordt gedeeld. Activeer Shield voor het hele netwerk."
+
+msgid "Shield sections"
+msgstr "Secties van Shield"
+
+msgid "Show less"
+msgstr "Toon minder"
+
+msgid "Show more"
+msgstr "Toon meer"
+
+msgid "Show plugins"
+msgstr "Plugins tonen"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Laat zien waar de pogingen vandaan komen. Dit blokkeert niets."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Meld u aan met uw gebruikersnaam en wachtwoord. U wordt direct doorgestuurd naar de instelpagina, waar uw eigen QR-code wordt getoond. Scan deze met een authenticator-app, bijvoorbeeld Microsoft Authenticator, Google Authenticator of 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Aanmeldgegevens verzonden"
+
+msgid "Sign-in details were not sent"
+msgstr "Aanmeldgegevens niet verzonden"
+
+msgid "Sign-in without Shield"
+msgstr "Aanmelding zonder Shield"
+
+msgid "Signing in"
+msgstr "Aanmelden"
+
+msgid "Skip to the map"
+msgstr "Direct naar de kaart"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Wie een account overneemt, kan de code van plugins en thema's niet via het dashboard wijzigen."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Iemand die een account heeft overgenomen, voegt in het dashboard eigen code toe."
+
+msgid "Start with the license"
+msgstr "Begin met de licentie"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "De status wordt gelezen zonder een sleutel te openen. Shield toont nooit de sleutel of QR-code van een ander: elke gebruiker stelt de eigen sleutel in."
+
+msgid "Stop fake accounts"
+msgstr "Stop nepaccounts"
+
+msgid "Stop the animation"
+msgstr "Animatie stoppen"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Stopt bots die massaal nepaccounts aanmaken."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Houdt grote golven verkeer tegen voordat ze uw server bereiken. Dit werkt als het verkeer via Cloudflare loopt."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Stopt het raden van wachtwoorden: na een reeks fouten wordt het adres 15 minuten geblokkeerd."
+
+msgid "Subscriber"
+msgstr "Abonnee"
+
+msgid "Success"
+msgstr "Geslaagd"
+
+msgid "Supported PHP"
+msgstr "Ondersteunde PHP-versie"
+
+msgid "Switch to the new phone"
+msgstr "Overschakelen naar de nieuwe telefoon"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Vertelt de browser wat hij moet weigeren, bijvoorbeeld het tonen van uw website binnen een vreemde pagina."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "De DNS-dienst gaf geen duidelijk antwoord. Probeer het later opnieuw."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "Het tabblad Diagnose toont de adressen en het aantal pogingen. De optie legt vast, maar blokkeert niet."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "De QR-code wordt in uw browser aangemaakt. De sleutel wordt naar geen enkele externe dienst verzonden."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "De plugin Two-Factor is actief en verzorgt nog steeds de aanmelding. Een beheerder kan de instellingen ervan in Shield importeren en de plugin daarna deactiveren."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "De plugin Two-Factor is actief en verzorgt nog steeds de aanmelding. Importeer de gegevens in de Shield 2FA-instellingen en deactiveer de plugin daarna."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "De plugin Two-Factor is actief, dus Shield vraagt niemand om een code. %d account met 2FA in Shield meldt zich nu alleen met het wachtwoord aan, tenzij het ook in Two-Factor is ingesteld. Deactiveer een van de twee plugins."
+msgstr[1] "De plugin Two-Factor is actief, dus Shield vraagt niemand om een code. %d accounts met 2FA in Shield melden zich nu alleen met hun wachtwoord aan, tenzij ze ook in Two-Factor zijn ingesteld. Deactiveer een van de twee plugins."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "Het accountwachtwoord alleen werkt nooit via XML-RPC of REST voor gebruikers met 2FA."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Het beheerdersaccount kon niet worden geverifieerd. Er is geen account gewijzigd."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "Het anonieme verzoek wordt geweigerd. Aangemelde gebruikers werken zoals voorheen."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "De browser verandert http in HTTPS en weigert de verouderde objecten en het verwisselde adres."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "De browser maakt alleen verbinding via HTTPS, ook met subdomeinen."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "De browser toont uw website niet binnen een vreemde pagina."
+
+msgid "The check is finished."
+msgstr "De controle is voltooid."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "De controle stuurt alleen de naam van je domein naar de openbare DNS-dienst van Cloudflare."
+
+msgid "The code could not be prepared. Try again."
+msgstr "De code kon niet worden voorbereid. Probeer het opnieuw."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "De code komt niet overeen. Controleer de tijd op uw telefoon en voer de actuele code in."
+
+msgid "The current password is not correct."
+msgstr "Het huidige wachtwoord is onjuist."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "De aangepaste aanmeld-URL vereist vriendelijke permalinks. Zolang die niet zijn ingesteld, blijft de standaard WordPress-aanmelding beschikbaar."
+
+msgid "The daily check is off."
+msgstr "De dagelijkse controle staat uit."
+
+msgid "The daily check is on."
+msgstr "De dagelijkse controle staat aan."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "De database van deze site staat geen veilige wijziging van de gebruikersnaam toe. Er is geen account gewijzigd."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "De standaardgebruikersnaam “admin” is een belangrijk doelwit voor aanvallers. Door dit te wijzigen wordt het voor aanvallers aanzienlijk moeilijker om veelgebruikte aanmeldgegevens te misbruiken. Als de standaardgebruikersnaam admin actief blijft, neemt de kwetsbaarheid voor brute-forceaanvallen toe."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "Het apparaat is verwijderd. Bij de volgende aanmelding is er een code nodig."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "Het e-mailadres van uw account is gewijzigd, dus aanmeldcodes worden niet meer per e-mail verstuurd. Gebruik uw authenticator-app of een back-upcode.\n\nAls u deze wijziging niet zelf heeft doorgevoerd, neem dan nu contact op met de beheerder van de site."
+
+msgid "The e-mail address was not changed."
+msgstr "Het e-mailadres is niet gewijzigd."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "De editor in het dashboard is uitgeschakeld, dus code kan daar niet worden gewijzigd."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "De e-mail kon niet worden verzonden. Gebruik uw authenticator-app of een back-upcode."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "De bestaande bescherming blijft werken. Wijzigingen zijn mogelijk na activering."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "De interface is gesloten, dus de pogingen worden geweigerd."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "Met de licentie krijgt u toegang tot de PRO-instellingen en updates. De sleutel staat in het bericht dat u na de aankoop hebt ontvangen."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "De mailserver heeft het bericht geweigerd. Controleer of het afzenderadres in de e-mailinstellingen van de site bij je mailbox hoort."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "De mailserver heeft het inloggen geweigerd. Controleer de gebruikersnaam en het wachtwoord in de e-mailinstellingen van de site."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "De kaart toont instellingen, niet het resultaat van een test. De bewegende punten zijn voorbeelden, niet uw eigen verkeer."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "Het bericht gaat naar %s, het adres van je account."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "Het bericht is onderweg naar %s. Komt het niet binnen enkele minuten aan, kijk dan in de spammap."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "De naam admin bestaat, dus alleen het wachtwoord moet nog worden geraden."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "De nieuwe telefoon is actief en de oude werkt niet meer. Vertrouwde apparaten en uw overige sessies zijn beëindigd. Sla nu uw nieuwe back-upcodes op — ze worden maar één keer getoond."
+
+msgid "The new rules for user roles now apply."
+msgstr "De nieuwe regels voor gebruikersrollen gelden nu."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "Het oude adres geeft een 404 en u gebruikt uw eigen adres. De optie verbergt de pagina; het raden van wachtwoorden wordt niet beperkt."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "De bewerking kon niet worden bevestigd. Vernieuw de pagina en probeer het opnieuw."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Het wachtwoord van dit account is gewijzigd in een willekeurig wachtwoord en de gebruiker heeft per e-mail een resetlink ontvangen."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Het wachtwoord van dit account is gewijzigd in een willekeurig wachtwoord, maar de resetlink kon niet worden verzonden. Gebruik “Wachtwoordreset verzenden” op het scherm Gebruikers."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "De telefoonwijziging is geannuleerd. Uw huidige app blijft werken."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "De voorkeur kon niet worden opgeslagen. Probeer het opnieuw."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "De vorige app en back-upcodes werken niet meer."
+
+msgid "The previous backup codes no longer work."
+msgstr "De vorige back-upcodes werken niet meer."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "Het verzoek is mislukt. Vernieuw de pagina en probeer het opnieuw."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "De tweede aanmeldstap kon niet worden gestart. Probeer het opnieuw."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "De server toont de lijst niet. Een bestand waarvan het exacte adres bekend is, kan nog steeds worden geopend."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Het aanmeldformulier is verlopen. Meld u opnieuw aan."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "De site kan geen verbinding maken met de mailserver. Controleer het adres, de poort en de versleuteling in de e-mailinstellingen van de site."
+
+msgid "The username could not be changed. Please retry."
+msgstr "De gebruikersnaam kon niet worden gewijzigd. Probeer het opnieuw."
+
+msgid "The very first visit may still start with http."
+msgstr "Het allereerste bezoek kan nog met http beginnen."
+
+msgid "The way around is closed too."
+msgstr "Ook deze omweg is afgesloten."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Hun sessies en vertrouwde apparaten worden beëindigd en de sleutel van hun app wordt verwijderd. Ze moeten bij de volgende aanmelding opnieuw 2FA instellen."
+
+msgid "There has been no full check yet."
+msgstr "Er is nog geen volledige controle geweest."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "Er is geen account met de naam admin. De aanvaller moet ook de naam raden."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "Deze opties veranderen het uiterlijk van de website niet, maar bij sommige moet u de website na het opslaan controleren."
+
+msgid "This account already has 2FA."
+msgstr "Dit account heeft al 2FA."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Dit account heeft geen 2FA en geen vereiste die uitgeschakeld kan worden."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Dit account heeft geen actieve 2FA om te resetten."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Dit account gebruikt tweestapsaanmelding. Meld u aan via de aanmeldpagina of gebruik een toepassingswachtwoord voor integraties."
+
+msgid "This device is no longer on the list."
+msgstr "Dit apparaat staat niet meer op de lijst."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Dit bericht bevat geen sleutel, code of QR-code. Niemand, ook beheerders niet, kan uw sleutel zien."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Dit bericht is gegenereerd door Netsensai Shield op verzoek van een beheerder van de website."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Deze pagina voert geen externe beveiligingsscan uit. De werking van headers, Apache-regels en het lidmaatschap van de preloadlijst worden hier niet geverifieerd."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Deze pagina wordt beschermd door NETSENSAI Shield."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Deze aanmeldstap is verlopen. Meld u opnieuw aan."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Deze aanmelding is al voltooid of verlopen. Meld u opnieuw aan."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Deze site heeft geen werkende e-mailinstelling. Zoek bij Plugins > Plugin toevoegen naar ‘SMTP’, installeer zo’n plugin en vul de gegevens van je mailbox in."
+
+msgid "This site no longer uses the license."
+msgstr "Deze website gebruikt de licentie niet meer."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Deze stap wordt beschikbaar nadat de licentie is geactiveerd. Bescherming die al werkt, blijft ingeschakeld."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Deze gebruikersnaam is al in gebruik. Er is geen account gewijzigd."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "De rol van deze gebruiker vereist 2FA, dus de instelling wordt na de overgangsperiode opnieuw gevraagd."
+
+msgid "Threat notifications"
+msgstr "Dreigingsmeldingen"
+
+msgid "To replace: %d"
+msgstr "Te vervangen: %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "Te veel pogingen voor deze aanmelding. Meld u opnieuw aan."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "Te veel wijzigingen van dit soort in het afgelopen uur. Probeer het later opnieuw."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "Er worden te veel codes tegelijk gecontroleerd. Wacht even en probeer het opnieuw."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "Er zijn te veel codes verzonden. Wacht enkele minuten of gebruik een andere methode."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "Te veel mislukte codes (%1$d). De aanmelding is vergrendeld. Probeer het over %2$s opnieuw."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "Te veel mislukte aanmeldpogingen. Wacht 15 minuten en probeer het opnieuw."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "Te veel onjuiste pogingen. Wacht enkele minuten en probeer het opnieuw."
+
+msgid "Traffic through Cloudflare"
+msgstr "Verkeer via Cloudflare"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Dit apparaat %d dag vertrouwen"
+msgstr[1] "Dit apparaat %d dagen vertrouwen"
+
+msgid "Trust this device for 30 days"
+msgstr "Dit apparaat vertrouwen voor 30 dagen"
+
+msgid "Trusted devices"
+msgstr "Vertrouwde apparaten"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Vertrouwde apparaten (dagen, 0 = uit)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Vertrouwde apparaten vereisen HTTPS, daarom zijn ze op deze website voorlopig uitgeschakeld."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "De vertrouwde apparaten van dit account zijn verwijderd. Bij de volgende aanmelding is een code nodig."
+
+msgid "Trusted devices removed"
+msgstr "Vertrouwde apparaten verwijderd"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Vertrouwde apparaten verwijderd door een beheerder"
+
+msgid "Trusted devices were forgotten."
+msgstr "Vertrouwde apparaten zijn vergeten."
+
+msgid "Trusted since"
+msgstr "Vertrouwd sinds"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel of Authenticated Origin Pulls. Niemand omzeilt Cloudflare door rechtstreeks verbinding te maken met de server."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Zet het aan in Cloudflare onder DNS en voeg daarna het DS-record toe bij het bedrijf waar je het domein hebt gekocht."
+
+msgid "Turn off 2FA"
+msgstr "2FA uitschakelen"
+
+msgid "Turn off email codes"
+msgstr "E-mailcodes uitschakelen"
+
+msgid "Turn off two-factor sign-in"
+msgstr "Tweestapsaanmelding uitschakelen"
+
+msgid "Turn on email codes"
+msgstr "E-mailcodes inschakelen"
+
+msgid "Turn on two-factor sign-in"
+msgstr "Tweestapsaanmelding inschakelen"
+
+msgid "Turned off"
+msgstr "Gedeactiveerd"
+
+msgid "Turned off by the user"
+msgstr "Uitgeschakeld door de gebruiker"
+
+msgid "Turned off: %s."
+msgstr "Uitgeschakeld: %s."
+
+msgid "Turned on"
+msgstr "Ingeschakeld"
+
+msgid "Turned on: %s."
+msgstr "Ingeschakeld: %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "Voor het uitschakelen is uw wachtwoord nodig. Dat doet u op het tabblad Bescherming."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Turnstile controleert wie het formulier verstuurt. Bots vallen af, een mens komt erdoor."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Turnstile is een gratis hulpmiddel van Cloudflare dat controleert of een formulier door een mens of een bot wordt verstuurd."
+
+msgid "Turnstile secret key"
+msgstr "Geheime Turnstile-sleutel"
+
+msgid "Turnstile site key"
+msgstr "Turnstile-sitesleutel"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "Instelling van tweestapsaanmelding is vereist voor dit account, maar die kan niet worden gestart: deze website heeft geen bruikbare versleutelingssleutel. Een beheerder moet NETSENSAI_SHIELD_2FA_KEYS definiëren in wp-config.php."
+
+msgid "Two-factor setup is required for this account."
+msgstr "Instelling van tweestapsaanmelding is vereist voor dit account."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "Instelling van tweestapsaanmelding is vereist voor dit account. Meld u via de aanmeldpagina aan om deze in te stellen."
+
+msgid "Two-factor sign-in"
+msgstr "Tweestapsaanmelding"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "Tweestapsaanmelding (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "Tweestapsaanmelding (2FA): gebruikerstabel, uitnodigingen, vertrouwde apparaten"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "Tweestapsaanmelding (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "Tweestapsaanmelding vraagt na uw wachtwoord om een code van uw telefoon. Het werkt met Google Authenticator, Microsoft Authenticator, Authy, 1Password en andere TOTP-apps."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "Tweestapsaanmelding vraagt na uw wachtwoord om een code van uw telefoon. Het werkt met Microsoft Authenticator, Google Authenticator, 2FAS en andere TOTP-apps."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "Tweestapsaanmelding is al ingeschakeld voor dit account."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "Tweestapsaanmelding is uitgeschakeld voor uw account."
+
+msgid "Two-factor sign-in is on."
+msgstr "Tweestapsaanmelding is ingeschakeld."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "Tweestapsaanmelding is ingeschakeld. Sla nu uw back-upcodes op — ze worden maar één keer getoond."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "Tweestapsaanmelding is vereist voor uw account. Gebruik “Telefoon wijzigen” of vraag een beheerder om het te resetten."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "De instellingen voor tweestapsaanmelding zijn behouden zodat het account beschermd blijft. De gebruiker of een beheerder kan ze uitschakelen."
+
+msgid "Two-factor sign-in turned off"
+msgstr "Tweestapsaanmelding uitgeschakeld"
+
+msgid "Two-factor sign-in turned on"
+msgstr "Tweestapsaanmelding ingeschakeld"
+
+msgid "Two-factor sign-in was reset"
+msgstr "Tweestapsaanmelding is gereset"
+
+msgid "Two-step sign-in"
+msgstr "Tweestapsaanmelding"
+
+msgid "Unknown device"
+msgstr "Onbekend apparaat"
+
+msgid "Unknown language choice."
+msgstr "Onbekende taalkeuze."
+
+msgid "Unknown update source"
+msgstr "Onbekende updatebron"
+
+msgid "Unread: %d"
+msgstr "Ongelezen: %d"
+
+msgid "Up to date."
+msgstr "Up-to-date."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "Up-to-date. De laatste versie is van %s."
+
+msgid "Update available"
+msgstr "Update beschikbaar"
+
+msgid "Update waiting"
+msgstr "Update beschikbaar"
+
+msgid "Updates"
+msgstr "Updates"
+
+msgid "Updates close known holes."
+msgstr "Updates dichten bekende lekken."
+
+msgid "Updates from its author"
+msgstr "Updates van de maker"
+
+msgid "Updates waiting: %d"
+msgstr "Wachtende updates: %d"
+
+msgid "Usage rights"
+msgstr "Gebruiksrechten"
+
+msgid "Use a backup code"
+msgstr "Een back-upcode gebruiken"
+
+msgid "Use a code sent by email"
+msgstr "Een per e-mail verzonden code gebruiken"
+
+msgid "Use the authenticator app"
+msgstr "De authenticator-app gebruiken"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Gebruik de gegevens hieronder bij je volgende aanmelding. De vorige werken niet meer."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Nuttig als klanten een account kunnen aanmaken op de website of in de winkel. Sla deze stap anders over."
+
+msgid "User"
+msgstr "Gebruiker"
+
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+msgid "Users"
+msgstr "Gebruikers"
+
+msgid "Verify"
+msgstr "Verifiëren"
+
+msgid "Version %s is available."
+msgstr "Versie %s is beschikbaar."
+
+msgid "View plans"
+msgstr "Pakketten bekijken"
+
+msgid "Visible"
+msgstr "Zichtbaar"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Bezoekers kunnen niet door de mappen op uw server bladeren."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Bezoekers maken verbinding met Cloudflare, en alleen Cloudflare maakt verbinding met uw server."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Bezoekers zien geen technische meldingen van de server."
+
+msgid "WAF firewall"
+msgstr "WAF-firewall"
+
+msgid "Warning"
+msgstr "Waarschuwing"
+
+msgid "Warning:"
+msgstr "Waarschuwing:"
+
+msgid "Wazuh monitoring"
+msgstr "Wazuh-monitoring"
+
+msgid "Website"
+msgstr "Website"
+
+msgid "Website address"
+msgstr "Websiteadres"
+
+msgid "What does PRO add?"
+msgstr "Wat voegt PRO toe?"
+
+msgid "When"
+msgstr "Wanneer"
+
+msgid "When bots still fill in the registration form."
+msgstr "Als bots het registratieformulier toch blijven invullen."
+
+msgid "When older content still uses http addresses."
+msgstr "Als oudere inhoud nog http-adressen gebruikt."
+
+msgid "When several people work on the site."
+msgstr "Als meerdere mensen aan de site werken."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "Als het domein op de lijst van browsers staat, is zelfs het eerste bezoek versleuteld. De optie bereidt het domein voor; u dient het zelf in."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "Als je ook subdomeinen hebt, bijvoorbeeld een webshop."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "Als je de plugin verwijdert, blijven de instellingen in WordPress staan. Na een nieuwe installatie werkt alles weer als voorheen."
+
+msgid "When you want to know where the attempts come from."
+msgstr "Als je wilt weten waar de pogingen vandaan komen."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "Als je wilt zien of het aantal aanvallen groeit."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Of deze PHP-versie nog beveiligingsupdates krijgt. U kunt de versie wijzigen bij uw hostingprovider."
+
+msgid "Will be saved:"
+msgstr "Dit wordt opgeslagen:"
+
+msgid "With this option"
+msgstr "Met deze optie"
+
+msgid "Withdrawn"
+msgstr "Teruggetrokken"
+
+msgid "Without this option"
+msgstr "Zonder deze optie"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "WordPress kon het bericht niet versturen. Sla de gegevens op in een bestand."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "WordPress heeft interfaces die veel websites niet nodig hebben. Laat alleen aan staan wat u gebruikt."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "WordPress heeft nog niet naar updates gezocht."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "WordPress heeft voor het laatst naar updates gezocht: %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "WordPress hoort twee keer per dag naar updates te zoeken, maar heeft dat al meer dan 3 dagen niet gedaan. Mogelijk werken de geplande taken niet."
+
+msgid "WordPress up to date"
+msgstr "WordPress is bijgewerkt"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "WordPress.org heeft deze plugin gesloten vanwege een beveiligingsprobleem."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "WordPress.org heeft deze plugin op %s gesloten vanwege een beveiligingsprobleem."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "WordPress.org heeft deze plugin op %s gesloten."
+
+msgid "WordPress.org closed this plugin."
+msgstr "WordPress.org heeft deze plugin gesloten."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "WordPress.org heeft niet alle vragen beantwoord. De eerdere resultaten blijven staan. Probeer het later opnieuw."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "WordPress.org heeft een andere plugin met dezelfde mapnaam: %s. Een update zou uw plugin daardoor vervangen. Hernoem de map van uw plugin of vraag de maker om advies."
+
+msgid "Works with Cloudflare"
+msgstr "Werkt met Cloudflare"
+
+msgid "Worth turning on"
+msgstr "Aan te raden"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Noteer het nieuwe adres voordat u het dashboard verlaat. Het oude werkt dan niet meer."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Schrijft een Apache-regel waar dit wordt ondersteund. De server moet .htaccess-overschrijvingen toestaan; controleer de respons afzonderlijk."
+
+msgid "XML-RPC blocked"
+msgstr "XML-RPC geblokkeerd"
+
+msgid "You already have in Free"
+msgstr "Dit heb je al in Free"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "U bent niet gemachtigd om de tweestapsaanmelding van deze gebruiker te beheren."
+
+msgid "You are not allowed to perform this action."
+msgstr "U bent niet gemachtigd om deze handeling uit te voeren."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Je hebt deze pagina via Access geopend. Controleer apart of het ook wp-login.php dekt."
+
+msgid "You cannot sign in?"
+msgstr "Kun je je niet aanmelden?"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "Je kiest de rollen die 2FA moeten gebruiken en geeft mensen tijd om het in te stellen."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "Je hebt de telefoon met de aanmeldcodes niet"
+
+msgid "You do not remember the login address"
+msgstr "Je weet het aanmeldadres niet meer"
+
+msgid "You do not remember the password"
+msgstr "Je weet het wachtwoord niet meer"
+
+msgid "You have signed in. You can continue your work."
+msgstr "U bent aangemeld. U kunt verder werken."
+
+msgid "You have unsaved changes."
+msgstr "U hebt niet-opgeslagen wijzigingen."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "U hebt niet-opgeslagen wijzigingen. Wilt u de taal wijzigen en deze verwerpen?"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "U wordt op de hoogte van een dreiging zonder het paneel te openen."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "U moet zijn aangemeld om dit eindpunt te openen."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "U hebt een gratis Cloudflare-account en twee sleutels nodig. Uw website hoeft niet via Cloudflare te lopen. Turnstile stuurt gegevens van bezoekers naar Cloudflare, dus vermeld het in uw privacybeleid."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "U ziet dat iemand het probeert, maar niet waarvandaan."
+
+msgid "Your access details"
+msgstr "Uw toegangsgegevens"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Je account heeft geen geldig e-mailadres. Voeg het toe in je WordPress-profiel."
+
+msgid "Your account is now protected by its password only."
+msgstr "Uw account wordt nu alleen door het wachtwoord beschermd."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Uw account vereist nu bij elke aanmelding een code."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Uw account is 5 minuten vergrendeld. Als u dit niet was, wijzig dan uw wachtwoord."
+
+msgid "Your backup codes"
+msgstr "Uw back-upcodes"
+
+msgid "Your current plan"
+msgstr "Uw huidige pakket"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Je nieuwe aanmeldgegevens zijn onderweg naar je e-mailadres."
+
+msgid "Your other sessions were ended."
+msgstr "Je andere sessies zijn beëindigd."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "Uw eigen account heeft geen tweestapsaanmelding, dus alleen uw wachtwoord beschermt deze handelingen. Schakel 2FA in voor uw account."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Uw wachtwoord is gewijzigd, dus elk apparaat heeft weer een code nodig."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Uw wachtwoord is niet opgenomen in deze e-mail. Netsensai Shield verstuurt nooit wachtwoorden, tokens of sessiegegevens."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Uw rol vereist tweestapsaanmelding. Stel deze in binnen %d dag."
+msgstr[1] "Uw rol vereist tweestapsaanmelding. Stel deze in binnen %d dagen."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Uw aanmeldcode is: %1$s\n\nDeze is %2$d minuten geldig en kan één keer worden gebruikt. Als u niet hebt geprobeerd zich aan te melden, wijzig dan uw wachtwoord."
+
+msgid "Your sign-in details"
+msgstr "Je aanmeldgegevens"
+
+msgid "Your sign-in details have changed"
+msgstr "Je aanmeldgegevens zijn gewijzigd"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Je aanmeldgegevens zijn gewijzigd, maar WordPress kon het bericht niet verzenden. Sla ze op in een bestand op het tabblad Hulp."
+
+msgid "Your site"
+msgstr "Uw website"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Uw website binnen een vreemde pagina"
+
+msgid "Your store"
+msgstr "Uw winkel"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] Tweestapsaanmelding instellen"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Aanmeldcode"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] Aanmeldcodes per e-mail uitgeschakeld"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Toegangsgegevens website"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Je aanmeldgegevens zijn gewijzigd"
+
+msgid "already configured in Shield"
+msgstr "al ingesteld in Shield"
+
+msgid "attack (example)"
+msgstr "aanval (voorbeeld)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "authenticator-app niet ingeschakeld in Two-Factor"
+
+msgid "backup codes"
+msgstr "back-upcodes"
+
+msgid "changed"
+msgstr "gewijzigd"
+
+msgid "create new codes soon"
+msgstr "binnenkort nieuwe codes aanmaken"
+
+msgid "database write failed"
+msgstr "schrijven naar de database is mislukt"
+
+msgid "imported before; a later reset stays in force"
+msgstr "eerder geïmporteerd; een latere reset blijft van kracht"
+
+msgid "invalid authenticator key"
+msgstr "ongeldige sleutel van de authenticator-app"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "apr"
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "aug"
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "dec"
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "feb"
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "jan"
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "jul"
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "jun"
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "mrt"
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "mei"
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "nov"
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "okt"
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "sep"
+
+msgctxt "month name"
+msgid "April"
+msgstr "april"
+
+msgctxt "month name"
+msgid "August"
+msgstr "augustus"
+
+msgctxt "month name"
+msgid "December"
+msgstr "december"
+
+msgctxt "month name"
+msgid "February"
+msgstr "februari"
+
+msgctxt "month name"
+msgid "January"
+msgstr "januari"
+
+msgctxt "month name"
+msgid "July"
+msgstr "juli"
+
+msgctxt "month name"
+msgid "June"
+msgstr "juni"
+
+msgctxt "month name"
+msgid "March"
+msgstr "maart"
+
+msgctxt "month name"
+msgid "May"
+msgstr "mei"
+
+msgctxt "month name"
+msgid "November"
+msgstr "november"
+
+msgctxt "month name"
+msgid "October"
+msgstr "oktober"
+
+msgctxt "month name"
+msgid "September"
+msgstr "september"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "geen authenticator-app (alleen e-mail of back-upcodes) — 2FA moet in Shield worden ingesteld"
+
+msgid "no encryption key configured"
+msgstr "geen versleutelingssleutel ingesteld"
+
+msgid "not known"
+msgstr "onbekend"
+
+msgid "off"
+msgstr "uit"
+
+msgid "on"
+msgstr "aan"
+
+msgid "temporarily locked"
+msgstr "tijdelijk vergrendeld"
+
+msgid "turned off"
+msgstr "gedeactiveerd"
+
+msgid "user no longer exists"
+msgstr "gebruiker bestaat niet meer"
+
+msgid "visitors"
+msgstr "bezoekers"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "vr"
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "ma"
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "za"
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "zo"
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "do"
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "di"
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "wo"
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "vrijdag"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "maandag"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "zaterdag"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "zondag"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "donderdag"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "dinsdag"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "woensdag"

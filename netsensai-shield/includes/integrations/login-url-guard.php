@@ -24,6 +24,8 @@ if ( ! function_exists( 'ns_shield_req_parts' ) ) {
 			? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash
 			: '/';
 
+		// "//wp-admin/" would parse as a host with an empty path; collapse the leading slashes first.
+		$uri_raw = '/' . ltrim( $uri_raw, '/' );
 		$path = (string) wp_parse_url( $uri_raw, PHP_URL_PATH );
 		$path = $path === '' ? '/' : $path;
 
@@ -50,25 +52,43 @@ if ( ! function_exists( 'ns_shield_req_parts' ) ) {
 /** Czy ścieżka jest pod /wp-admin (prefiks)? */
 if ( ! function_exists( 'ns_shield_is_wp_admin_path' ) ) {
 	function ns_shield_is_wp_admin_path( string $path ): bool {
-		return ( $path === '/wp-admin' ) || ( strpos( $path, '/wp-admin/' ) === 0 );
+		foreach ( ns_shield_guard_base_paths() as $base ) {
+			$admin = $base . '/wp-admin';
+			if ( $path === $admin || strpos( $path, $admin . '/' ) === 0 ) { return true; }
+		}
+		return false;
 	}
+}
+
+/** Configured installation/site paths; never derive these from the Host header. */
+function ns_shield_guard_base_paths(): array {
+	$urls = array( (string) get_option( 'siteurl' ), home_url( '/' ) );
+	if ( is_multisite() ) { $urls[] = network_site_url( '/' ); }
+	return array_values( array_unique( array_map( static function ( $url ) {
+		return rtrim( ns_shield_normalize_url_path( $url ), '/' );
+	}, $urls ) ) );
+}
+
+function ns_shield_guard_admin_allowlist( bool $assets = false ): array {
+	$names = array( 'admin-ajax.php', 'admin-post.php' );
+	if ( $assets ) { $names = array_merge( $names, array( 'load-scripts.php', 'load-styles.php' ) ); }
+	$paths = array();
+	foreach ( ns_shield_guard_base_paths() as $base ) {
+		foreach ( $names as $name ) { $paths[] = $base . '/wp-admin/' . $name; }
+	}
+	return array_values( array_unique( $paths ) );
 }
 
 /** Jeden „fabryczny” zestaw login-paths (statyczny cache) */
 if ( ! function_exists( 'ns_shield_default_login_paths' ) ) {
 	function ns_shield_default_login_paths(): array {
-		static $paths = null;
-		if ( $paths !== null ) {
-			return $paths;
+		$paths = array();
+		foreach ( ns_shield_guard_base_paths() as $base ) {
+			foreach ( array( 'wp-login.php', 'wp_login.php', 'login.php', 'wp-login', 'wp_login', 'login' ) as $name ) {
+				$paths[] = $base . '/' . $name;
+			}
 		}
-		return $paths = array(
-			'/wp-login.php',
-			'/wp_login.php',
-			'/login.php',
-			'/wp-login',
-			'/wp_login',
-			'/login',
-		);
+		return array_values( array_unique( $paths ) );
 	}
 }
 
@@ -133,7 +153,7 @@ if ( ! function_exists( 'ns_shield_get_custom_login_path_norm' ) ) {
 			$slug = 'mysecurelogin';
 		}
 
-		$path = '/' . $slug;
+		$path = (string) wp_parse_url( home_url( '/' . $slug ), PHP_URL_PATH );
 		$path = preg_replace( '#/+#', '/', $path );
 		$path = strtolower( urldecode( $path ) );
 
@@ -157,16 +177,12 @@ if ( ! function_exists( 'ns_shield_login_post_has_custom_referrer' ) ) {
 
 		$candidates = array();
 
-		if ( isset( $_SERVER['HTTP_REFERER'] ) ) {
+		if ( isset( $_SERVER['HTTP_REFERER'] ) && is_string( $_SERVER['HTTP_REFERER'] ) ) {
 			$candidates[] = esc_url_raw( wp_unslash( $_SERVER['HTTP_REFERER'] ) ); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash
 		}
 
-		if ( isset( $_POST['_wp_http_referer'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Missing
+		if ( isset( $_POST['_wp_http_referer'] ) && is_string( $_POST['_wp_http_referer'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Missing
 			$candidates[] = esc_url_raw( wp_unslash( $_POST['_wp_http_referer'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Missing
-		}
-
-		if ( isset( $_REQUEST['redirect_to'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-			$candidates[] = esc_url_raw( wp_unslash( $_REQUEST['redirect_to'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
 		}
 
 		foreach ( $candidates as $candidate ) {
@@ -174,6 +190,16 @@ if ( ! function_exists( 'ns_shield_login_post_has_custom_referrer' ) ) {
 				continue;
 			}
 
+			$parts = wp_parse_url( $candidate );
+			$home = wp_parse_url( home_url( '/' ) );
+			if ( ! is_array( $parts ) || isset( $parts['user'] ) || isset( $parts['pass'] ) ) { continue; }
+			if ( isset( $parts['host'] ) ) {
+				$scheme = strtolower( $parts['scheme'] ?? '' );
+				$home_scheme = strtolower( $home['scheme'] ?? '' );
+				if ( $scheme !== $home_scheme || strtolower( $parts['host'] ) !== strtolower( $home['host'] ?? '' )
+					|| ( $parts['port'] ?? ( $scheme === 'https' ? 443 : 80 ) ) !== ( $home['port'] ?? ( $home_scheme === 'https' ? 443 : 80 ) ) ) { continue; }
+			} elseif ( strpos( $candidate, '/' ) !== 0 || strpos( $candidate, '//' ) === 0 ) { continue; }
+			// This is a compatibility routing hint, never authentication or a rate limit.
 			$path = ns_shield_normalize_url_path( $candidate );
 
 			if ( $path === $custom_path ) {
@@ -209,8 +235,8 @@ if ( ! function_exists( 'ns_shield_is_allowed_custom_login_post' ) ) {
 			return false;
 		}
 
-		$has_login = isset( $_POST['log'] ) && trim( (string) wp_unslash( $_POST['log'] ) ) !== ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Only checks whether the login is non-empty; it is not stored or output.
-		$has_pass  = isset( $_POST['pwd'] ) && (string) wp_unslash( $_POST['pwd'] ) !== ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Password is only checked for non-emptiness and must not be sanitized, stored, or output.
+		$has_login = isset( $_POST['log'] ) && trim( (string) wp_unslash( $_POST['log'] ) ) !== ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Reviewed (K1): presence check only; credentials go to core unaltered (no nonce on the core login form).
+		$has_pass  = isset( $_POST['pwd'] ) && (string) wp_unslash( $_POST['pwd'] ) !== ''; // phpcs:ignore WordPress.Security.NonceVerification.Missing, WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Reviewed (K1): presence check only; a password must never be sanitized.
 		$has_test  = isset( $_POST['testcookie'] ) || isset( $_COOKIE['wordpress_test_cookie'] ); // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Standard login routing check; it does not change state.
 
 		if ( ! $has_login || ! $has_pass || ! $has_test ) {
@@ -306,12 +332,7 @@ function ns_shield_login_url_admin_blocker_early() {
 	}
 
 	// whitelist dla endpointów, które mają działać bez logowania
-	$allow = array(
-		'/wp-admin/admin-ajax.php',
-		'/wp-admin/admin-post.php',
-		'/wp-admin/load-scripts.php',
-		'/wp-admin/load-styles.php',
-	);
+	$allow = ns_shield_guard_admin_allowlist( true );
 
 	$extra = (array) apply_filters( 'ns_shield_wp_admin_allowlist', array() );
 	if ( $extra ) {
@@ -331,22 +352,12 @@ add_action( 'init', 'ns_shield_login_url_admin_blocker_early', 0 );
  *  C. Brandowany blok (403/404) – z wariantami dla CLI/JSON/HTML
  *  ======================= */
 function ns_shield_die_404_brand( string $reason = '', array $ctx = array() ) {
-	// Przygotuj bezpieczne źródła (przed ewentualnymi logami)
-	$req_uri = isset( $_SERVER['REQUEST_URI'] )
-		? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.MissingUnslash
-		: '';
-
-	if ( defined( 'NS_SHIELD_SOFT_MODE' ) && NS_SHIELD_SOFT_MODE ) {
-		if ( defined( 'WP_DEBUG_LOG' ) && WP_DEBUG_LOG ) {
-			// phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
-			error_log(
-				'NS-SHIELD soft 404: ' .
-				$req_uri .
-				' reason=' . $reason . ' ctx=' . wp_json_encode( $ctx, JSON_UNESCAPED_SLASHES )
-			);
-		}
-		return;
-	}
+    // Request URLs, referrers, addresses and context can contain recovery secrets.
+    // Diagnostics are reason codes only, explicitly enabled by the server operator.
+    if ( defined( 'NS_SHIELD_DEBUG_404' ) && NS_SHIELD_DEBUG_404 && defined( 'WP_DEBUG_LOG' ) && WP_DEBUG_LOG ) {
+        error_log( 'NS-SHIELD block: ' . substr( sanitize_key( $reason ), 0, 60 ) ); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Off by default: needs NS_SHIELD_DEBUG_404 and WP_DEBUG_LOG set by the server operator; writes a reason code only.
+    }
+    if ( defined( 'NS_SHIELD_SOFT_MODE' ) && NS_SHIELD_SOFT_MODE ) { return; }
 
 	list( $path, $method ) = ns_shield_req_parts();
 
@@ -357,23 +368,6 @@ function ns_shield_die_404_brand( string $reason = '', array $ctx = array() ) {
 		nocache_headers();
 	}
 
-	// Log (opcjonalny)
-	if ( defined( 'WP_DEBUG_LOG' ) && WP_DEBUG_LOG ) {
-		$referer = isset( $_SERVER['HTTP_REFERER'] ) ? esc_url_raw( wp_unslash( $_SERVER['HTTP_REFERER'] ) ) : '';
-		$ip      = filter_input( INPUT_SERVER, 'REMOTE_ADDR', FILTER_VALIDATE_IP ) ?: '';
-
-		// phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log
-		error_log( sprintf(
-			'NS-SHIELD block: status=%d reason=%s path=%s method=%s referer=%s ip=%s ctx=%s',
-			http_response_code(),
-			( $reason ?: '-' ),
-			$path,
-			$method,
-			( $referer !== '' ? $referer : '-' ),
-			( $ip !== '' ? $ip : '-' ),
-			wp_json_encode( $ctx, JSON_UNESCAPED_SLASHES )
-		) );
-	}
 
 	// HEAD/OPTIONS – pusta odpowiedź
 	if ( $method === 'HEAD' ) {
@@ -398,7 +392,7 @@ function ns_shield_die_404_brand( string $reason = '', array $ctx = array() ) {
 		}
 		echo wp_json_encode( array(
 			'status'  => 'forbidden',
-			'message' => 'Netsensai-Shield protects this site',
+			'message' => __( 'Netsensai-Shield protects this site', 'netsensai-shield' ),
 		) );
 		exit;
 	}
@@ -408,16 +402,14 @@ function ns_shield_die_404_brand( string $reason = '', array $ctx = array() ) {
 		if ( ! headers_sent() ) {
 			header( 'Content-Type: text/plain; charset=UTF-8' );
 		}
-		echo "Netsensai-Shield protects this site\n";
+		echo esc_html__( 'Netsensai-Shield protects this site', 'netsensai-shield' ) . "\n";
 		exit;
 	}
 
 	// Przeglądarka – estetyczna strona (bez ujawniania $reason w produkcji)
 	$logo_url_esc = esc_url( ns_shield_get_logo_url() );
 
-	$debug_forced  = ( isset( $_GET['ns_shield_debug'] ) && $_GET['ns_shield_debug'] === '1' ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-	$debug_flag    = ( ( defined( 'WP_DEBUG' ) && WP_DEBUG ) || ( defined( 'NS_SHIELD_DEBUG_404' ) && NS_SHIELD_DEBUG_404 ) || $debug_forced );
-	$debug_enabled = ( ! ns_shield_is_default_login_path( $path ) && $debug_flag && ( current_user_can( 'manage_options' ) || $debug_forced ) );
+	$debug_enabled = defined( 'NS_SHIELD_DEBUG_404' ) && NS_SHIELD_DEBUG_404 && current_user_can( 'manage_options' );
 
 	if ( ! headers_sent() ) {
 		header( 'Content-Type: text/html; charset=' . get_bloginfo( 'charset' ) );
@@ -460,11 +452,6 @@ function ns_shield_die_404_brand( string $reason = '', array $ctx = array() ) {
 	exit;
 }
 
-/** Wsteczna kompatybilność – alias */
-function ns_shield_render_guard_404( $reason = '' ) {
-	ns_shield_die_404_brand( $reason, array( 'origin' => 'render_guard_404' ) );
-}
-
 /** =======================
  *  D. Strażnik /wp-admin + wp-login.php
  *  ======================= */
@@ -490,10 +477,7 @@ function ns_shield_login_url_guard_blocker() {
 
 	// /wp-admin dla gościa (z whitelistą)
 	if ( ! is_user_logged_in() && ns_shield_is_wp_admin_path( $path ) ) {
-		$allow = array(
-			'/wp-admin/admin-ajax.php',
-			'/wp-admin/admin-post.php',
-		);
+		$allow = ns_shield_guard_admin_allowlist();
 
 		$extra = (array) apply_filters( 'ns_shield_wp_admin_allowlist', array() );
 		if ( $extra ) {
@@ -507,16 +491,17 @@ function ns_shield_login_url_guard_blocker() {
 		ns_shield_die_404_brand( 'guest_wp_admin', array( 'request_path' => $path, 'rule' => 'wp-admin-block' ) );
 	}
 
-	// Wejście na domyślne loginy
-	if ( $is_default_login ) {
-
-		// 0) specjalny przypadek: checkemail=... → przekieruj na custom slug i ZAKOŃCZ
-		if ( isset( $_GET['checkemail'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-			$val  = sanitize_text_field( wp_unslash( $_GET['checkemail'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-			$slug = function_exists( 'ns_shield_get_custom_slug' ) ? ns_shield_get_custom_slug() : 'mysecurelogin';
-			wp_safe_redirect( add_query_arg( 'checkemail', $val, home_url( '/' . $slug ) ) );
-			exit;
+	// With registration off, core sends wp-signup.php and wp-register.php to wp_registration_url(), which carries the custom address.
+	if ( ! is_multisite() && ! get_option( 'users_can_register' ) ) {
+		foreach ( ns_shield_guard_base_paths() as $base ) {
+			if ( in_array( $path, array( $base . '/wp-signup.php', $base . '/wp-register.php' ), true ) ) {
+				ns_shield_die_404_brand( 'registration_closed', array( 'request_path' => $path ) );
+			}
 		}
+	}
+
+	// Wejście na domyślne loginy. checkemail is not redirected: that would show the custom address to anyone (core's own flows already land there).
+	if ( $is_default_login ) {
 
 		// 1) wylogowanie – pokaż blok
 		$loggedout = isset( $_GET['loggedout'] ) ? sanitize_text_field( wp_unslash( $_GET['loggedout'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended, WordPress.Security.ValidatedSanitizedInput.MissingUnslash
@@ -559,12 +544,10 @@ function ns_shield_lock_default_wp_login() {
 		return;
 	}
 
-	// wylogowanie → redirect na custom
+	// wylogowanie → blok: a redirect would show the custom address (core's logout already goes there through wp_login_url()).
 	$loggedout = isset( $_GET['loggedout'] ) ? sanitize_text_field( wp_unslash( $_GET['loggedout'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended, WordPress.Security.ValidatedSanitizedInput.MissingUnslash
 	if ( $loggedout === 'true' ) {
-		$slug = function_exists( 'ns_shield_get_custom_slug' ) ? ns_shield_get_custom_slug() : 'mysecurelogin';
-		wp_safe_redirect( home_url( '/' . $slug . '?loggedout=true' ) );
-		exit;
+		ns_shield_die_404_brand( 'loggedout_on_default_wp_login_strict', array( 'path_norm' => $path ) );
 	}
 
 	// lostpassword/register/rp/resetpass/checkemail → twardy blok na DOMYŚLNYM wp-login.php
@@ -579,3 +562,12 @@ function ns_shield_lock_default_wp_login() {
 	ns_shield_die_404_brand( 'direct_wp_login_strict', array( 'path_norm' => $path ) );
 }
 add_action( 'login_init', 'ns_shield_lock_default_wp_login', 0 );
+
+/** A stale owned rewrite rule must not turn a removed login path into the homepage. */
+function ns_shield_reject_stale_login_route() {
+	global $wp;
+	if ( empty( $wp->matched_rule ) || ! preg_match( '/(?:^|&)ns_shield_custom_login=1(?:&|$)/', (string) $wp->matched_query ) ) { return; }
+	$enabled = function_exists( 'ns_shield_login_url_is_enabled' ) ? ns_shield_login_url_is_enabled() : ns_shield_is_login_url_enabled();
+	if ( ! $enabled || ! ns_shield_is_custom_login_request() ) { ns_shield_die_404_brand( 'stale_login_route' ); }
+}
+add_action( 'template_redirect', 'ns_shield_reject_stale_login_route', -1 );

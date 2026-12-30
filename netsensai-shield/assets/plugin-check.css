@@ -1,0 +1,37 @@
+/* Plugins tab. */
+#netsensai-shield-plugin #nss-plugins{--bad:#b3261e;--warn:#8a4b00;--ask:#48596b;--good:#176141;--edge:#d4dce5;--soft:#f4f7fa}
+#netsensai-shield-plugin[data-theme=dark] #nss-plugins{--bad:#ff9d94;--warn:#f0b56a;--ask:#b4c3d2;--good:#7fd6ab;--edge:#3b4f64;--soft:#25394e}
+#netsensai-shield-plugin #nss-plugins [data-tone=bad]{--tone:var(--bad)}
+#netsensai-shield-plugin #nss-plugins [data-tone=warn]{--tone:var(--warn)}
+#netsensai-shield-plugin #nss-plugins [data-tone=ask]{--tone:var(--ask)}
+#netsensai-shield-plugin #nss-plugins [data-tone=good]{--tone:var(--good)}
+#netsensai-shield-plugin .nss-plug-head{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
+#netsensai-shield-plugin .nss-plug-head h2{margin-top:0}
+#netsensai-shield-plugin .nss-plug-head p{margin:4px 0 10px}
+#netsensai-shield-plugin .nss-plug-tools{display:flex;align-items:center;gap:18px;flex:none}
+#netsensai-shield-plugin .nss-plug-tools [hidden]{display:none}
+#netsensai-shield-plugin .nss-plug-tools .nss-toggle{align-items:center;font-size:13px}
+#netsensai-shield-plugin .nss-plug-tools .nss-toggle-control{min-width:0}
+#netsensai-shield-plugin .nss-plug-progress{height:4px;margin:2px 0 8px;border-radius:2px;background:var(--soft);overflow:hidden}
+#netsensai-shield-plugin .nss-plug-progress i{display:block;height:100%;width:0;border-radius:2px;background:#dfcc28;transition:width .5s ease}
+#netsensai-shield-plugin .nss-plug-status{margin:0 0 8px;font-weight:600;color:var(--tone,inherit)}
+#netsensai-shield-plugin .nss-plug-filters{display:flex;flex-wrap:wrap;gap:8px}
+#netsensai-shield-plugin .nss-plug-filters button{padding:5px 12px;border:1px solid var(--edge);border-radius:16px;background:transparent;color:inherit;font:inherit;font-size:13px;cursor:pointer}
+#netsensai-shield-plugin .nss-plug-filters button b{color:var(--tone,inherit)}
+#netsensai-shield-plugin .nss-plug-filters button:hover:not(:disabled){background:var(--soft)}
+#netsensai-shield-plugin .nss-plug-filters button[aria-pressed=true]{border-color:currentColor;background:var(--soft);font-weight:600}
+#netsensai-shield-plugin .nss-plug-filters button:disabled{opacity:.6;cursor:default}
+#netsensai-shield-plugin .nss-plug-times{margin:8px 0;font-size:12px}
+#netsensai-shield-plugin .nss-plug-late{margin:0 0 8px;color:var(--warn);font-weight:600}
+#netsensai-shield-plugin .nss-plug-list{margin:0;padding:0;list-style:none}
+#netsensai-shield-plugin .nss-plug-list li{display:grid;grid-template-columns:minmax(150px,230px) 178px minmax(0,1fr) auto;align-items:center;gap:4px 16px;min-height:44px;margin:0;padding:7px 4px;border-top:1px solid var(--edge);box-sizing:border-box}
+#netsensai-shield-plugin .nss-plug-list li[hidden]{display:none}
+#netsensai-shield-plugin .nss-plug-name strong{display:block;font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+#netsensai-shield-plugin .nss-plug-name span{font-size:12px;opacity:.85}
+#netsensai-shield-plugin .nss-plug-tag{justify-self:start;padding:2px 10px;border:1px solid color-mix(in srgb,var(--tone) 45%,transparent);border-radius:12px;background:color-mix(in srgb,var(--tone) 9%,transparent);color:var(--tone);font-size:12px;font-weight:600;line-height:1.5}
+#netsensai-shield-plugin .nss-plug-list p{margin:0;font-size:13px;line-height:1.45}
+#netsensai-shield-plugin .nss-plug-list .button{white-space:nowrap}
+#netsensai-shield-plugin .nss-plug-note{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--edge);font-size:12px}
+@media(max-width:1100px){#netsensai-shield-plugin .nss-plug-head{flex-wrap:wrap;gap:4px 24px}#netsensai-shield-plugin .nss-plug-list li{grid-template-columns:minmax(0,1fr) auto}#netsensai-shield-plugin .nss-plug-list p{grid-column:1/-1}#netsensai-shield-plugin .nss-plug-list .button{grid-column:1/-1;justify-self:start}}
+@media(max-width:600px){#netsensai-shield-plugin .nss-plug-tools{flex:1 1 100%;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}}
+@media(prefers-reduced-motion:reduce){#netsensai-shield-plugin .nss-plug-progress i{transition:none}}

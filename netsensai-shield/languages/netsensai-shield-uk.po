@@ -1,0 +1,2796 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: uk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "Увімкнено опцій: %1$d з %2$d"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Ніщо цього не зупинило. Допоможе: %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Зупиняє: %2$s."
+
+msgid "%d settings enabled"
+msgstr "Увімкнено налаштувань: %d"
+
+msgid "%d times"
+msgstr "Разів: %d"
+
+msgid "(opens in a new tab)"
+msgstr "(відкриється в новій вкладці)"
+
+msgid "1. Scan the QR code"
+msgstr "1. Відскануйте QR-код"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Вхід і облікові записи"
+
+msgid "2. Confirm with a code"
+msgstr "2. Підтвердьте кодом"
+
+msgid "2. WordPress access"
+msgstr "2. Доступ до WordPress"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "Двофакторною автентифікацією (2FA) керує плагін Two-Factor, доки його дані не буде імпортовано, а сам плагін не буде деактивовано."
+
+msgid "2FA of %s"
+msgstr "2FA користувача %s"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "2FA цього облікового запису скинуто. Їхні сеанси та довірені пристрої завершено; під час наступного входу їм потрібно налаштувати 2FA знову."
+
+msgid "2FA of this account was turned off."
+msgstr "2FA цього облікового запису вимкнено."
+
+msgid "2FA of users"
+msgstr "2FA користувачів"
+
+msgid "2FA policy saved"
+msgstr "Політику 2FA збережено"
+
+msgid "2FA required by role, with a grace period"
+msgstr "2FA вимагається для ролей, з пільговим періодом"
+
+msgid "2FA required for chosen roles"
+msgstr "Обов’язкова 2FA для вибраних ролей"
+
+msgid "2FA reset"
+msgstr "Скидання 2FA"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "Скидання 2FA (WP-CLI)"
+
+msgid "2FA status"
+msgstr "Стан 2FA"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "2FA зупиняє звичайний вхід, але пароль застосунку його обходить."
+
+msgid "2FA turned off by an administrator"
+msgstr "2FA вимкнено адміністратором"
+
+msgid "3. Server and browser"
+msgstr "3. Сервер і браузер"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Потім ви отримаєте резервні коди на випадок, коли телефон буде недоступний."
+
+msgid "404 Not Found"
+msgstr "404 Не знайдено"
+
+msgid "5 failed sign-in codes detected"
+msgstr "Виявлено 5 невдалих кодів входу"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "Бот відкриває папку й бачить усі файли."
+
+msgid "A bot tries password after password until one fits."
+msgstr "Бот пробує пароль за паролем, доки якийсь не підійде."
+
+msgid "A code was sent to the email address of this account."
+msgstr "Код надіслано на адресу електронної пошти цього облікового запису."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "Операція з базою даних не вдалася. Повторіть видалення даних."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "Чужа сторінка показує всередині вашу й обманом змушує відвідувача клацнути."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "Встановлено застаріле або неповне видання. Деактивуйте непотрібне видання вручну, а потім перевстановіть або оновіть обидва видання, перш ніж перемикатися між ними."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "Досі активна застаріла конфігурація HSTS з includeSubDomains і preload. Заголовок тимчасово збережено, щоб не порушити роботу сайту. Перенесіть цю розширену конфігурацію HSTS на веб-сервер, Cloudflare або кероване рішення, перш ніж її вимкнути."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Лист щойно надіслано. Зачекайте хвилину, перш ніж надсилати наступний."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "Сторінка може завантажувати зображення через http, застарілі об’єкти й підмінену базову адресу посилань."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "Очікує зміна телефону. Введіть код із нового застосунку, щоб завершити її, або скасуйте і залиште поточний застосунок."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "Регулярний підсумок того, що сталося на ваших сайтах."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "Збережене значення 0 залишає довірені пристрої вимкненими. Укажіть 30, щоб під час входу пропонувати «Довіряти цьому пристрою 30 днів»."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "Проста адреса видає ім’я автора, часто таке саме, як ім’я для входу."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "Викраденого пароля достатньо, щоб увійти на панель керування."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "Викраденого пароля недостатньо для входу. Вхід ще потрібно підтвердити кодом із телефону."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "Відвідувач, який не увійшов, замість імені отримує сторінку 404."
+
+msgid "Access blocked"
+msgstr "Доступ заблоковано"
+
+msgid "Access for the dashboard"
+msgstr "Access для панелі керування"
+
+msgid "Access from outside"
+msgstr "Доступ ззовні"
+
+msgid "According to you"
+msgstr "За вашими словами"
+
+msgid "Account"
+msgstr "Обліковий запис"
+
+msgid "Account locked after failed codes"
+msgstr "Обліковий запис заблоковано після невдалих кодів"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "Відстеження зміни імен облікових записів збережено, щоб відновлення доступу залишалося безпечним. Адміністратор має завершити обробку цієї зміни облікового запису, перш ніж видаляти її відстеження."
+
+msgid "Activate 2FA"
+msgstr "Активувати 2FA"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Щоб це змінити, активуйте Shield PRO."
+
+msgid "Activate license"
+msgstr "Активувати ліцензію"
+
+msgid "Activated"
+msgstr "Активовано"
+
+msgid "Active"
+msgstr "Активна"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "Додатковий HSTS для всіх піддоменів"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Додає другий крок входу із застосунком автентифікації (QR-код), резервними кодами та необов’язковим кодом електронною поштою. Вбудовано в Shield; інший плагін не потрібен."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Додає заголовки безпеки браузера. Після збереження перевірте вбудований вміст і скрипти. Налаштування сервера та кешу можуть вплинути на остаточну відповідь."
+
+msgid "Administrator"
+msgstr "Адміністратор"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "Після низки помилок адреса блокується на 15 хвилин."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "Після завершення користувачі цих ролей без 2FA зможуть відкрити лише сторінку налаштування 2FA."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "Після збереження перевірте вбудовані відео, карти та платежі."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "Після збереження відкрийте найважливіші сторінки й перевірте, чи нічого не зникло."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "Після збереження вийдіть з облікового запису й перевірте форми, магазин та інтеграції."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "Після першого візиту браузер сам вибирає HTTPS, також для піддоменів."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "Після імпорту деактивуйте плагін Two-Factor. До того часу він і далі обробляє вхід, а 2FA у Shield залишається неактивною."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "Після пароля сайт просить код із вашого телефону. У злодія його немає."
+
+msgid "Alerts"
+msgstr "Сповіщення"
+
+msgid "All"
+msgstr "Усі"
+
+msgid "All protection settings stay as they were."
+msgstr "Усі налаштування захисту залишаються без змін."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Дозволено як окремі облікові дані інтеграції"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Також видалити паролі застосунків цього користувача"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "Додатковий вхід Cloudflare перед wp-admin."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "Додаткова перевірка у формі реєстрації. Працює лише разом із захистом реєстрації."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "Адміністратор просить вас налаштувати двофакторний вхід для вашого облікового запису."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "Адміністратор видалив довірені пристрої вашого облікового запису."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "Адміністратор вимагає двофакторного входу для цього облікового запису."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "Адміністратор скинув ваш 2FA. Налаштуйте його знову."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "Адміністратор вимкнув 2FA для вашого облікового запису."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "Увімкнене налаштування є конфігурацією, а не доказом того, що кожен запит захищено. Збережіть зміни, а потім перевірте відповідну функцію."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "Старе посилання http іде без шифрування, і хтось у тій самій мережі може його прочитати."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "Триває інша зміна облікового запису. Повторіть спробу."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Інший плагін увійшов до вашого облікового запису без коду 2FA. Якщо ви цього не впізнаєте, змініть пароль."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "Будь-хто може запитати в сайту список його авторів."
+
+msgid "Appearance"
+msgstr "Зовнішній вигляд"
+
+msgid "Application Passwords"
+msgstr "Паролі застосунків"
+
+msgid "Application password created"
+msgstr "Пароль застосунку створено"
+
+msgid "Application passwords of this account were removed."
+msgstr "Паролі застосунків цього облікового запису видалено."
+
+msgid "Application passwords off"
+msgstr "Без паролів застосунків"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Паролі застосунків видалено адміністратором"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Паролі застосунків входять без коду 2FA. Щоб знову дозволити їх використання, підтвердьте це своїм паролем. Для інших налаштувань це не потрібно."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Паролі застосунків обходять 2FA. Без них ніхто не увійде цим шляхом."
+
+msgid "Application passwords stay disabled."
+msgstr "Паролі застосунків залишаються вимкненими."
+
+msgid "Apply Security Headers"
+msgstr "Застосувати заголовки безпеки"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Запитайте свого хостинг-провайдера, чому сайт не надсилає листи."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "Під час наступного входу цей користувач зможе відкрити лише сторінку налаштування 2FA, доки не налаштує власний застосунок автентифікації. Ви ніколи не бачите його ключа."
+
+msgid "Attack addresses recorded"
+msgstr "Запис адрес нападників"
+
+msgid "Attack charts"
+msgstr "Графіки атак"
+
+msgid "Attack on a known hole"
+msgstr "Атака на відому вразливість"
+
+msgid "Attack through XML-RPC"
+msgstr "Атака через XML-RPC"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Зловмисники спершу пробують очевидні імена, як-от admin або назву сайту. Інше ім’я ускладнює підбирання."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Ліміти спроб і приховане поле-пастка зупиняють ботів. Людина реєструється як завжди."
+
+msgid "Authenticator app"
+msgstr "Застосунок автентифікації"
+
+msgid "Authenticator app: on"
+msgstr "Застосунок автентифікації: увімкнено"
+
+msgid "Authenticator phone changed"
+msgstr "Телефон із застосунком автентифікації змінено"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Секрети застосунку автентифікації шифруються ключем встановлення з wp-config.php. Зберігайте копію цього ключа поза цим сервером."
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Author names protected"
+msgstr "Захист імен авторів"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Автоматично (мова профілю WordPress)"
+
+msgid "Automatic event analysis"
+msgstr "Автоматичний аналіз подій"
+
+msgid "Automatically — %s"
+msgstr "Автоматично — %s"
+
+msgid "Available in PRO"
+msgstr "Доступно в PRO"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Back to sign in"
+msgstr "Повернутися до входу"
+
+msgid "Back to users"
+msgstr "Повернутися до користувачів"
+
+msgid "Backup"
+msgstr "Резервна копія"
+
+msgid "Backup code"
+msgstr "Резервний код"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Невикористаний резервний код: %d"
+msgstr[1] "Невикористані резервні коди: %d"
+msgstr[2] "Невикористаних резервних кодів: %d"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Нижче наведено актуальні дані, потрібні для входу до панелі керування WordPress."
+
+msgid "Block XML-RPC"
+msgstr "Блокувати XML-RPC"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Блокують або перевіряють вибраний трафік, наприклад запити до wp-login.php."
+
+msgid "Blocked for users with 2FA"
+msgstr "Заблоковано для користувачів із 2FA"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Блокує адресу на 15 хвилин після 20 невдалих входів, а одне ім’я користувача з однієї адреси — після 5. Діє для сторінки входу, XML-RPC і паролів застосунків. Нічого не блокується назавжди, і зловмисник не може заблокувати ім’я користувача для інших."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Блокує перелічування авторів у публічних архівах. Посилання на авторів можуть стати недоступними, поки функцію увімкнено."
+
+msgid "Bots and people send the same form."
+msgstr "Боти й люди надсилають ту саму форму."
+
+msgid "Bots create one account after another."
+msgstr "Боти створюють один обліковий запис за іншим."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Боти надсилають сотні паролів через старий інтерфейс."
+
+msgid "Browser"
+msgstr "Браузер"
+
+msgid "Browsing folders"
+msgstr "Перегляд папок"
+
+msgid "By"
+msgstr "від"
+
+msgid "Cancel"
+msgstr "Скасувати"
+
+msgid "Cancel and sign in again"
+msgstr "Скасувати та увійти знову"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Не вдається відсканувати? Введіть цей ключ вручну (на основі часу):"
+
+msgid "Central service"
+msgstr "Центральна служба"
+
+msgid "Change Login URL"
+msgstr "Змінити URL входу"
+
+msgid "Change login address"
+msgstr "Змінити адресу входу"
+
+msgid "Change of e-mail address"
+msgstr "Зміна адреси електронної пошти"
+
+msgid "Change phone"
+msgstr "Змінити телефон"
+
+msgid "Change settings"
+msgstr "Змінити налаштування"
+
+msgid "Change the administrator username"
+msgstr "Змінити ім’я користувача адміністратора"
+
+msgid "Changed login address"
+msgstr "Змінена адреса входу"
+
+msgid "Changed: %s."
+msgstr "Змінено: %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "Змінює ім’я користувача облікового запису admin, а якщо його немає, вашого власного. Пароль залишається тим самим. Вимкнення повертає попереднє ім’я. У мережі змінити це може лише суперадміністратор."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "Для зміни адреси електронної пошти облікового запису з двофакторним входом потрібні поточний пароль і поточний код. Для інших змін залиште ці поля порожніми."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Зміна URL входу допомагає захистити ваш сайт від атак перебором, спрямованих на стандартну адресу wp-login.php. Якщо стандартну адресу залишити без змін, зловмисники можуть легко використати її для спроб підбору паролів або атак credential stuffing."
+
+msgid "Check"
+msgstr "Перевірте"
+
+msgid "Check every day"
+msgstr "Перевіряти щодня"
+
+msgid "Check first"
+msgstr "Спершу перевірте"
+
+msgid "Check now"
+msgstr "Перевірити зараз"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "«Перевірити зараз» запускає звичайну перевірку оновлень WordPress, а потім запитує публічний каталог WordPress.org про кожен плагін за назвою його папки. Показує вік плагінів і те, чи їх закрито, але не шукає відомих вразливостей у конкретній версії. Щоденна перевірка повідомляє про нові проблеми під дзвіночком."
+
+msgid "Check these plugins: %s."
+msgstr "Перевірте ці плагіни: %s."
+
+msgid "Checked: %s."
+msgstr "Перевірено: %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Перевіряємо плагіни: %1$d із %2$d"
+
+msgid "Checking…"
+msgstr "Перевірка…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "Перевіряє реєстрації облікових записів у формі WordPress і в WooCommerce з лімітами спроб і прихованим полем-пасткою. Після ввімкнення використовуються рекомендовані налаштування; їх можна змінити в розділі «Розширені налаштування». Замовлення без облікового запису ніколи не перевіряються."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Перевіряє, хто надсилає форму реєстрації: людина чи бот. Працює й тоді, коли сайт не підключено через Cloudflare."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Натисніть «Перевірити зараз», щоб запитати про нього WordPress.org."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Виберіть будь-яку опцію, щоб побачити, від чого вона захищає і де її ввімкнути."
+
+msgid "Close"
+msgstr "Закрити"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "Закрийте зайві входи до WordPress"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Закриває старий інтерфейс, через який часто підбирають паролі."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Cloudflare є торговельною маркою та/або зареєстрованою торговельною маркою компанії Cloudflare, Inc. у Сполучених Штатах та інших юрисдикціях. Netsensai Shield є незалежним продуктом; компанія Cloudflare його не створює, не рекомендує і не підтримує."
+
+msgid "Cloudflare® services"
+msgstr "Сервіси Cloudflare®"
+
+msgid "Code from the app"
+msgstr "Код із застосунку"
+
+msgid "Code sent by email (weaker)"
+msgstr "Код, надісланий електронною поштою (слабший)"
+
+msgid "Codes could not be created."
+msgstr "Не вдалося створити коди."
+
+msgid "Collecting user names"
+msgstr "Збирання імен користувачів"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Порівняйте PRO та заплановану Cloud, зберігаючи наявний захист Free."
+
+msgid "Compare plans"
+msgstr "Порівняти пакети"
+
+msgid "Content Security Policy (CSP)"
+msgstr "Політика безпеки вмісту (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "Політика вмісту (CSP)"
+
+msgid "Contributor"
+msgstr "Учасник"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Керує додатковою політикою вмісту браузера. Після збереження перевірте вбудований вміст. Чітко задана політика на сервері може все одно діяти."
+
+msgid "Copied"
+msgstr "Скопійовано"
+
+msgid "Copied."
+msgstr "Скопійовано."
+
+msgid "Copy key"
+msgstr "Копіювати ключ"
+
+msgid "Copy link"
+msgstr "Копіювати посилання"
+
+msgid "Copy login address"
+msgstr "Копіювати адресу входу"
+
+msgid "Create new backup codes"
+msgstr "Створити нові резервні коди"
+
+msgid "Current code or backup code"
+msgstr "Поточний код або резервний код"
+
+msgid "Current password"
+msgstr "Поточний пароль"
+
+msgid "Custom rules"
+msgstr "Власні правила"
+
+msgid "DDoS protection"
+msgstr "Захист від DDoS"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Щоденні графіки показують, скільки було спроб і коли."
+
+msgid "Dark"
+msgstr "Темна"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Вхід на панель керування з викраденим паролем"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Deactivate the edition without priority"
+msgstr "Деактивувати видання без пріоритету"
+
+msgid "Detected"
+msgstr "Виявлено"
+
+msgid "Device"
+msgstr "Пристрій"
+
+msgid "Device removed"
+msgstr "Пристрій видалено"
+
+msgid "Device trusted"
+msgstr "Пристрій довірено"
+
+msgid "Devices removed after password change"
+msgstr "Пристрої видалено після зміни пароля"
+
+msgid "Diagnostics"
+msgstr "Діагностика"
+
+msgid "Diagnostics and local events"
+msgstr "Діагностика та локальні події"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "Індексування каталогів дозволяє зловмисникам переглядати та отримувати доступ до файлів у каталогах без індексного файлу, розкриваючи чутливі файли та конфігурації. Якщо індексування каталогів не вимкнено, зловмисники можуть виконати атаки Directory Traversal і отримати доступ до файлів конфігурації, журналів або навіть баз даних."
+
+msgid "Disable Application Passwords"
+msgstr "Вимкнути паролі застосунків"
+
+msgid "Disable Default Admin"
+msgstr "Вимкнути стандартний логін admin"
+
+msgid "Disable Directory Indexing"
+msgstr "Вимкнути індексування каталогів"
+
+msgid "Disable File Editor"
+msgstr "Вимкнути редактор файлів"
+
+msgid "Disable WP API JSON"
+msgstr "Вимкнути WP API JSON"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "Вимкнути паролі застосунків WordPress"
+
+msgid "Disable XML-RPC"
+msgstr "Вимкнути XML-RPC"
+
+msgid "Disable directory listing"
+msgstr "Вимкнути перелік вмісту каталогів"
+
+msgid "Disable the file editor"
+msgstr "Вимкнути редактор файлів"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "Вимикає редагування файлів тем і плагінів на панелі керування WordPress."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Вимикає цей віддалений інтерфейс. Перевірте інструменти публікації, які від нього залежать."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "Вимкнення WP API JSON може захистити ваш сайт від несанкціонованого доступу до чутливих даних через API. Якщо його залишити увімкненим, хакери можуть використати WP API JSON, щоб збирати відомості про структуру вашого сайту або проводити атаки перелічування користувачів, що може призвести до атак перебором."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "Вимкнення XML-RPC блокує спроби несанкціонованого віддаленого доступу, що може підвищити безпеку. Якщо XML-RPC залишиться увімкненим, хакери можуть спробувати провести DDoS-атаки, надсилаючи багато запитів, або атаки перебором паролів, щоб отримати контроль над вашим сайтом."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Вимкнення паролів застосунків захищає від створення несанкціонованого доступу до API вашого сайту. Якщо їх залишити увімкненими, хакери можуть використати паролі застосунків для постійного доступу до вашого сайту, виконувати несанкціоновані запити до API або навіть підвищувати свої привілеї."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "Вимкнення редактора файлів на панелі WP запобігає несанкціонованим або випадковим змінам коду. Якщо його залишити увімкненим, зловмисники, які отримають доступ до панелі адміністратора, можуть впровадити шкідливий код у файли теми чи плагіна, що призведе до спотворення сайту або встановлення шкідливого програмного забезпечення."
+
+msgid "Do not enter passwords or codes."
+msgstr "Не вводьте паролі чи коди."
+
+msgid "Do not update"
+msgstr "Не оновлювати"
+
+msgid "Download as text file"
+msgstr "Завантажити як текстовий файл"
+
+msgid "During the subscription"
+msgstr "Протягом підписки"
+
+msgid "During the subscription; security releases always"
+msgstr "Протягом підписки; випуски безпеки завжди"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Кожен код працює один раз. Зберігайте їх у безпечному місці, окремо від телефону."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Кожен код працює один раз. Зберігайте їх у безпечному місці, окремо від телефону. Їх більше не буде показано."
+
+msgid "Editor"
+msgstr "Редактор"
+
+msgid "Email code (weaker backup): off"
+msgstr "Код електронною поштою (слабший резервний варіант): вимкнено"
+
+msgid "Email code (weaker backup): on"
+msgstr "Код електронною поштою (слабший резервний варіант): увімкнено"
+
+msgid "Email codes are disabled."
+msgstr "Коди електронною поштою вимкнено."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "Коди електронною поштою увімкнено як резервний спосіб."
+
+msgid "Email codes off"
+msgstr "Коди електронною поштою вимкнено"
+
+msgid "Email codes on"
+msgstr "Коди електронною поштою увімкнено"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Вмикайте лише тоді, коли HTTPS працює для домену та кожного піддомену. Наявний HSTS з Free зберігається окремо; його базова політика визначається розділом «Заголовки безпеки»."
+
+msgid "Enabled on %s."
+msgstr "Увімкнено: %s."
+
+msgid "Encryption key"
+msgstr "Ключ шифрування"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Шифрує та перевіряє також з’єднання між Cloudflare і вашим сервером."
+
+msgid "Encrypts the connection with your site."
+msgstr "Шифрує з’єднання з вашим сайтом."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Введіть поточний код із застосунку автентифікації або невикористаний резервний код. Код, який уже було використано для входу, знову працюватиме лише після наступного 30-секундного інтервалу."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "Вкажіть причину вимкнення 2FA (до 120 символів)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "Введіть дійсне унікальне ім’я користувача, відмінне від admin."
+
+msgid "Enter new admin login"
+msgstr "Введіть новий логін адміністратора"
+
+msgid "Enter new login URL"
+msgstr "Введіть нову URL-адресу входу"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Введіть один із ваших резервних кодів. Кожен код працює один раз."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Введіть один із резервних кодів. Якщо їх немає, попросіть іншого адміністратора скинути двофакторний вхід вашого облікового запису."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "Введіть 6-значний код із листа. Електронна пошта є слабшим способом, ніж застосунок автентифікації."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Введіть 6-значний код із вашого застосунку автентифікації."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Введіть шестизначний код, який показує застосунок, і натисніть «Активувати 2FA»."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Введіть поточний пароль, а також поточний код, якщо ваш обліковий запис використовує 2FA."
+
+msgid "Erase personal data"
+msgstr "Видалення персональних даних"
+
+msgid "Error"
+msgstr "Помилка"
+
+msgid "Event"
+msgstr "Подія"
+
+msgid "Event analysis"
+msgstr "Аналіз подій"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Події впорядковано так, щоб ви бачили, що потребує уваги."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Кожен бот знає, де сторінка входу."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Для кожної зміни потрібні ваш поточний пароль і поточний код (або невикористаний резервний код)."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Кожен пристрій цього користувача запитуватиме код під час наступного входу."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Кожен піддомен має працювати через HTTPS. Браузери довго це пам’ятають."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Кожен вмикає 2FA сам. Злодієві досить одного облікового запису без неї."
+
+msgid "Existing Free protections"
+msgstr "Наявний захист Free"
+
+msgid "Exit full screen"
+msgstr "Вийти з повноекранного режиму"
+
+msgid "Expires"
+msgstr "Закінчується"
+
+msgid "Explore Cloud"
+msgstr "Переглянути можливості Cloud"
+
+msgid "Export personal data"
+msgstr "Експорт персональних даних"
+
+msgid "Failed sign-in limit"
+msgstr "Ліміт невдалих входів"
+
+msgid "Fake accounts"
+msgstr "Фальшиві облікові записи"
+
+msgid "Feature"
+msgstr "Функція"
+
+msgid "File editor off"
+msgstr "Вимкнений редактор файлів"
+
+msgid "Filter anonymous REST access"
+msgstr "Фільтрувати анонімний доступ до REST"
+
+msgid "Fine"
+msgstr "Гаразд"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Спершу додайте запис IP-адрес до своєї політики конфіденційності."
+
+msgid "First steps"
+msgstr "Перші кроки"
+
+msgid "Flood of traffic"
+msgstr "Навала трафіку"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "Для досвідчених користувачів. Скасування може тривати місяцями."
+
+msgid "For shops and sites where people create accounts."
+msgstr "Для магазинів і сайтів, де люди створюють облікові записи."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "На період підписки; після цього зберігаються захист і налаштування Free."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "На період підписки; придбані права PRO залишаються."
+
+msgid "Forbidden"
+msgstr "Доступ заборонено"
+
+msgid "Force a password change"
+msgstr "Примусити змінити пароль"
+
+msgid "Forget trusted devices"
+msgstr "Забути довірені пристрої"
+
+msgid "Free"
+msgstr "Безкоштовно"
+
+msgid "Free and PRO"
+msgstr "Free і PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Free закриває найпоширеніші слабкі місця й повноцінно працює сам по собі. PRO — для сайтів, яким потрібно більше. Виберіть рядок, щоб побачити різницю."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Free охоплює лише домен цього сайту. Старе посилання http на піддомен іде без шифрування."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Free не записує, звідки надходять спроби."
+
+msgid "Free edition"
+msgstr "Видання Free"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Free не має обмеження в часі й не потребує ліцензії. PRO — окремий плагін із підпискою; коли вона закінчиться, захист і налаштування Free залишаться."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Free активний у всій мережі і має пріоритет. Вирішення конфлікту деактивує PRO без видалення його налаштувань."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Free захищає сайт, але не показує, скільки було спроб."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "Відтоді ви входитимете з новим іменем. Пароль залишається тим самим."
+
+msgid "Full check: %s."
+msgstr "Повна перевірка: %s."
+
+msgid "Full screen"
+msgstr "Повний екран"
+
+msgid "Get Shield PRO"
+msgstr "Придбати Shield PRO"
+
+msgid "Go to homepage"
+msgstr "Перейти на головну сторінку"
+
+msgid "Go to login"
+msgstr "Перейти до входу"
+
+msgid "Go to this option"
+msgstr "Перейти до цієї опції"
+
+msgid "Grace period (days)"
+msgstr "Пільговий період (днів)"
+
+msgid "HSTS for subdomains"
+msgstr "HSTS для піддоменів"
+
+msgid "HSTS preload directive"
+msgstr "Директива HSTS preload"
+
+msgid "Help and access"
+msgstr "Допомога і доступ"
+
+msgid "Hidden errors"
+msgstr "Приховані помилки"
+
+msgid "Hidden folder lists"
+msgstr "Приховані списки папок"
+
+msgid "Hidden server"
+msgstr "Прихований сервер"
+
+msgid "Hide this offer"
+msgstr "Приховати цю пропозицію"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Приховує стандартні шляхи входу. Це не обмежує кількість спроб введення пароля. Збережіть адресу відновлення доступу."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Приховує стандартну сторінку входу від простих ботів. Не обмежує підбирання паролів."
+
+msgid "History"
+msgstr "Історія"
+
+msgid "How to get the Turnstile keys"
+msgstr "Як отримати ключі Turnstile"
+
+msgid "I do not have it"
+msgstr "У мене цього немає"
+
+msgid "I have saved the codes"
+msgstr "Коди збережено"
+
+msgid "I have this on"
+msgstr "У мене це ввімкнено"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Якщо користувач вашого сайту попросить копію або видалення своїх даних, скористайтеся інструментами WordPress. Вони охоплюють і те, що зберігає Shield."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Якщо конфлікт залишиться, вручну деактивуйте видання без пріоритету на сторінці «Плагіни»."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Якщо цю зміну зробили не ви, негайно змініть пароль."
+
+msgid "Import %d users from Two-Factor"
+msgstr "Імпортувати користувачів із Two-Factor (%d)"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Імпорт із плагіна Two-Factor"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "Імпортовано %1$d з %2$d користувачів. Користувачі зберігають записи застосунку автентифікації та резервні коди."
+
+msgid "Imported from Two-Factor"
+msgstr "Імпортовано з Two-Factor"
+
+msgid "In Free"
+msgstr "У Free"
+
+msgid "In PRO"
+msgstr "У PRO"
+
+msgid "In development"
+msgstr "У розробці"
+
+msgid "In preparation"
+msgstr "Готується"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "У файловому менеджері хостингу відкрийте wp-content/plugins і перейменуйте папку %1$s. Shield вимкнеться, і ви знову зможете увійти через %2$s. Потім поверніть попередню назву й знову увімкніть Shield."
+
+msgid "Inactive"
+msgstr "Неактивна"
+
+msgid "Included"
+msgstr "У пакеті"
+
+msgid "Information"
+msgstr "Інформація"
+
+msgid "Installed, not active"
+msgstr "Встановлено, не активовано"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Інтеграції, які входять за паролем застосунку, перестануть працювати."
+
+msgid "Internet: customers and attacks"
+msgstr "Інтернет: клієнти й атаки"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Некоректний запит на вирішення конфлікту видань. Оновіть сторінку та повторіть спробу."
+
+msgid "Invalid nonce."
+msgstr "Недійсний nonce."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Недійсний або вже використаний код. Залишилось спроб: %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Недійсне значення або зайнятий шлях входу. Попереднє налаштування збережено."
+
+msgid "Invitation sent"
+msgstr "Запрошення надіслано"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Запрошення надіслано. Обліковому запису також потрібно налаштувати 2FA під час наступного входу. Повідомлення не містить ключа чи QR-коду."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "Він не використовує WordPress.org, тому перевірити його вік тут не можна."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "Він не отримує звідти виправлень. Видаліть його та виберіть заміну."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "Чекає %d день."
+msgstr[1] "Чекає %d дні."
+msgstr[2] "Чекає %d днів."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "Його немає в каталозі WordPress.org, і він не вказує іншого джерела оновлень. Запитайте автора, як ви отримуватимете виправлення."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "Його вимкнено, але його файли досі на сервері. Видаліть його, якщо він вам не потрібен."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "Потрібен PHP %s або новіший. Версію може змінити ваш хостинг-провайдер."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "Потребує WordPress %s або новішої версії. Спочатку оновіть WordPress."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "Він входить без коду 2FA. Якщо це були не ви, відкличте його у своєму профілі."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "Зазвичай він працює сам, без введення літер і вибору картинок. У Shield він захищає форму реєстрації від масового створення фальшивих облікових записів."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "Дата останньої версії: %s. Тож, можливо, вразливості вже ніхто не виправляє. Подумайте про заміну, яку й далі розвивають."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Зберігайте резервні коди в безпечному місці. Це налаштування стосується вашого облікового запису."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Збережіть їх у надійному місці, особливо якщо ви змінили адресу входу. Без неї ви не знайдете сторінку входу."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Зберігайте це повідомлення в безпечному місці та не передавайте його третім особам."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Зберігає дозволи WordPress для користувачів, які увійшли в систему. Після зміни цього налаштування перевірте ваші форми, магазин і публічні інтеграції."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Зберігає 30 днів повну IP-адресу невдалих входів і відхилених запитів та показує їх на вкладці «Діагностика». IP-адреса належить до персональних даних: опишіть це в політиці приватності, перш ніж вмикати."
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Last used"
+msgstr "Востаннє використано"
+
+msgid "Leaked password detection"
+msgstr "Виявлення витоків паролів"
+
+msgid "Learn more"
+msgstr "Докладніше"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "Не вмикайте, якщо користуєтеся Jetpack або мобільним застосунком WordPress."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "Не вмикайте, якщо на вашому сайті використовуються сторінки авторів."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Дозволяє користувачу пропускати код на пристрої, якому він вирішив довіряти, не більше ніж стільки днів. Пристрій ніколи не пропускає пароль. Користувачі можуть видаляти свої пристрої, а адміністратор може видалити всі пристрої облікового запису."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Дає змогу відновити сайт після збою чи зламу. Плагін не може визначити, чи є вона."
+
+msgid "Level 1: Basic Security"
+msgstr "Рівень 1: базовий захист"
+
+msgid "Level 2: Intermediate Security"
+msgstr "Рівень 2: середній захист"
+
+msgid "Level 3: Advanced Security"
+msgstr "Рівень 3: розширений захист"
+
+msgid "License"
+msgstr "Ліцензія"
+
+msgid "License activated"
+msgstr "Ліцензію активовано"
+
+msgid "License deactivated"
+msgstr "Ліцензію деактивовано"
+
+msgid "Limit failed sign-ins"
+msgstr "Обмежувати невдалі входи"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Обмежує кількість запитів з однієї адреси, наприклад до сторінки входу."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Посилання для месенджера (адреса входу; не містить ключа чи QR-коду)"
+
+msgid "List of attacking addresses"
+msgstr "Список адрес атакувальників"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Завантажує елементи сторінки через HTTPS і блокує застарілі об’єкти та підміну базової адреси посилань."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Локальний захист WordPress під вашим контролем."
+
+msgid "Local diagnostics"
+msgstr "Локальна діагностика"
+
+msgid "Local protection"
+msgstr "Локальний захист"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Локальний захист за замовчуванням не надсилає події безпеки до NETSENSAI. Налаштування, відстеження змін імен облікових записів і закриті сповіщення зберігаються у WordPress. Коли змінюється адреса входу або ім’я користувача адміністратора чи коли він про це просить, WordPress надсилає його дані для входу без пароля на електронну адресу його облікового запису. PRO зберігає сукупні підсумкові лічильники до явного видалення даних, добові лічильники до 120 днів і псевдонімізовані вікна виявлення до 10 хвилин; вони не є доказом того, що атаки було заблоковано. Необов’язкова передача до Cloud потребує явного з’єднання та надсилає тип події, час, кількість і ідентифікатори встановлення або клієнта, без вмісту запитів, паролів, cookie чи даних картки. Локальна черга обмежена 100 подіями та віком 24 години, очищується щогодини, коли запускається cron WordPress. Журнали хостингу, серверні ключі, зберігання на боці служби та резервні копії адмініструються окремо. Оператор має додати фактичного постачальника послуги, мету та строки зберігання, перш ніж вмикати реальну послугу. Видалення зберігає налаштування та права, якщо не вибрано явне видалення даних. Інструменти приватності WordPress експортують або видаляють пов’язані налаштування; необхідне відстеження для відновлення доступу позначається як збережене."
+
+msgid "Login address"
+msgstr "Адреса входу"
+
+msgid "Login address suffix"
+msgstr "Суфікс адреси входу"
+
+msgid "Looking for updates…"
+msgstr "Шукаємо оновлення…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Ускладнює неавторизованим відвідувачам виявлення імен користувачів і ідентифікаторів облікових записів через архіви авторів та REST API. Не приховує імена авторів, навмисно опубліковані на сайті."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Ускладнює підміну адреси вашого домену."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Ускладнює визначення імен користувачів за сторінками авторів."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Ускладнює роботу простим ботам, яких розпізнає Cloudflare."
+
+msgid "Manage"
+msgstr "Керувати"
+
+msgid "Manage 2FA of this user"
+msgstr "Керувати 2FA цього користувача"
+
+msgid "Manage my 2FA"
+msgstr "Керувати моїм 2FA"
+
+msgid "Manage two-factor sign-in"
+msgstr "Керувати двофакторним входом"
+
+msgid "Many registration attempts"
+msgstr "Багато спроб реєстрації"
+
+msgid "Mark all as read"
+msgstr "Позначити всі як прочитані"
+
+msgid "Mark as read"
+msgstr "Позначити як прочитане"
+
+msgid "Missing"
+msgstr "Немає"
+
+msgid "Monitoring"
+msgstr "Моніторинг"
+
+msgid "Monthly reports"
+msgstr "Щомісячні звіти"
+
+msgid "Monthly security reports"
+msgstr "Щомісячні звіти про безпеку"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "Більшість атак починається з підбирання пароля. Найбільше допомагають двофакторний вхід і ліміт невдалих спроб."
+
+msgid "Move to notifications"
+msgstr "Перенести до повідомлень"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Переносить ключі застосунку автентифікації та резервні коди до Shield (у зашифрованому вигляді). Нікому не потрібно сканувати новий QR-код. Дані Two-Factor не видаляються; повторний імпорт пропускає користувачів, які вже є в Shield."
+
+msgid "My 2FA"
+msgstr "Мій 2FA"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD: очищення не завершено. Дані збережено для повторної спроби; перевірте базу даних і права доступу до файлів."
+
+msgid "NETSENSAI information and contact"
+msgstr "Інформація та контакти NETSENSAI"
+
+msgid "Need attention"
+msgstr "Потребують уваги"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Netsensai Shield Free і PRO позначено як активні. Може працювати лише одне видання. Вирішіть цей конфлікт, перш ніж перемикати видання. Жодні налаштування не видалено."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Netsensai Shield Free і PRO не можуть бути активними одночасно. Деактивуйте поточне активне видання, перш ніж активувати це видання."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Netsensai Shield Free деактивовано для вирішення конфлікту видань. PRO залишається активним. Усі налаштування збережено."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Netsensai Shield Free не завантажено, щоб уникнути конфлікту видань. Вирішіть конфлікт на сторінці керування плагінами."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Netsensai Shield PRO деактивовано для вирішення конфлікту видань. Free залишається активним. Усі налаштування збережено."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Netsensai Shield не вдалося запустити, оскільки його встановлення неповне. Перевстановіть це видання перед активацією. Жодні налаштування не видалено."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Netsensai Shield потребує бази даних MySQL або MariaDB. Ця база даних не підтримує іменовані блокування (GET_LOCK), які Shield використовує для захисту своїх налаштувань, тому плагін не було активовано."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Netsensai Shield надсилає цей лист після кожної зміни адреси входу або імені користувача."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Netsensai-Shield захищає цей сайт"
+
+msgid "New"
+msgstr "Нове"
+
+msgid "New administrator username"
+msgstr "Нове ім’я користувача адміністратора"
+
+msgid "New application password"
+msgstr "Новий пароль застосунку"
+
+msgid "New backup codes"
+msgstr "Нові резервні коди"
+
+msgid "New backup codes created"
+msgstr "Нові резервні коди створено"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "Нові резервні коди створено. Попередні коди більше не працюють."
+
+msgid "New username for the account %s"
+msgstr "Нове ім’я користувача для облікового запису %s"
+
+msgid "Next"
+msgstr "Далі"
+
+msgid "No changes in this step."
+msgstr "На цьому кроці змін немає."
+
+msgid "No changes to save"
+msgstr "Немає змін для збереження"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Ключ шифрування недоступний, тому 2FA не можна увімкнути. Див. налаштування 2FA Shield."
+
+msgid "No events yet."
+msgstr "Подій ще немає."
+
+msgid "No longer developed"
+msgstr "Більше не розвивається"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Повідомлень ще немає. Тут з’являтимуться виконані дії та події безпеки."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Довірених пристроїв немає. Ви можете довіряти пристрою на екрані коду під час входу."
+
+msgid "No unsaved changes."
+msgstr "Незбережених змін немає."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Немає придатного ключа. Визначте NETSENSAI_SHIELD_2FA_KEYS у wp-config.php або налаштуйте унікальні солі WordPress; доти ніхто не зможе увімкнути 2FA."
+
+msgid "No users found."
+msgstr "Користувачів не знайдено."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "На цьому сайті поки ніхто не може налаштувати 2FA: немає придатного ключа шифрування. Див. налаштування 2FA."
+
+msgid "Not Found"
+msgstr "Не знайдено"
+
+msgid "Not active"
+msgstr "Не активно"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Поки що не активно. Обсяг, ціни та умови буде підтверджено до запуску."
+
+msgid "Not available:"
+msgstr "Недоступно:"
+
+msgid "Not checked yet"
+msgstr "Ще не перевірено"
+
+msgid "Not detected"
+msgstr "Не виявлено"
+
+msgid "Not found."
+msgstr "Не знайдено."
+
+msgid "Not included"
+msgstr "Не в пакеті"
+
+msgid "Not known"
+msgstr "Невідомо"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Поки що нічого не увімкнено. Налаштування захисту відкриються після активації."
+
+msgid "Nothing works"
+msgstr "Нічого не працює"
+
+msgid "Notification history"
+msgstr "Історія повідомлень"
+
+msgid "Notifications"
+msgstr "Повідомлення"
+
+msgid "Notifications, unread: %d"
+msgstr "Повідомлення, непрочитаних: %d"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Off"
+msgstr "Вимк."
+
+msgid "Offers"
+msgstr "Пропозиції"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Старі й покинуті плагіни — поширений шлях зламу сайтів на WordPress. Тут видно, які з них потребують оновлення або заміни."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Через старі плагіни й теми часто зламують сайти на WordPress."
+
+msgid "On"
+msgstr "Увімк."
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Одне з полів на вкладці «Захист» має неправильне значення. Виправте його там і збережіть ще раз."
+
+msgid "Open"
+msgstr "Відкрити"
+
+msgid "Open 2FA settings"
+msgstr "Відкрити налаштування 2FA"
+
+msgid "Open Cloudflare"
+msgstr "Відкрити Cloudflare"
+
+msgid "Open Site Health"
+msgstr "Відкрити «Здоров’я сайту»"
+
+msgid "Open WordPress Site Health"
+msgstr "Відкрити стан сайту WordPress"
+
+msgid "Open help and access"
+msgstr "Відкрити допомогу і доступ"
+
+msgid "Open in Plugins"
+msgstr "Відкрити в «Плагінах»"
+
+msgid "Open license settings"
+msgstr "Відкрити налаштування ліцензії"
+
+msgid "Open plugin control"
+msgstr "Відкрити контроль плагінів"
+
+msgid "Open protection settings"
+msgstr "Відкрити налаштування захисту"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Відкрийте застосунок автентифікації та додайте обліковий запис, відсканувавши цей QR-код."
+
+msgid "Open updates"
+msgstr "Відкрити оновлення"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Відкрийте свою адресу входу, виберіть відновлення пароля та введіть ім’я користувача або адресу електронної пошти."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Операції з двофакторним входом за останні 90 днів. Журнал не містить ключів, кодів чи паролів."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "Необов’язкові PRO та запланована Cloud"
+
+msgid "Outdated version"
+msgstr "Застаріла версія"
+
+msgid "POST required."
+msgstr "Потрібен метод POST."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "PRO додає"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "У цій конфігурації PRO має пріоритет. Вирішення конфлікту деактивує Free без видалення його налаштувань."
+
+msgid "PRO is not active."
+msgstr "PRO не активний."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "Періоди оновлень і підтримки PRO, ліміти сайтів, строк зберігання даних служби, графік перевірок, SLA та обсяг втручань потребують підтвердження від постачальника. Раніше придбані права зберігаються."
+
+msgid "Paid IT interventions"
+msgstr "Платні ІТ-втручання"
+
+msgid "Password change forced by an administrator"
+msgstr "Зміну пароля примусово встановлено адміністратором"
+
+msgid "Password guessing"
+msgstr "Підбирання паролів"
+
+msgid "Password recovery"
+msgstr "Відновлення пароля"
+
+msgid "Periodic security review"
+msgstr "Періодичний перегляд безпеки"
+
+msgid "Permission denied."
+msgstr "Доступ заборонено."
+
+msgid "Phone changed"
+msgstr "Телефон змінено"
+
+msgid "Plan and license"
+msgstr "Пакет і ліцензія"
+
+msgid "Plan comparison"
+msgstr "Порівняння пакетів"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Запропонована пропозиція. Доступність послуги та умови мають бути підтверджені до покупки."
+
+msgid "Planned service, not active yet"
+msgstr "Запланована послуга, поки що не активна"
+
+msgid "Planned — not an active service"
+msgstr "Заплановано — послуга ще не запущена"
+
+msgid "Please refresh the page and try again."
+msgstr "Оновіть сторінку та повторіть спробу."
+
+msgid "Plugin activation blocked"
+msgstr "Активацію плагіна заблоковано"
+
+msgid "Plugin control"
+msgstr "Контроль плагінів"
+
+msgid "Plugin unavailable"
+msgstr "Плагін недоступний"
+
+msgid "Plugins"
+msgstr "Плагіни"
+
+msgid "Plugins need attention"
+msgstr "Плагіни потребують уваги"
+
+msgid "Plugins up to date"
+msgstr "Актуальні плагіни"
+
+msgid "Policy"
+msgstr "Політика"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "Підготуйте обидва ключі й додайте Turnstile до своєї політики конфіденційності."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Готує домен до списку HTTPS, вбудованого в браузери."
+
+msgid "Preparing your key…"
+msgstr "Готуємо ваш ключ…"
+
+msgid "Presentation"
+msgstr "Подання"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "Зберігає попередню політику Free з includeSubDomains і preload. Вимикайте лише після перевірки успадкованої конфігурації HTTPS; браузери можуть запам’ятовувати попередню політику."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "Блокує автентифікацію за допомогою паролів застосунків WordPress. Інтеграціям, які їх використовують, знадобиться інший підтримуваний спосіб."
+
+msgid "Previous login address"
+msgstr "Попередня адреса входу"
+
+msgid "Previous username"
+msgstr "Попереднє ім’я користувача"
+
+msgid "Price"
+msgstr "Ціна"
+
+msgid "Print"
+msgstr "Друк"
+
+msgid "Priority support"
+msgstr "Пріоритетна підтримка"
+
+msgid "Protect Usernames"
+msgstr "Захистити імена користувачів"
+
+msgid "Protect author usernames"
+msgstr "Захистити імена авторів"
+
+msgid "Protect registration from bots"
+msgstr "Захист реєстрації від ботів"
+
+msgid "Protect signing in"
+msgstr "Захистіть вхід"
+
+msgid "Protection"
+msgstr "Захист"
+
+msgid "Protection map"
+msgstr "Карта захисту"
+
+msgid "Protection setting changed"
+msgstr "Змінено налаштування захисту"
+
+msgid "Protection settings"
+msgstr "Налаштування захисту"
+
+msgid "Protection settings saved"
+msgstr "Налаштування захисту збережено"
+
+msgid "Protection turned off"
+msgstr "Захист вимкнено"
+
+msgid "QR code for the authenticator app"
+msgstr "QR-код для застосунку автентифікації"
+
+msgid "Questions?"
+msgstr "Маєте запитання?"
+
+msgid "REST API filter"
+msgstr "Фільтр REST API"
+
+msgid "Rate the plugin"
+msgstr "Оцінити плагін"
+
+msgid "Read"
+msgstr "Прочитано"
+
+msgid "Reason"
+msgstr "Причина"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Причина (необов’язково, відображається в історії)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Причина (обов’язково, відображається в історії)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Розпізнає вхід із паролем, відомим із витоків. Лише виявляє, а блокує вже правило, яке ви додасте."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Рекомендовано, якщо обліковий запис могли перехопити: будь-хто, хто знає пароль, міг би першим налаштувати 2FA. Поточний пароль перестане працювати, а користувач отримає електронною поштою посилання для скидання."
+
+msgid "Recommended plan"
+msgstr "Рекомендований пакет"
+
+msgid "Record attacking addresses"
+msgstr "Записувати адреси атакувальників"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "Запис адрес атакувальників, якщо його ввімкнено, зберігає 30 днів повну IP-адресу (IPv6 як мережу /64), вид події, кількість подій і час першої та останньої з них, щоб розпізнавати й зупиняти атаки на цей сайт. Імена користувачів і вміст запитів не зберігаються, список нікуди не надсилається. Адміністратор може видалити його будь-коли."
+
+msgid "Recover password"
+msgstr "Відновити пароль"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "Відхиляє анонімні запити до інтерфейсу WordPress, наприклад збирання імен користувачів."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Відхиляє запити, схожі на відомі атаки на сайти."
+
+msgid "Registration"
+msgstr "Реєстрація"
+
+msgid "Registration and files"
+msgstr "Реєстрація та файли"
+
+msgid "Registration protection"
+msgstr "Захист реєстрації"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "Захист реєстрації деякий час дозволяє кожній адресі лише одну спробу. Перевірте спроби в розділі «Діагностика»."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "Захист реєстрації, коли його увімкнено, 30 днів зберігає коротку історію заблокованих спроб реєстрації: час, замасковану IP-адресу та лише домен адреси електронної пошти. Ліміти спроб зберігаються до 24 годин у вигляді хешів з ключем (HMAC), ніколи як звичайні адреси. Якщо увімкнено необов’язкову перевірку Cloudflare Turnstile, форма реєстрації завантажує скрипт із Cloudflare, а результат перевірки відвідувача та його IP-адреса надсилаються до Cloudflare для перевірки."
+
+msgid "Remove"
+msgstr "Видалити"
+
+msgid "Remove all trusted devices"
+msgstr "Видалити всі довірені пристрої"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "Видаляє їхній 2FA та вимогу і завершує їхні сеанси. Використовуйте лише з обґрунтованих причин: тоді обліковий запис захищено лише паролем."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "Видалення всіх даних під час деінсталяції залишається вимкненим."
+
+msgid "Renamed admin account"
+msgstr "Перейменування admin"
+
+msgid "Request limit"
+msgstr "Ліміт запитів"
+
+msgid "Require 2FA"
+msgstr "Вимагати 2FA"
+
+msgid "Require 2FA for roles"
+msgstr "Вимагати 2FA для ролей"
+
+msgid "Require and send invitation"
+msgstr "Вимагати та надіслати запрошення"
+
+msgid "Require setup at next sign-in"
+msgstr "Вимагати налаштування під час наступного входу"
+
+msgid "Required on %1$s by %2$s"
+msgstr "Вимагається з %1$s від %2$s"
+
+msgid "Requirement"
+msgstr "Вимога"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Потребує дійсного HTTPS для домену та всіх піддоменів. Це лише налаштовує заголовок; не подає заявку та не підтверджує включення до списку preload браузерів."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "Вимога 2FA для цілих ролей із пільговим періодом доступна в Shield PRO. У кожному виданні ви можете вимагати 2FA для окремого облікового запису на вкладці «Користувачі»."
+
+msgid "Reset 2FA"
+msgstr "Скинути 2FA"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Залишилось операцій скидання та вимкнення за цю годину: %1$d з %2$d."
+
+msgid "Resume the animation"
+msgstr "Відновити анімацію"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Зберегти застарілий HSTS з Free"
+
+msgid "Role"
+msgstr "Роль"
+
+msgid "Save 2FA policy"
+msgstr "Зберегти політику 2FA"
+
+msgid "Save and continue"
+msgstr "Зберегти й продовжити"
+
+msgid "Save settings"
+msgstr "Зберегти налаштування"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Збережіть ці налаштування як авторизований адміністратор."
+
+msgid "Save to a file"
+msgstr "Зберегти у файл"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Збережіть резервні коди: їх показують лише раз."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "Для збереження політики потрібні ваш поточний пароль і поточний код, якщо ваш обліковий запис використовує 2FA."
+
+msgid "Saving…"
+msgstr "Збереження…"
+
+msgid "Scope and price require confirmation"
+msgstr "Обсяг і ціна потребують підтвердження"
+
+msgid "Search users"
+msgstr "Пошук користувачів"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "Знайдіть у своїй пошті «Netsensai Shield». В останньому листі вказано поточну адресу входу та ім’я користувача."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Секрети шифруються ключем, отриманим із солей WordPress. Зміна солей зробить непридатними всі налаштування застосунку автентифікації (тоді користувачі входитимуть за резервними кодами і знову налаштовуватимуть 2FA). Додайте NETSENSAI_SHIELD_2FA_KEYS до wp-config.php (wp shield 2fa keygen), а потім виконайте wp shield 2fa rekey."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "На цьому сайті не можна шифрувати секрети. Див. налаштування 2FA."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "На цьому сайті не можна шифрувати секрети: визначте NETSENSAI_SHIELD_2FA_KEYS у wp-config.php (wp shield 2fa keygen) або налаштуйте унікальні солі WordPress."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Секрети використовують ключ, отриманий із солей WordPress. Додайте окремий ключ у wp-config.php (див. налаштування 2FA Shield)."
+
+msgid "Security"
+msgstr "Безпека"
+
+msgid "Security Options"
+msgstr "Параметри безпеки"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Події безпеки з ваших сайтів надходять до однієї системи моніторингу."
+
+msgid "Security headers"
+msgstr "Заголовки безпеки"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Заголовки безпеки не дозволяють іншим сайтам показувати ваші сторінки у фреймі (clickjacking), не дозволяють браузерам вгадувати типи файлів і обмежують дані, що надсилаються іншим сайтам. На сторінках HTTPS вони також вмикають базовий HSTS, але лише для поточного домену. Самі по собі вони не блокують атаки XSS (cross-site scripting)."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Переглянути актуальні ціни в магазині Netsensai"
+
+msgid "See how it works"
+msgstr "Подивитися, як це працює"
+
+msgid "Select recommended"
+msgstr "Вибрати рекомендовані"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Вибрані сповіщення перевіряє фахівець"
+
+msgid "Send a code by email"
+msgstr "Надіслати код електронною поштою"
+
+msgid "Send the invitation again"
+msgstr "Надіслати запрошення знову"
+
+msgid "Send to my e-mail"
+msgstr "Надіслати на мою пошту"
+
+msgid "Sending…"
+msgstr "Надсилання…"
+
+msgid "Separate quote"
+msgstr "Окремий кошторис"
+
+msgid "Server and browser"
+msgstr "Сервер і браузер"
+
+msgid "Service connection consent"
+msgstr "Згода на з’єднання зі службою"
+
+msgid "Set rules for the server and the browser"
+msgstr "Задайте правила для сервера й браузера"
+
+msgid "Set up 2FA"
+msgstr "Налаштувати 2FA"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "Settings and personal data"
+msgstr "Налаштування й особисті дані"
+
+msgid "Settings saved."
+msgstr "Налаштування збережено."
+
+msgid "Setup could not be saved. Try again."
+msgstr "Не вдалося зберегти налаштування. Спробуйте ще раз."
+
+msgid "Setup could not be started. Try again."
+msgstr "Не вдалося розпочати налаштування. Спробуйте ще раз."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "Для цього облікового запису тепер потрібне налаштування. Користувач має налаштувати 2FA під час наступного входу."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "Для цього облікового запису потрібне налаштування, але лист із запрошенням не вдалося надіслати. Скопіюйте посилання та надішліть його самостійно."
+
+msgid "Setup required"
+msgstr "Потрібне налаштування"
+
+msgid "Shield 2FA"
+msgstr "Shield 2FA"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "Shield 2FA продовжує працювати, але не вдалося оновити його журнал безпеки, тому дії адміністратора записуються без користувача, який їх виконав. Оновлення повторюється щогодини; перевірте права доступу до бази даних."
+
+msgid "Shield 2FA sections"
+msgstr "Розділи Shield 2FA"
+
+msgid "Shield 2FA settings"
+msgstr "Налаштування Shield 2FA"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Таблиці Shield 2FA недоступні"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Shield PRO не активний. Облікові записи з 2FA і далі входять з його допомогою. Вимоги для ролей і зміни політики повернуться після активації ліцензії."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Shield PRO тепер ліцензовано на цьому сайті."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Shield також надсилає його сам після кожної зміни вашої адреси входу або імені користувача. У ньому ніколи немає пароля."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Shield створює компанія NETSENSAI. На нашому сайті ви знайдете інформацію про плагін і наші контакти."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Shield працює лише на цьому сайті. Вхід на іншому сайті мережі тут пропускає код 2FA, оскільки сеанс є спільним. Активуйте Shield для всієї мережі."
+
+msgid "Shield sections"
+msgstr "Розділи Shield"
+
+msgid "Show less"
+msgstr "Показати менше"
+
+msgid "Show more"
+msgstr "Показати більше"
+
+msgid "Show plugins"
+msgstr "Показати плагіни"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Показує, звідки надходять спроби. Нічого не блокує."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Увійдіть за допомогою імені користувача та пароля. Вас одразу перенаправлять на сторінку налаштування, де буде показано ваш власний QR-код. Відскануйте його застосунком автентифікації, наприклад Microsoft Authenticator, Google Authenticator або 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Дані для входу надіслано"
+
+msgid "Sign-in details were not sent"
+msgstr "Дані для входу не надіслано"
+
+msgid "Sign-in without Shield"
+msgstr "Вхід без Shield"
+
+msgid "Signing in"
+msgstr "Вхід"
+
+msgid "Skip to the map"
+msgstr "Перейти одразу до карти"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Той, хто захопить обліковий запис, не зможе змінити код плагінів і тем на панелі керування."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Той, хто захопив обліковий запис, додає на панелі керування власний код."
+
+msgid "Start with the license"
+msgstr "Почніть із ліцензії"
+
+msgid "Status"
+msgstr "Стан"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "Стан зчитується без відкриття будь-якого ключа. Shield ніколи не показує чужий ключ або QR-код: кожен користувач налаштовує свій."
+
+msgid "Stop fake accounts"
+msgstr "Зупиніть фальшиві облікові записи"
+
+msgid "Stop the animation"
+msgstr "Зупинити анімацію"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Зупиняє ботів, які масово створюють фальшиві облікові записи."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Зупиняє навалу трафіку, перш ніж вона досягне вашого сервера. Працює, коли трафік іде через Cloudflare."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Зупиняє підбирання паролів: після низки помилок адреса блокується на 15 хвилин."
+
+msgid "Subscriber"
+msgstr "Передплатник"
+
+msgid "Success"
+msgstr "Успішно"
+
+msgid "Supported PHP"
+msgstr "Підтримувана версія PHP"
+
+msgid "Switch to the new phone"
+msgstr "Перейти на новий телефон"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Вказує браузеру, що відхиляти, наприклад показ вашого сайту всередині чужої сторінки."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "Служба DNS не дала чіткої відповіді. Спробуйте пізніше."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "Вкладка «Діагностика» показує адреси й кількість спроб. Опція записує, але не блокує."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "QR-код створюється у вашому браузері. Ключ не надсилається жодній зовнішній службі."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "Плагін Two-Factor активний і досі обробляє вхід. Адміністратор може імпортувати його налаштування до Shield, а потім деактивувати плагін."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "Плагін Two-Factor активний і досі обробляє вхід. Імпортуйте його дані в налаштуваннях 2FA Shield, а потім деактивуйте плагін."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "Плагін Two-Factor активний, тому Shield ні в кого не запитує код. %d обліковий запис з 2FA у Shield тепер входить лише за паролем, якщо його також не налаштовано в Two-Factor. Деактивуйте один із двох плагінів."
+msgstr[1] "Плагін Two-Factor активний, тому Shield ні в кого не запитує код. %d облікові записи з 2FA у Shield тепер входять лише за паролем, якщо їх також не налаштовано в Two-Factor. Деактивуйте один із двох плагінів."
+msgstr[2] "Плагін Two-Factor активний, тому Shield ні в кого не запитує код. %d облікових записів з 2FA у Shield тепер входять лише за паролем, якщо їх також не налаштовано в Two-Factor. Деактивуйте один із двох плагінів."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "Лише пароль облікового запису ніколи не працює через XML-RPC або REST для користувачів із 2FA."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Не вдалося перевірити обліковий запис адміністратора. Жодного облікового запису не змінено."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "Анонімний запит відхилено. Користувачі, які увійшли, працюють як раніше."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "Браузер змінює http на HTTPS і відхиляє застарілі об’єкти та підмінену адресу."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "Браузер з’єднується лише через HTTPS, також із піддоменами."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "Браузер не показує ваш сайт усередині чужої сторінки."
+
+msgid "The check is finished."
+msgstr "Перевірку завершено."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "Перевірка надсилає до публічної служби DNS Cloudflare лише назву вашого домену."
+
+msgid "The code could not be prepared. Try again."
+msgstr "Не вдалося підготувати код. Спробуйте ще раз."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "Код не збігається. Перевірте час на телефоні та введіть поточний код."
+
+msgid "The current password is not correct."
+msgstr "Поточний пароль невірний."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "Власна URL-адреса входу потребує зрозумілих постійних посилань. Доки їх не налаштовано, стандартний вхід WordPress залишається доступним."
+
+msgid "The daily check is off."
+msgstr "Щоденну перевірку вимкнено."
+
+msgid "The daily check is on."
+msgstr "Щоденну перевірку ввімкнено."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "База даних цього сайту не дозволяє безпечно змінити ім’я користувача. Жодного облікового запису не змінено."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "Стандартне ім’я користувача «admin» є головною ціллю для зловмисників. Його зміна значно ускладнює використання типових даних для входу. Залишення стандартного імені admin збільшує вразливість до атак перебором."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "Пристрій видалено. Під час наступного входу для нього знадобиться код."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "Адресу електронної пошти вашого облікового запису змінено, тому коди входу більше не надсилаються електронною поштою. Використовуйте застосунок автентифікації або резервний код.\n\nЯкщо цю зміну внесли не ви, негайно зверніться до адміністратора сайту."
+
+msgid "The e-mail address was not changed."
+msgstr "Адресу електронної пошти не змінено."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "Редактор на панелі керування вимкнено, тож змінити там код не можна."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "Не вдалося надіслати лист. Скористайтеся застосунком автентифікації або резервним кодом."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "Наявний захист продовжує працювати. Зміни стануть можливими після активації."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "Інтерфейс закрито, тож спроби закінчуються відмовою."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "Ліцензія відкриває налаштування PRO та оновлення. Ключ ви знайдете в листі, надісланому після покупки."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "Поштовий сервер відхилив повідомлення. Перевірте, чи адреса відправника в налаштуваннях пошти сайту належить вашій скриньці."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "Поштовий сервер відхилив вхід. Перевірте ім’я користувача та пароль у налаштуваннях пошти сайту."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "Карта показує налаштування, а не результат перевірки. Рухомі точки — це приклади, а не ваш трафік."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "Лист надійде на %s — адресу вашого облікового запису."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "Лист прямує на %s. Якщо він не надійде протягом кількох хвилин, перевірте папку зі спамом."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "Ім’я admin існує, тож залишається вгадати лише пароль."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "Новий телефон активний, а старий більше не працює. Довірені пристрої та ваші інші сеанси завершено. Збережіть нові резервні коди зараз — їх показують лише раз."
+
+msgid "The new rules for user roles now apply."
+msgstr "Нові правила для ролей користувачів тепер діють."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "Стара адреса відповідає 404, а ви користуєтеся власною. Опція приховує сторінку, але не обмежує підбирання паролів."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "Не вдалося підтвердити операцію. Оновіть сторінку та повторіть спробу."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Пароль цього облікового запису змінено на випадковий, а користувач отримав електронною поштою посилання для скидання."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Пароль цього облікового запису змінено на випадковий, але посилання для скидання не вдалося надіслати. Скористайтеся опцією «Надіслати скидання пароля» на сторінці «Користувачі»."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "Зміну телефону скасовано. Ваш поточний застосунок продовжує працювати."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "Не вдалося зберегти вибір. Повторіть спробу."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "Попередній застосунок і резервні коди більше не працюють."
+
+msgid "The previous backup codes no longer work."
+msgstr "Попередні резервні коди більше не працюють."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "Запит не вдався. Оновіть сторінку та повторіть спробу."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "Не вдалося розпочати другий крок входу. Спробуйте ще раз."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "Сервер відмовляється показати список. Файл, точна адреса якого відома, усе ще можна відкрити."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Форма входу застаріла. Увійдіть знову."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "Сайт не може з’єднатися з поштовим сервером. Перевірте його адресу, порт і шифрування в налаштуваннях пошти сайту."
+
+msgid "The username could not be changed. Please retry."
+msgstr "Не вдалося змінити ім’я користувача. Повторіть спробу."
+
+msgid "The very first visit may still start with http."
+msgstr "Найперший візит ще може початися з http."
+
+msgid "The way around is closed too."
+msgstr "Обхідний шлях теж закрито."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Їхні сеанси та довірені пристрої буде завершено, а ключ застосунку видалено. Під час наступного входу їм потрібно налаштувати 2FA знову."
+
+msgid "There has been no full check yet."
+msgstr "Повної перевірки ще не було."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "Облікового запису з іменем admin немає. Зловмиснику треба вгадати ще й ім’я."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "Ці опції не змінюють вигляду сайту, але після збереження деяких із них сайт треба перевірити."
+
+msgid "This account already has 2FA."
+msgstr "Цей обліковий запис уже має 2FA."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Цей обліковий запис не має 2FA і вимоги, яку можна було б вимкнути."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Цей обліковий запис не має активного 2FA для скидання."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Цей обліковий запис використовує двофакторний вхід. Увійдіть через сторінку входу або використовуйте пароль застосунку для інтеграцій."
+
+msgid "This device is no longer on the list."
+msgstr "Цього пристрою більше немає в списку."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Це повідомлення не містить ключа, коду чи QR-коду. Ніхто, зокрема адміністратори, не може побачити ваш ключ."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Це повідомлення створено Netsensai Shield на запит адміністратора сайту."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Ця сторінка не запускає зовнішнє сканування безпеки. Ефективність заголовків, правила Apache і присутність у списку preload тут не перевіряються."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Цю сторінку захищено NETSENSAI Shield."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Цей крок входу застарів. Увійдіть знову."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Цей вхід уже завершено або він застарів. Увійдіть знову."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Цей сайт не має робочого налаштування пошти. У меню Плагіни > Додати плагін знайдіть «SMTP», встановіть такий плагін і введіть дані своєї скриньки."
+
+msgid "This site no longer uses the license."
+msgstr "Цей сайт більше не використовує ліцензію."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Цей крок відкриється після активації ліцензії. Захист, який уже працює, залишається ввімкненим."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Це ім’я користувача вже зайнято. Жодного облікового запису не змінено."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "Роль цього користувача вимагає 2FA, тому налаштування буде запитано знову після пільгового періоду."
+
+msgid "Threat notifications"
+msgstr "Повідомлення про загрози"
+
+msgid "To replace: %d"
+msgstr "Замінити: %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "Забагато спроб для цього входу. Увійдіть знову."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "За останню годину було забагато змін такого типу. Спробуйте пізніше."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "Одночасно перевіряється забагато кодів. Зачекайте трохи і спробуйте ще раз."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "Надіслано забагато кодів. Зачекайте кілька хвилин або скористайтеся іншим способом."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "Забагато невірних кодів (%1$d). Вхід заблоковано. Спробуйте знову через %2$s."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "Забагато невдалих спроб входу. Зачекайте 15 хвилин і спробуйте знову."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "Забагато неправильних спроб. Зачекайте кілька хвилин і спробуйте знову."
+
+msgid "Traffic through Cloudflare"
+msgstr "Трафік через Cloudflare"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Довіряти цьому пристрою %d день"
+msgstr[1] "Довіряти цьому пристрою %d дні"
+msgstr[2] "Довіряти цьому пристрою %d днів"
+
+msgid "Trust this device for 30 days"
+msgstr "Довіряти цьому пристрою 30 днів"
+
+msgid "Trusted devices"
+msgstr "Довірені пристрої"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Довірені пристрої (днів, 0 = вимкнено)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Довірені пристрої потребують HTTPS, тому на цьому сайті їх поки що вимкнено."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "Довірені пристрої цього облікового запису видалено. Під час наступного входу знадобиться код."
+
+msgid "Trusted devices removed"
+msgstr "Довірені пристрої видалено"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Довірені пристрої видалено адміністратором"
+
+msgid "Trusted devices were forgotten."
+msgstr "Довірені пристрої забуто."
+
+msgid "Trusted since"
+msgstr "Довіряється з"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel або Authenticated Origin Pulls. Ніхто не обійде Cloudflare, з’єднавшись із сервером напряму."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Увімкніть його в Cloudflare у розділі DNS, а потім додайте запис DS у компанії, де ви купили домен."
+
+msgid "Turn off 2FA"
+msgstr "Вимкнути 2FA"
+
+msgid "Turn off email codes"
+msgstr "Вимкнути коди електронною поштою"
+
+msgid "Turn off two-factor sign-in"
+msgstr "Вимкнути двофакторний вхід"
+
+msgid "Turn on email codes"
+msgstr "Увімкнути коди електронною поштою"
+
+msgid "Turn on two-factor sign-in"
+msgstr "Увімкнути двофакторний вхід"
+
+msgid "Turned off"
+msgstr "Вимкнені"
+
+msgid "Turned off by the user"
+msgstr "Вимкнено користувачем"
+
+msgid "Turned off: %s."
+msgstr "Вимкнено: %s."
+
+msgid "Turned on"
+msgstr "Увімкнено"
+
+msgid "Turned on: %s."
+msgstr "Увімкнено: %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "Щоб вимкнути цю опцію, потрібен ваш пароль. Зробіть це на вкладці «Захист»."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Turnstile перевіряє, хто надсилає форму. Боти відсіюються, людина проходить."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Turnstile — це безкоштовний інструмент Cloudflare, який перевіряє, хто надсилає форму: людина чи бот."
+
+msgid "Turnstile secret key"
+msgstr "Секретний ключ Turnstile"
+
+msgid "Turnstile site key"
+msgstr "Ключ сайту Turnstile"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "Для цього облікового запису потрібне налаштування двофакторного входу, але його неможливо розпочати: на цьому сайті немає придатного ключа шифрування. Адміністратор має визначити NETSENSAI_SHIELD_2FA_KEYS у wp-config.php."
+
+msgid "Two-factor setup is required for this account."
+msgstr "Для цього облікового запису потрібне налаштування двофакторного входу."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "Для цього облікового запису потрібне налаштування двофакторного входу. Увійдіть через сторінку входу, щоб його налаштувати."
+
+msgid "Two-factor sign-in"
+msgstr "Двофакторний вхід"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "Двофакторний вхід (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "Двофакторний вхід (2FA): таблиця користувачів, запрошення, довірені пристрої"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "Двофакторний вхід (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "Двофакторний вхід запитує код із телефону після введення пароля. Працює з Google Authenticator, Microsoft Authenticator, Authy, 1Password та іншими застосунками TOTP."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "Двофакторний вхід після пароля запитує код із телефону. Працює з Microsoft Authenticator, Google Authenticator, 2FAS та іншими застосунками TOTP."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "Двофакторний вхід уже увімкнено для цього облікового запису."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "Двофакторний вхід вимкнено для вашого облікового запису."
+
+msgid "Two-factor sign-in is on."
+msgstr "Двофакторний вхід увімкнено."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "Двофакторний вхід увімкнено. Збережіть резервні коди зараз — їх показують лише раз."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "Для вашого облікового запису потрібен двофакторний вхід. Скористайтеся опцією «Змінити телефон» або попросіть адміністратора скинути його."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "Налаштування двофакторного входу збережено, щоб обліковий запис залишався захищеним. Вимкнути їх може користувач або адміністратор."
+
+msgid "Two-factor sign-in turned off"
+msgstr "Двофакторний вхід вимкнено"
+
+msgid "Two-factor sign-in turned on"
+msgstr "Двофакторний вхід увімкнено"
+
+msgid "Two-factor sign-in was reset"
+msgstr "Двофакторний вхід скинуто"
+
+msgid "Two-step sign-in"
+msgstr "Двофакторний вхід"
+
+msgid "Unknown device"
+msgstr "Невідомий пристрій"
+
+msgid "Unknown language choice."
+msgstr "Невідомий вибір мови."
+
+msgid "Unknown update source"
+msgstr "Невідоме джерело оновлень"
+
+msgid "Unread: %d"
+msgstr "Непрочитані: %d"
+
+msgid "Up to date."
+msgstr "Актуальний."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "Актуальний. Дата останньої версії: %s."
+
+msgid "Update available"
+msgstr "Є оновлення"
+
+msgid "Update waiting"
+msgstr "Чекає на оновлення"
+
+msgid "Updates"
+msgstr "Оновлення"
+
+msgid "Updates close known holes."
+msgstr "Оновлення закривають відомі вразливості."
+
+msgid "Updates from its author"
+msgstr "Оновлення від автора"
+
+msgid "Updates waiting: %d"
+msgstr "Доступно оновлень: %d"
+
+msgid "Usage rights"
+msgstr "Права на використання"
+
+msgid "Use a backup code"
+msgstr "Використати резервний код"
+
+msgid "Use a code sent by email"
+msgstr "Використати код, надісланий електронною поштою"
+
+msgid "Use the authenticator app"
+msgstr "Використати застосунок автентифікації"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Під час наступного входу використовуйте дані нижче. Попередні більше не працюють."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Корисно, якщо клієнти можуть створювати облікові записи на сайті або в магазині. Якщо ні, пропустіть цей крок."
+
+msgid "User"
+msgstr "Користувач"
+
+msgid "Username"
+msgstr "Ім’я користувача"
+
+msgid "Users"
+msgstr "Користувачі"
+
+msgid "Verify"
+msgstr "Перевірити"
+
+msgid "Version %s is available."
+msgstr "Доступна версія %s."
+
+msgid "View plans"
+msgstr "Переглянути пакети"
+
+msgid "Visible"
+msgstr "Видимі"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Відвідувачі не можуть переглядати папки на вашому сервері."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Відвідувачі з’єднуються з Cloudflare, а з вашим сервером з’єднується лише Cloudflare."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Відвідувачі не бачать технічних повідомлень сервера."
+
+msgid "WAF firewall"
+msgstr "Брандмауер WAF"
+
+msgid "Warning"
+msgstr "Попередження"
+
+msgid "Warning:"
+msgstr "Попередження:"
+
+msgid "Wazuh monitoring"
+msgstr "Моніторинг Wazuh"
+
+msgid "Website"
+msgstr "Сайт"
+
+msgid "Website address"
+msgstr "Адреса сайту"
+
+msgid "What does PRO add?"
+msgstr "Що додає PRO?"
+
+msgid "When"
+msgstr "Коли"
+
+msgid "When bots still fill in the registration form."
+msgstr "Коли боти й далі заповнюють форму реєстрації."
+
+msgid "When older content still uses http addresses."
+msgstr "Коли старі матеріали ще використовують адреси http."
+
+msgid "When several people work on the site."
+msgstr "Коли на сайті працює кілька людей."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "Коли домен є у списку браузерів, шифрується навіть перший візит. Опція готує домен, а заявку ви подаєте самі."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "Коли є й піддомени, наприклад магазин."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "Коли ви видаляєте плагін, його налаштування залишаються у WordPress. Після повторного встановлення все працюватиме як раніше."
+
+msgid "When you want to know where the attempts come from."
+msgstr "Коли треба знати, звідки надходять спроби."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "Коли треба бачити, чи більшає атак."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Чи отримує ця версія PHP виправлення безпеки. Змінити версію можна у вашого хостинг-провайдера."
+
+msgid "Will be saved:"
+msgstr "Буде збережено:"
+
+msgid "With this option"
+msgstr "З цією опцією"
+
+msgid "Withdrawn"
+msgstr "Відкликано"
+
+msgid "Without this option"
+msgstr "Без цієї опції"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "WordPress не зміг надіслати повідомлення. Збережіть дані у файл."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "WordPress має інтерфейси, які багатьом сайтам не потрібні. Залиште ввімкненим лише те, чим користуєтеся."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "WordPress ще не шукав оновлень."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "WordPress востаннє шукав оновлення: %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "WordPress має шукати оновлення двічі на день, але не робив цього понад 3 дні. Можливо, його заплановані завдання не працюють."
+
+msgid "WordPress up to date"
+msgstr "Актуальний WordPress"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "WordPress.org закрив цей плагін через проблему з безпекою."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "WordPress.org закрив цей плагін (%s) через проблему з безпекою."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "WordPress.org закрив цей плагін (%s)."
+
+msgid "WordPress.org closed this plugin."
+msgstr "WordPress.org закрив цей плагін."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "WordPress.org відповів не на всі запити. Попередні результати збережено. Спробуйте ще раз пізніше."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "WordPress.org має інший плагін із такою самою назвою папки: %s. Оновлення замінило б ним ваш плагін. Перейменуйте папку свого плагіна або запитайте його автора."
+
+msgid "Works with Cloudflare"
+msgstr "Працює з Cloudflare"
+
+msgid "Worth turning on"
+msgstr "Варто ввімкнути"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Запишіть нову адресу, перш ніж вийти з панелі керування. Стара перестане працювати."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Записує правило Apache, де це підтримується. Сервер має дозволяти перевизначення через .htaccess; відповідь перевіряйте окремо."
+
+msgid "XML-RPC blocked"
+msgstr "Блокування XML-RPC"
+
+msgid "You already have in Free"
+msgstr "Це вже є у Free"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "Вам не дозволено керувати двофакторним входом цього користувача."
+
+msgid "You are not allowed to perform this action."
+msgstr "Вам не дозволено виконувати цю дію."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Ви відкрили цю сторінку через Access. Окремо перевірте, чи захищає він також wp-login.php."
+
+msgid "You cannot sign in?"
+msgstr "Не можете увійти?"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "Ви вибираєте ролі, яким потрібна 2FA, і даєте людям час на налаштування."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "У вас немає телефону з кодами для входу"
+
+msgid "You do not remember the login address"
+msgstr "Ви не пам’ятаєте адресу входу"
+
+msgid "You do not remember the password"
+msgstr "Ви не пам’ятаєте пароль"
+
+msgid "You have signed in. You can continue your work."
+msgstr "Ви увійшли. Можете продовжити роботу."
+
+msgid "You have unsaved changes."
+msgstr "У вас є незбережені зміни."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "У вас є незбережені зміни. Змінити мову та відкинути їх?"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "Ви дізнаєтеся про загрозу, не відкриваючи панель."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Щоб отримати доступ до цієї кінцевої точки, потрібно увійти в систему."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "Потрібні безкоштовний обліковий запис Cloudflare і два ключі. Ваш сайт не обов’язково має працювати через Cloudflare. Turnstile надсилає дані відвідувачів до Cloudflare, тому додайте його до своєї політики конфіденційності."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "Ви бачите, що хтось намагається увійти, але не бачите звідки."
+
+msgid "Your access details"
+msgstr "Ваші дані доступу"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Ваш обліковий запис не має дійсної адреси електронної пошти. Додайте її у профілі WordPress."
+
+msgid "Your account is now protected by its password only."
+msgstr "Ваш обліковий запис тепер захищено лише паролем."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Тепер вашому обліковому запису потрібен код під час кожного входу."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Обліковий запис заблоковано на 5 хвилин. Якщо це були не ви, змініть пароль."
+
+msgid "Your backup codes"
+msgstr "Ваші резервні коди"
+
+msgid "Your current plan"
+msgstr "Ваш поточний пакет"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Нові дані для входу прямують на вашу електронну адресу."
+
+msgid "Your other sessions were ended."
+msgstr "Ваші інші сеанси завершено."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "У вашому обліковому записі немає двофакторного входу, тому ці операції захищає лише ваш пароль. Увімкніть 2FA для свого облікового запису."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Ваш пароль змінено, тому кожен пристрій знову потребує коду."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Ваш пароль не включено до цього листа. Netsensai Shield ніколи не надсилає паролі, токени чи дані сеансу."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Для вашої ролі потрібен двофакторний вхід. Налаштуйте його протягом %d дня."
+msgstr[1] "Для вашої ролі потрібен двофакторний вхід. Налаштуйте його протягом %d днів."
+msgstr[2] "Для вашої ролі потрібен двофакторний вхід. Налаштуйте його протягом %d днів."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Ваш код входу: %1$s\n\nДійсний протягом %2$d хв і може бути використаний один раз. Якщо ви не намагалися увійти, змініть пароль."
+
+msgid "Your sign-in details"
+msgstr "Ваші дані для входу"
+
+msgid "Your sign-in details have changed"
+msgstr "Ваші дані для входу змінилися"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Ваші дані для входу змінилися, але WordPress не зміг надіслати лист. Збережіть їх у файл на вкладці «Допомога»."
+
+msgid "Your site"
+msgstr "Ваш сайт"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Показ вашого сайту всередині чужої сторінки"
+
+msgid "Your store"
+msgstr "Ваш магазин"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] Налаштуйте двофакторний вхід"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Код входу"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] Коди входу електронною поштою вимкнено"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Дані доступу до сайту"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Ваші дані для входу змінилися"
+
+msgid "already configured in Shield"
+msgstr "уже налаштовано в Shield"
+
+msgid "attack (example)"
+msgstr "атака (приклад)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "застосунок автентифікації не увімкнено в Two-Factor"
+
+msgid "backup codes"
+msgstr "резервні коди"
+
+msgid "changed"
+msgstr "змінено"
+
+msgid "create new codes soon"
+msgstr "незабаром створіть нові коди"
+
+msgid "database write failed"
+msgstr "не вдалося записати в базу даних"
+
+msgid "imported before; a later reset stays in force"
+msgstr "імпортовано раніше; наступне скидання залишається чинним"
+
+msgid "invalid authenticator key"
+msgstr "недійсний ключ застосунку автентифікації"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "квіт."
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "серп."
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "груд."
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "лют."
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "січ."
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "лип."
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "черв."
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "бер."
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "трав."
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "лист."
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "жовт."
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "вер."
+
+msgctxt "month name"
+msgid "April"
+msgstr "квітня"
+
+msgctxt "month name"
+msgid "August"
+msgstr "серпня"
+
+msgctxt "month name"
+msgid "December"
+msgstr "грудня"
+
+msgctxt "month name"
+msgid "February"
+msgstr "лютого"
+
+msgctxt "month name"
+msgid "January"
+msgstr "січня"
+
+msgctxt "month name"
+msgid "July"
+msgstr "липня"
+
+msgctxt "month name"
+msgid "June"
+msgstr "червня"
+
+msgctxt "month name"
+msgid "March"
+msgstr "березня"
+
+msgctxt "month name"
+msgid "May"
+msgstr "травня"
+
+msgctxt "month name"
+msgid "November"
+msgstr "листопада"
+
+msgctxt "month name"
+msgid "October"
+msgstr "жовтня"
+
+msgctxt "month name"
+msgid "September"
+msgstr "вересня"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "немає застосунку автентифікації (лише електронна пошта або резервні коди) — потрібно налаштувати 2FA у Shield"
+
+msgid "no encryption key configured"
+msgstr "ключ шифрування не налаштовано"
+
+msgid "not known"
+msgstr "невідомо"
+
+msgid "off"
+msgstr "вимкнено"
+
+msgid "on"
+msgstr "увімкнено"
+
+msgid "temporarily locked"
+msgstr "тимчасово заблоковано"
+
+msgid "turned off"
+msgstr "вимкнено"
+
+msgid "user no longer exists"
+msgstr "користувача більше не існує"
+
+msgid "visitors"
+msgstr "відвідувачі"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "пт"
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "пн"
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "сб"
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "нд"
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "чт"
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "вт"
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "ср"
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "п’ятниця"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "понеділок"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "субота"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "неділя"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "четвер"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "вівторок"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "середа"

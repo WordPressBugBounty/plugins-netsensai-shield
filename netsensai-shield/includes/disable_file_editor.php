@@ -16,7 +16,7 @@ function ns_shield_disable_file_editor() {
     if ( get_option( 'ns_shield_file_editor' ) ) {
         // Disable file editing if not already defined.
         if ( ! defined( 'DISALLOW_FILE_EDIT' ) ) {
-            define( 'DISALLOW_FILE_EDIT', true );
+            define( 'DISALLOW_FILE_EDIT', true ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedConstantFound -- WordPress core constant.
         }
     }
 }

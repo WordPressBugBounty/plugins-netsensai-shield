@@ -41,7 +41,7 @@ function ns_shield_get_custom_slug() {
 function ns_shield_login_url_is_enabled() {
     $value = get_option( 'ns_shield_login_url_enabled', false );
 
-    return true === $value || 1 === $value || '1' === $value;
+    return ( true === $value || 1 === $value || '1' === $value ) && (bool) get_option( 'permalink_structure' );
 }
 
 /**
@@ -69,19 +69,25 @@ function ns_shield_is_custom_login_request() {
         return false;
     }
 
-    if ( intval( get_query_var( 'ns_shield_custom_login' ) ) === 1 ) {
-        return true;
-    }
 
     $request_uri = isset( $_SERVER['REQUEST_URI'] )
         ? sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) )
         : '';
+
+    // Asked several times in one request (headers, init, wp_loaded, template_redirect); the answer changes only with these inputs.
+    static $answers = array();
+    $key = $request_uri . "\n" . (string) get_option( 'ns_shield_login_url', '' ) . "\n" . home_url( '/' );
+    if ( isset( $answers[ $key ] ) ) {
+        return $answers[ $key ];
+    }
+
     $path = (string) wp_parse_url( $request_uri, PHP_URL_PATH );
     $path = rtrim( $path, '/' );
 
-    $custom_path = rtrim( '/' . ns_shield_get_custom_slug(), '/' );
+    $custom_path = rtrim( (string) wp_parse_url( home_url( '/' . ns_shield_get_custom_slug() ), PHP_URL_PATH ), '/' );
 
-    return ( $path === $custom_path );
+    $answers[ $key ] = ( $path === $custom_path );
+    return $answers[ $key ];
 }
 
 /**
@@ -107,7 +113,7 @@ add_action( 'init', 'ns_shield_add_rewrite_rule', 1 );
  * @return void
  */
 function ns_shield_mark_login_url_rewrite_flush_required() {
-    update_option( 'ns_shield_rewrite_flush_required', true, false );
+    update_option( 'ns_shield_rewrite_flush_required', wp_generate_uuid4(), false );
 }
 
 /**
@@ -150,7 +156,7 @@ add_action( 'update_option_ns_shield_login_url_enabled', 'ns_shield_login_url_op
 function ns_shield_flush_pending_login_url_rewrite_rules() {
     $flush_required = get_option( 'ns_shield_rewrite_flush_required', false );
 
-    if ( true !== $flush_required && 1 !== $flush_required && '1' !== $flush_required ) {
+    if ( ! $flush_required ) {
         return;
     }
 
@@ -174,7 +180,9 @@ function ns_shield_flush_pending_login_url_rewrite_rules() {
     }
 
     if ( $is_verified ) {
-        delete_option( 'ns_shield_rewrite_flush_required' );
+        global $wpdb;
+        $wpdb->query( $wpdb->prepare( "DELETE FROM {$wpdb->options} WHERE option_name='ns_shield_rewrite_flush_required' AND BINARY option_value=%s", maybe_serialize( $flush_required ) ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery -- Authoritative read or write of the stored row; a cached value would be stale here.
+        wp_cache_delete( 'ns_shield_rewrite_flush_required', 'options' );
     }
 }
 add_action( 'wp_loaded', 'ns_shield_flush_pending_login_url_rewrite_rules', 0 );
@@ -188,75 +196,7 @@ function ns_shield_query_vars( $vars ) {
 }
 add_filter( 'query_vars', 'ns_shield_query_vars' );
 
-/**
- * Blokuje domyślne URL-e logowania i /wp-admin dla niezalogowanych,
- * z uniknięciem fałszywych 404 na podstronach (Woo/motywy) oraz whitelistą admin-ajax/admin-post.
- */
-function ns_shield_block_default_urls() {
-    // Jeśli to nasz custom login – nic nie blokuj tutaj.
-    if ( ns_shield_is_custom_login_request() ) {
-        return;
-    }
-
-    if ( ! ns_shield_login_url_is_enabled() ) {
-        return;
-    }
-
-    // Bieżąca ścieżka żądania (bez trailing slash)
-    $request_uri_full = isset( $_SERVER['REQUEST_URI'] )
-        ? sanitize_text_field( wp_unslash( $_SERVER['REQUEST_URI'] ) )
-        : '';
-    $parsed_url   = wp_parse_url( $request_uri_full );
-    $request_path = isset( $parsed_url['path'] ) ? rtrim( $parsed_url['path'], '/' ) : '';
-
-    // Zestaw znanych domyślnych ścieżek logowania WordPress
-    $default_login_paths = array( '/wp-login.php','/wp_login.php','/login.php','/wp-login','/wp_login','/login' );
-    $is_default_login    = in_array( $request_path, $default_login_paths, true );
-
-    // action=lostpassword/register – blokuj TYLKO na prawdziwym wp-login, nie globalnie (unikamy 404 na front-endzie)
-    $action_param = isset( $_GET['action'] ) ? sanitize_text_field( wp_unslash( $_GET['action'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Public login routing parameter; it does not change state.
-    if ( $action_param && in_array( $action_param, array( 'register', 'lostpassword' ), true ) ) {
-        if ( $is_default_login ) {
-            ns_shield_die_404();
-        }
-        // jeżeli to nie wp-login – przepuszczamy (np. WooCommerce/motyw).
-    }
-
-    // Obsługa prób wejścia na domyślne loginy
-    if ( $is_default_login ) {
-        // 1) wylogowanie → redirect na nasz slug z loggedout=true
-       $loggedout = isset( $_GET['loggedout'] ) ? sanitize_text_field( wp_unslash( $_GET['loggedout'] ) ) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Public login routing parameter; it does not change state.
-if ( $loggedout === 'true' ) {
-    ns_shield_die_404_brand( 'loggedout_on_default_wp_login_strict', array( 'path_norm' => $path ) );
-}
-
-        // 2) bezpieczne stany przekieruj na nasz slug z zachowaniem parametrów
-        $pass_qs_keys = array( 'checkemail', 'action', 'key', 'login', 'redirect_to', 'reauth', 'wp_lang' );
-        $qs = array();
-        foreach ( $pass_qs_keys as $k ) {
-            if ( isset( $_GET[ $k ] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Public login routing parameter; it does not change state.
-                $qs[ $k ] = sanitize_text_field( wp_unslash( $_GET[ $k ] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Public login routing parameter; it does not change state.
-            }
-        }
-        if ( ! empty( $qs ) ) {
-            wp_safe_redirect( add_query_arg( $qs, home_url( '/' . ns_shield_get_custom_slug() ) ) );
-            exit;
-        }
-
-        // 3) reszta przypadków → 404
-        ns_shield_die_404();
-    }
-
-    // /wp-admin dla niezalogowanych – pozwól na publiczne admin-ajax.php i admin-post.php (często używane przez front)
-    if ( ! is_user_logged_in() && 0 === strpos( $request_path, '/wp-admin' ) ) {
-        if ( preg_match( '#^/wp-admin/(admin-ajax\.php|admin-post\.php)$#', $request_path ) ) {
-            return; // whitelista
-        }
-        ns_shield_die_404();
-    }
-}
-add_action( 'wp_loaded', 'ns_shield_block_default_urls' );
-
+// K10C (C16): the old ns_shield_block_default_urls() (undefined $path, unhooked at runtime by login-url-guard.php) was removed.
 /**
  * Obsługuje wyświetlanie wp-login.php na naszym custom slugu.
  */
@@ -276,7 +216,8 @@ function ns_shield_handle_custom_login_page() {
             : '';
         $error = '';
 
-        require_once ABSPATH . 'wp-login.php';
+        status_header( 200 );
+    require_once ABSPATH . 'wp-login.php';
         exit;
     }
 }
@@ -431,29 +372,6 @@ function ns_shield_custom_logout_url( $redirect_to, $requested_redirect_to, $use
 add_filter( 'logout_redirect', 'ns_shield_custom_logout_url', 10, 3 );
 
 /**
- * NOWE: przekierowanie wp-login.php?checkemail=... na custom slug.
- * Uruchamiane tylko na stronie logowania (login_init), gdy WP i pluggable są już gotowe.
- */
-function ns_shield_redirect_checkemail_on_login() {
-    if ( ! ns_shield_login_url_is_enabled() ) {
-        return;
-    }
-    // nie przekierowuj, jeśli już jesteśmy na customowym slugu
-    if ( ns_shield_is_custom_login_request() ) {
-        return;
-    }
-    // tylko gdy przychodzi query checkemail=...
-    if ( isset( $_GET['checkemail'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-        $val  = sanitize_text_field( wp_unslash( $_GET['checkemail'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended
-        $slug = ns_shield_get_custom_slug();
-        $url  = add_query_arg( 'checkemail', $val, home_url( '/' . $slug ) );
-        wp_safe_redirect( $url );
-        exit;
-    }
-}
-add_action( 'login_init', 'ns_shield_redirect_checkemail_on_login', 0 );
-
-/**
  * Wyłącza autocomplete w formularzu logowania.
  */
 function ns_shield_disable_autocomplete() {
@@ -492,16 +410,6 @@ function ns_shield_login_form_action( $action ) {
     return home_url( '/' . $slug . $query );
 }
 add_filter( 'login_form_action', 'ns_shield_login_form_action', 10, 1 );
-
-/**
- * Ustaw nagłówki anty-cache wyłącznie na naszym slugu (stabilność przy CDN/WAF).
- */
-add_action( 'send_headers', function () {
-    if ( ns_shield_is_custom_login_request() ) {
-        header( 'Cache-Control: no-store, no-cache, must-revalidate, max-age=0' );
-        header( 'Pragma: no-cache' );
-    }
-});
 
 /** Załadowanie strażnika URL */
 require_once __DIR__ . '/integrations/login-url-guard.php';
@@ -546,3 +454,16 @@ function ns_shield_change_login_url() {
     </script>
     <?php
 }
+
+/** Core sometimes returns relative login redirects (password reset confirmation). */
+function ns_shield_resolve_relative_login_redirect( $location ) {
+    if ( ! ns_shield_login_url_is_enabled() || ! is_string( $location ) ) { return $location; }
+    $parts = wp_parse_url( $location );
+    if ( ! is_array( $parts ) || isset( $parts['host'] ) || isset( $parts['scheme'] ) ) { return $location; }
+    $custom = (string) wp_parse_url( home_url( '/' . ns_shield_get_custom_slug() . '/' ), PHP_URL_PATH );
+    if ( ! in_array( $parts['path'] ?? '', array( 'wp-login.php', $custom . 'wp-login.php' ), true ) ) { return $location; }
+    return home_url( '/' . ns_shield_get_custom_slug() . '/' ) . ( isset( $parts['query'] ) ? '?' . $parts['query'] : '' );
+}
+add_filter( 'wp_redirect', 'ns_shield_resolve_relative_login_redirect' );
+add_filter( 'lostpassword_redirect', 'ns_shield_resolve_relative_login_redirect' );
+add_filter( 'registration_redirect', 'ns_shield_resolve_relative_login_redirect' );

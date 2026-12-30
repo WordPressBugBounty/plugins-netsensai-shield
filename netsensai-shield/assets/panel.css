@@ -1,0 +1,405 @@
+/* Scoped native admin view; no external fonts or global WordPress overrides. */
+#netsensai-shield-plugin.nss-panel{max-width:1280px;margin:24px 20px 32px 0;color:#17283c;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+#netsensai-shield-plugin .nss-header{position:relative;z-index:5;background:#fff;border:1px solid #d4dce5;border-top:4px solid #dfcc28;border-radius:8px}
+#netsensai-shield-plugin .nss-header-row{display:flex;align-items:center;gap:14px;padding:12px 18px}
+#netsensai-shield-plugin .nss-header img{object-fit:contain;flex-shrink:0}
+#netsensai-shield-plugin h1{font-size:21px;line-height:1.3;padding:0;margin:0;color:#17283c;white-space:nowrap}
+#netsensai-shield-plugin h2{font-size:20px;line-height:1.4;color:#17283c}
+#netsensai-shield-plugin h3{font-size:16px;line-height:1.5;margin:0 0 12px;color:#17283c}
+#netsensai-shield-plugin p{font-size:13px;line-height:1.6;margin:8px 0 12px}
+#netsensai-shield-plugin .nss-header p{margin:2px 0 0;color:#445569;font-size:12px}
+#netsensai-shield-plugin .nss-title{min-width:0}
+#netsensai-shield-plugin .nss-header-tools{display:flex;align-items:center;gap:12px;margin-left:auto;flex-shrink:0}
+#netsensai-shield-plugin .nss-edition{font-size:13px;vertical-align:middle;background:#f4f1cc;color:#4c4600;border-radius:4px;padding:4px 8px}
+#netsensai-shield-plugin .nss-badge{flex-shrink:0;border:1px solid #c5d2df;border-radius:20px;background:#f4f7fa;padding:4px 10px;font-size:12px;white-space:nowrap}
+#netsensai-shield-plugin .nss-nav{padding:0;border-bottom:1px solid #d4dce5;margin-bottom:22px}
+#netsensai-shield-plugin a{color:#135d95;text-underline-offset:3px}
+#netsensai-shield-plugin .nss-nav a{font-weight:600}
+#netsensai-shield-plugin .nss-muted{color:#48596b}
+#netsensai-shield-plugin .nss-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#netsensai-shield-plugin .nss-card{border:1px solid #d4dce5;border-radius:8px;background:#fff;padding:20px;min-width:0}
+#netsensai-shield-plugin .nss-option{border-top:1px solid #e4e9ef;padding:16px 0}
+#netsensai-shield-plugin .nss-option:last-child{padding-bottom:0}
+#netsensai-shield-plugin .nss-toggle{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;font-weight:600;cursor:pointer;font-size:14px}
+#netsensai-shield-plugin .nss-toggle-control{display:inline-flex;align-items:center;gap:7px;flex-shrink:0;min-width:64px;font-size:12px;font-weight:400}
+#netsensai-shield-plugin input[type=checkbox]{width:19px;height:19px;margin:1px 0 0;flex-shrink:0}
+#netsensai-shield-plugin input[type=text],#netsensai-shield-plugin input[type=password],#netsensai-shield-plugin textarea{max-width:100%;width:100%;box-sizing:border-box;margin-top:6px}
+#netsensai-shield-plugin textarea{min-height:80px}
+/* The save bar stays in view while the settings scroll; a focused field is never left under it. */
+html:has(#netsensai-shield-plugin .nss-actions){scroll-padding-bottom:84px}
+#netsensai-shield-plugin .nss-actions{position:sticky;bottom:8px;z-index:5;display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:18px 0 22px;padding:10px 16px;border:1px solid #d4dce5;border-radius:8px;background:#fff;box-shadow:0 6px 20px #0f1c2a26}
+#netsensai-shield-plugin .nss-actions .button-primary{background:#163f65;border-color:#163f65;padding:0 20px;font-size:14px}
+#netsensai-shield-plugin .nss-actions .button-primary:hover,#netsensai-shield-plugin .nss-actions .button-primary:focus{background:#0d2b47;border-color:#e9ec18;color:#e9ec18}
+#netsensai-shield-plugin .nss-dirty{color:#875200;font-weight:600}
+#netsensai-shield-plugin .nss-section{margin:12px 0;scroll-margin-top:55px}
+#netsensai-shield-plugin summary{cursor:pointer;font-size:16px;font-weight:600;padding:3px 0}
+#netsensai-shield-plugin details[open]>summary{margin-bottom:16px}
+#netsensai-shield-plugin :is(a,button,input,textarea,summary,[tabindex]):focus-visible{outline:3px solid #166eae;outline-offset:3px;box-shadow:none}
+#netsensai-shield-plugin .nss-table-scroll{overflow-x:auto;margin-top:14px}
+#netsensai-shield-plugin table{font-size:13px;color:#17283c}
+#netsensai-shield-plugin th,#netsensai-shield-plugin td{vertical-align:top;padding:10px;min-width:110px}
+#netsensai-shield-plugin caption{text-align:left;color:#48596b;padding:0 0 12px}
+#netsensai-shield-plugin .nss-promo{display:flex;gap:20px;align-items:center;border-left:4px solid #dfcc28;margin-top:18px}
+#netsensai-shield-plugin .nss-promo>div{flex:1}
+#netsensai-shield-plugin .nss-comparison{margin-top:20px;border-top:1px solid #d4dce5;padding-top:18px}
+@media(max-width:1100px){#netsensai-shield-plugin .nss-groups{grid-template-columns:1fr}#netsensai-shield-plugin .nss-option{padding:14px 0}#netsensai-shield-plugin .nss-badge{display:none}}
+@media(max-width:600px){#netsensai-shield-plugin.nss-panel{margin:16px 10px 24px 0}#netsensai-shield-plugin .nss-header-row{flex-wrap:wrap;padding:12px}#netsensai-shield-plugin .nss-card{padding:16px}#netsensai-shield-plugin h1{font-size:19px}#netsensai-shield-plugin .nss-header img{width:36px;height:36px}#netsensai-shield-plugin .nss-promo{align-items:flex-start;flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){#netsensai-shield-plugin *{scroll-behavior:auto}}
+#netsensai-shield-plugin .nss-toggle-control{position:relative;display:inline-flex;gap:7px;align-items:center;flex-shrink:0}
+#netsensai-shield-plugin .nss-toggle-control input.nss-switch{position:absolute;left:0;top:0;width:42px;height:24px;margin:0;opacity:0;cursor:pointer;z-index:1}
+/* One switch component: same size and motion everywhere; the state is also shown by knob position and a check mark. */
+#netsensai-shield-plugin .nss-slider{display:inline-block;position:relative;width:42px;height:24px;flex-shrink:0;border-radius:20px;background:#e3e9ef;border:1px solid #6b7c8e;box-sizing:border-box;transition:background .18s,border-color .18s}
+#netsensai-shield-plugin .nss-slider:before{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#6b7c8e;color:#33475b;font:700 11px/16px Arial,sans-serif;text-align:center;transition:transform .18s,background .18s}
+#netsensai-shield-plugin input.nss-switch:checked+.nss-slider,#netsensai-shield-plugin .nss-switch-button[aria-checked=true] .nss-slider{background:#33475b;border-color:#33475b}
+#netsensai-shield-plugin input.nss-switch:checked+.nss-slider:before,#netsensai-shield-plugin .nss-switch-button[aria-checked=true] .nss-slider:before{content:"\2713";background:#fff;transform:translateX(18px)}
+#netsensai-shield-plugin input.nss-switch:disabled+.nss-slider{opacity:.55}
+@media(prefers-reduced-motion:reduce){#netsensai-shield-plugin :is(.nss-slider,.nss-slider:before){transition:none}}
+#netsensai-shield-plugin input.nss-switch:focus-visible+.nss-slider{outline:3px solid #166eae;outline-offset:3px}
+#netsensai-shield-plugin .nss-switch-button{display:inline-flex;align-items:center;gap:7px;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+#netsensai-shield-plugin .nss-option-help{margin-top:7px}
+#netsensai-shield-plugin .nss-option-help>summary{font-size:12px;font-weight:400;color:#135d95;width:fit-content;padding:2px 0}
+#netsensai-shield-plugin .nss-option-help[open]>summary{margin-bottom:7px}
+#netsensai-shield-plugin .nss-tooltip{display:none;position:absolute;z-index:10;right:0;bottom:calc(100% + 8px);width:min(270px,68vw);padding:12px;border-radius:6px;background:#17283c;color:#fff;font-size:12px;font-weight:400;line-height:1.5;box-shadow:0 3px 12px #0003;text-align:left}
+#netsensai-shield-plugin .nss-toggle-control:not(.nss-hide-tooltip):is(:hover,:focus-within) .nss-tooltip{display:block}
+#netsensai-shield-plugin .nss-dependent{margin-top:10px}
+#netsensai-shield-plugin .nss-confirm-box{margin:10px 0 0;padding:10px 12px;border-left:3px solid #d63638}
+#netsensai-shield-plugin .nss-confirm-box[hidden]{display:none}
+#netsensai-shield-plugin .nss-theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;padding:0;border:1px solid #c5d2df;border-radius:6px;background:#f4f7fa;color:#17283c;cursor:pointer}
+#netsensai-shield-plugin .nss-theme-toggle:hover{background:#e7edf3}
+#netsensai-shield-plugin .nss-sun,#netsensai-shield-plugin[data-theme=dark] .nss-moon{display:none}
+#netsensai-shield-plugin[data-theme=dark] .nss-sun{display:block}
+#netsensai-shield-plugin .nss-lang-control{display:inline-flex;align-items:center;gap:6px;margin:0;flex-wrap:nowrap}
+#netsensai-shield-plugin .nss-lang-label{font-size:12px;color:#4a5a6a;white-space:nowrap}
+#netsensai-shield-plugin .nss-lang-label::after{content:":"}
+#netsensai-shield-plugin .nss-lang-control select{margin:0;min-height:30px;line-height:28px;padding:0 24px 0 9px;border-radius:6px;font-size:12px;flex:0 0 auto;max-width:230px;text-overflow:ellipsis}
+#netsensai-shield-plugin .nss-lang-control select:focus-visible{outline:2px solid #163f65;outline-offset:2px}
+.nss-lang-control{display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin:8px 0}
+/* Notification centre. One tone per type; the list scrolls inside a panel of fixed maximum size. */
+#netsensai-shield-plugin .nss-type-success{--nss-tone:#176141}
+#netsensai-shield-plugin .nss-type-info{--nss-tone:#135d95}
+#netsensai-shield-plugin .nss-type-warning{--nss-tone:#a35200}
+#netsensai-shield-plugin .nss-type-error{--nss-tone:#b3261e}
+#netsensai-shield-plugin .nss-type-security{--nss-tone:#6240a8}
+#netsensai-shield-plugin .nss-notify{position:relative}
+#netsensai-shield-plugin .nss-bell{position:relative;width:fit-content;margin-left:auto}
+#netsensai-shield-plugin .nss-bell>summary{position:relative;display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:30px;height:30px;padding:0;margin:0;list-style:none;border:1px solid #c5d2df;border-radius:6px;background:#f4f7fa;color:#17283c;font-size:13px;transition:background .15s}
+#netsensai-shield-plugin .nss-bell>summary::-webkit-details-marker{display:none}
+#netsensai-shield-plugin .nss-bell[open]>summary{margin-bottom:0}
+#netsensai-shield-plugin .nss-bell>summary:hover,#netsensai-shield-plugin .nss-bell[open]>summary{background:#e7edf3}
+#netsensai-shield-plugin .nss-bell-count{position:absolute;top:-7px;right:-7px;min-width:18px;height:18px;padding:0 4px;box-sizing:border-box;border-radius:9px;background:#b3261e;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center}
+#netsensai-shield-plugin .nss-bell-count[hidden]{display:none}
+#netsensai-shield-plugin .nss-count-bump{animation:nss-count .24s ease-out}
+#netsensai-shield-plugin .nss-bell-pulse{animation:nss-bell-pulse .4s ease}
+@keyframes nss-count{50%{transform:scale(1.25)}}
+@keyframes nss-bell-pulse{50%{transform:scale(1.12)}}
+@keyframes nss-pop{from{opacity:0;transform:translateY(-6px)}}
+#netsensai-shield-plugin .nss-bell-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:20;display:flex;flex-direction:column;box-sizing:border-box;width:min(320px,calc(100vw - 28px));max-height:min(420px,70vh);border:1px solid #c5d2df;border-radius:8px;background:#fff;box-shadow:0 10px 30px #0f1c2a2e;animation:nss-pop .16s ease-out}
+#netsensai-shield-plugin .nss-bell-head{flex:none;padding:12px 14px 10px;border-bottom:1px solid #e4e9ef}
+#netsensai-shield-plugin .nss-bell-title{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+#netsensai-shield-plugin .nss-bell-title h3{margin:0;font-size:14px}
+#netsensai-shield-plugin .nss-bell-unread{font-size:12px;color:#48596b;white-space:nowrap}
+#netsensai-shield-plugin .nss-read-all,#netsensai-shield-plugin .nss-note-actions button,#netsensai-shield-plugin .nss-note-more{padding:0;border:0;background:none;color:#135d95;font:inherit;font-size:12px;line-height:1.5;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+#netsensai-shield-plugin .nss-read-all{margin-top:2px}
+#netsensai-shield-plugin .nss-read-all[hidden],#netsensai-shield-plugin .nss-note-more[hidden],#netsensai-shield-plugin .nss-note-group[hidden]{display:none}
+#netsensai-shield-plugin .nss-note-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;border-radius:0 0 7px 7px}
+#netsensai-shield-plugin .nss-bell-empty{margin:0;padding:22px 16px;text-align:center;color:#48596b}
+#netsensai-shield-plugin .nss-note-group h4{position:sticky;top:0;z-index:1;margin:0;padding:5px 14px;background:#f4f7fa;color:#48596b;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+#netsensai-shield-plugin .nss-note-group ul{margin:0}
+#netsensai-shield-plugin .nss-note{display:flex;gap:10px;margin:0;padding:10px 14px;border-top:1px solid #e9eef3}
+#netsensai-shield-plugin .nss-note-group li:first-child{border-top:0}
+#netsensai-shield-plugin .nss-note-icon{flex:none;display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:6px;color:var(--nss-tone);background:color-mix(in srgb,var(--nss-tone) 13%,transparent)}
+#netsensai-shield-plugin .nss-note-body{flex:1 1 auto;min-width:0}
+#netsensai-shield-plugin .nss-note-body p{margin:0;overflow-wrap:anywhere}
+#netsensai-shield-plugin .nss-note-title{font-size:13px;font-weight:500;line-height:1.4;color:#17283c}
+#netsensai-shield-plugin .nss-note.is-unread{background:color-mix(in srgb,var(--nss-tone) 5%,transparent)}
+#netsensai-shield-plugin .nss-note.is-unread .nss-note-title{font-weight:700}
+#netsensai-shield-plugin .nss-note-repeat{display:inline-block;padding:0 5px;border-radius:8px;background:#e7edf3;color:#38495b;font-size:11px;font-weight:600}
+#netsensai-shield-plugin .nss-note-text{margin-top:2px;font-size:12px;line-height:1.45;color:#3c4d60}
+.js #netsensai-shield-plugin .nss-note-text:not(.is-open){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#netsensai-shield-plugin .nss-note-meta{display:flex;flex-wrap:wrap;gap:0 6px;margin-top:4px;font-size:11px;line-height:1.5;color:#5c6b7b}
+#netsensai-shield-plugin .nss-note-meta>*+*:before{content:"\00b7";margin-right:6px}
+#netsensai-shield-plugin .nss-note-status{font-weight:600;color:var(--nss-tone)}
+#netsensai-shield-plugin .nss-note-actions{display:flex;flex-wrap:wrap;gap:0 12px;margin-top:2px;font-size:12px}
+#netsensai-shield-plugin .nss-note-actions:empty{display:none}
+#netsensai-shield-plugin .nss-toasts{display:grid;gap:8px;margin-top:8px}
+#netsensai-shield-plugin .nss-toasts:not(:has(.nss-toast)){display:none}
+#netsensai-shield-plugin .nss-header-tools .nss-toasts{position:fixed;top:44px;right:14px;z-index:9990;width:min(320px,calc(100vw - 28px));margin:0}
+#netsensai-shield-plugin .nss-toast{position:relative;display:flex;gap:10px;box-sizing:border-box;padding:10px 30px 10px 12px;border:1px solid #d4dce5;border-radius:8px;background:#fff;box-shadow:0 4px 14px #0f1c2a24;transition:opacity .35s,transform .35s}
+#netsensai-shield-plugin .nss-toast-text{margin-top:2px;font-size:12px;line-height:1.45;color:#3c4d60;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+#netsensai-shield-plugin .nss-toast-leave{opacity:0;transform:translateY(-14px)}
+#netsensai-shield-plugin .nss-toast-close{position:absolute;top:6px;right:6px;width:22px;height:22px;padding:0;border:0;background:none;color:inherit;font-size:18px;line-height:1;cursor:pointer}
+.no-js #netsensai-shield-plugin .nss-toast-close{display:none}
+@media(max-width:782px){#netsensai-shield-plugin .nss-header-tools .nss-toasts{top:54px}}
+@media(max-width:600px){#netsensai-shield-plugin .nss-bell-panel{position:fixed;top:54px;left:12px;right:12px;width:auto;max-height:70vh}}
+@media(prefers-reduced-motion:reduce){#netsensai-shield-plugin :is(.nss-bell-pulse,.nss-count-bump,.nss-bell-panel){animation:none}#netsensai-shield-plugin :is(.nss-toast,.nss-bell>summary){transition:none}}
+#netsensai-shield-plugin[data-theme=dark]{background:#101923;color:#e8eef6;padding:18px;border-radius:8px;color-scheme:dark}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-header,.nss-card){background:#1b2938;border-color:#435366}
+#netsensai-shield-plugin[data-theme=dark] :is(h1,h2,h3,label,summary,table,th,td){color:#e8eef6}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-muted,.nss-header p,caption){color:#bac9d9}
+#netsensai-shield-plugin[data-theme=dark] :is(a,.nss-option-help>summary){color:#8dcbff}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-badge,.nss-theme-toggle){background:#25394e;border-color:#637f9b;color:#e8eef6}
+#netsensai-shield-plugin[data-theme=dark] .nss-lang-label{color:#c9d6e4}
+#netsensai-shield-plugin[data-theme=dark] .nss-lang-control select{background-color:#25394e;border-color:#637f9b;color:#e8eef6}
+#netsensai-shield-plugin[data-theme=dark] .nss-lang-control select:focus-visible{outline-color:#a5d7ff}
+#netsensai-shield-plugin[data-theme=dark] .nss-type-success{--nss-tone:#4fc897}
+#netsensai-shield-plugin[data-theme=dark] .nss-type-info{--nss-tone:#8dcbff}
+#netsensai-shield-plugin[data-theme=dark] .nss-type-warning{--nss-tone:#f0a24c}
+#netsensai-shield-plugin[data-theme=dark] .nss-type-error{--nss-tone:#f58a80}
+#netsensai-shield-plugin[data-theme=dark] .nss-type-security{--nss-tone:#b9a2f5}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-bell>summary){background:#25394e;border-color:#637f9b;color:#e8eef6}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-bell>summary:hover,.nss-bell[open]>summary){background:#2f4660}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-bell-panel,.nss-toast){background:#1b2938;border-color:#435366;color:#e8eef6}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-bell-head,.nss-note){border-color:#2f4053}
+#netsensai-shield-plugin[data-theme=dark] .nss-note-group h4{background:#22324a;color:#bac9d9}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-note-title){color:#e8eef6}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-note-text,.nss-toast-text,.nss-note-meta,.nss-bell-unread,.nss-bell-empty){color:#bac9d9}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-note-actions a,.nss-note-actions button,.nss-read-all,.nss-note-more){color:#8dcbff}
+#netsensai-shield-plugin[data-theme=dark] .nss-note-repeat{background:#2f4053;color:#d3dfeb}
+#netsensai-shield-plugin[data-theme=dark] .nss-note-status{color:var(--nss-tone)}
+#netsensai-shield-plugin[data-theme=dark] :is(input[type=text],input[type=password],textarea,select){background:#111d2a;color:#e8eef6;border-color:#71859a}
+#netsensai-shield-plugin[data-theme=dark] .nss-actions{background:#1b2938;border-color:#435366;box-shadow:0 6px 20px #0006}
+#netsensai-shield-plugin[data-theme=dark] .button{background:#263c52;color:#e8eef6;border-color:#7d99b5}
+#netsensai-shield-plugin[data-theme=dark] .button-primary{background:#a5d7ff;color:#102439;border-color:#a5d7ff}
+#netsensai-shield-plugin a.button-primary{color:#fff}
+#netsensai-shield-plugin[data-theme=dark] a.button-primary{color:#102439}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-dirty,#nss-save-state){color:#f4d77c}
+#netsensai-shield-plugin[data-theme=dark] :is(table,.striped>tbody>tr:nth-child(odd)){background:#1b2938}
+#netsensai-shield-plugin[data-theme=dark] .nss-tooltip{background:#edf5ff;color:#152639}
+#netsensai-shield-plugin[data-theme=dark] :is(a,button,input,textarea,summary,select,[tabindex]):focus-visible,#netsensai-shield-plugin[data-theme=dark] input.nss-switch:focus-visible+.nss-slider{outline-color:#9dd9ff}
+@media(max-width:600px){#netsensai-shield-plugin .nss-lang-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#netsensai-shield-plugin .nss-lang-control select{max-width:160px}#netsensai-shield-plugin .nss-header-tools{margin-left:0;flex-wrap:wrap}#netsensai-shield-plugin[data-theme=dark]{padding:10px}}
+/* Tabs. Without JavaScript every panel stays visible and the tabs are plain anchors. */
+#netsensai-shield-plugin .nss-tabs{display:flex;flex-wrap:wrap;gap:0 6px}
+#netsensai-shield-plugin .nss-tab{display:inline-block;box-sizing:border-box;padding:12px 18px 9px;border-bottom:3px solid transparent;font-size:14px;font-weight:600;color:#38495b;text-decoration:none}
+#netsensai-shield-plugin .nss-tab:hover{background:#f4f7fa;color:#17283c}
+#netsensai-shield-plugin .nss-tab.nss-tab-active{border-bottom-color:#17283c;background:#fbfcd6;color:#0a0d0e;font-weight:700}
+#netsensai-shield-plugin .nss-tab.nss-tab-dirty:after{content:"";display:inline-block;width:8px;height:8px;margin-left:7px;border-radius:50%;background:#b35c00;vertical-align:middle}
+#netsensai-shield-plugin .nss-tab-notice{margin:0 0 10px;padding:8px 12px;border-left:3px solid #b35c00;background:#fdf4e7;color:#6b3e00;font-weight:600}
+#netsensai-shield-plugin .nss-tab-notice[hidden]{display:none}
+#netsensai-shield-plugin .nss-panel-title{margin:0 0 12px}
+.js #netsensai-shield-plugin .nss-tabpanel:not(.nss-tab-active){display:none}
+/* One window size for every tab, set by the settings: the other panels take exactly that height and scroll inside when they hold more (an open list, a long form). Hidden ones keep their place but take no focus and are not read out. Below this width the settings are one long column and each tab keeps its own height. */
+@media(min-width:1101px){
+.js #netsensai-shield-plugin .nss-panels{display:grid;grid-template-columns:minmax(0,1fr);min-height:600px}
+.js #netsensai-shield-plugin .nss-panels>.nss-tabpanel{grid-area:1/1;margin:0}
+.js #netsensai-shield-plugin .nss-panels>.nss-tabpanel:not(#nss-protection){box-sizing:border-box;height:0;min-height:100%;overflow-y:auto}
+.js #netsensai-shield-plugin .nss-panels>.nss-tabpanel:not(.nss-tab-active){display:block;visibility:hidden}
+/* The whole window fits one screen: tighter rows here, the full touch spacing stays on narrow screens. */
+#wpbody-content:has(>#netsensai-shield-plugin){padding-bottom:36px}
+#netsensai-shield-plugin.nss-panel{margin:12px 20px 0 0}
+#netsensai-shield-plugin[data-theme=dark]{padding:14px 18px}
+#netsensai-shield-plugin .nss-header-row{padding:8px 18px}
+#netsensai-shield-plugin .nss-nav{margin-bottom:12px}
+#netsensai-shield-plugin .nss-tab{padding:9px 18px 6px}
+#netsensai-shield-plugin #nss-protection>h2{margin:0 0 2px}
+#netsensai-shield-plugin #nss-protection>h2+p{margin:0 0 8px}
+#netsensai-shield-plugin .nss-groups>.nss-card{padding:12px 18px}
+#netsensai-shield-plugin .nss-groups>.nss-card>h3{margin-bottom:8px}
+#netsensai-shield-plugin .nss-groups .nss-option{padding:8px 0 7px}
+#netsensai-shield-plugin .nss-groups .nss-option:last-child{padding-bottom:0}
+#netsensai-shield-plugin .nss-groups .nss-option-help{margin-top:0}
+#netsensai-shield-plugin .nss-groups .nss-2fa-actions{margin:5px 0 0;gap:6px}
+#netsensai-shield-plugin .nss-groups .nss-2fa-actions .button{min-height:30px;padding:0 10px;font-size:12px;line-height:28px}
+#netsensai-shield-plugin .nss-actions{margin:10px 0 0;padding:7px 16px}
+#netsensai-shield-plugin .nss-tabpanel.nss-card{padding:12px 20px}
+#netsensai-shield-plugin .nss-panel-title,#netsensai-shield-plugin .nss-panel-title+p{margin:0 0 6px}
+}
+@media(min-width:1101px) and (min-height:1050px){#netsensai-shield-plugin .nss-groups .nss-option{padding:12px 0 11px}}
+@media(max-width:600px){#netsensai-shield-plugin .nss-tabs{display:grid;grid-template-columns:1fr 1fr}#netsensai-shield-plugin .nss-tab{text-align:center;padding:10px 8px 8px}}
+#netsensai-shield-plugin[data-theme=dark] .nss-nav{border-color:#435366}
+#netsensai-shield-plugin[data-theme=dark] .nss-tab{color:#bac9d9}
+#netsensai-shield-plugin[data-theme=dark] .nss-tab:hover{background:#25394e;color:#fff}
+#netsensai-shield-plugin[data-theme=dark] .nss-tab.nss-tab-active{background:#2c3010;border-bottom-color:#e9ec18;color:#fff}
+#netsensai-shield-plugin[data-theme=dark] .nss-tab.nss-tab-dirty:after{background:#f0a24c}
+#netsensai-shield-plugin[data-theme=dark] .nss-tab-notice{background:#33271c;color:#f4d77c;border-color:#f0a24c}
+#netsensai-shield-plugin[data-theme=dark] .nss-slider{background:#25394e;border-color:#8ba0b5}
+#netsensai-shield-plugin[data-theme=dark] .nss-slider:before{background:#8ba0b5}
+#netsensai-shield-plugin[data-theme=dark] input.nss-switch:checked+.nss-slider,#netsensai-shield-plugin[data-theme=dark] .nss-switch-button[aria-checked=true] .nss-slider{background:#c5d2df;border-color:#c5d2df}
+#netsensai-shield-plugin[data-theme=dark] input.nss-switch:checked+.nss-slider:before,#netsensai-shield-plugin[data-theme=dark] .nss-switch-button[aria-checked=true] .nss-slider:before{background:#17283c;color:#c5d2df}
+/* License tab: one status card, then one list of folded sections. A state takes its colour from the notification tones. */
+#netsensai-shield-plugin .nss-lic-tab{margin:0}
+#netsensai-shield-plugin .nss-lic{padding:0;overflow:hidden}
+#netsensai-shield-plugin .nss-lic-head{display:flex;align-items:center;gap:12px;padding:12px 18px;background:color-mix(in srgb,var(--nss-tone) 8%,#fff);border-bottom:1px solid color-mix(in srgb,var(--nss-tone) 22%,#e4e9ef)}
+#netsensai-shield-plugin .nss-lic-start .nss-lic-head{background:#fdfbe8;border-bottom-color:#e7d98a}
+#netsensai-shield-plugin .nss-lic-icon{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;background:#17283c;color:#e9ec18}
+#netsensai-shield-plugin .nss-lic-heading{flex:1 1 auto;min-width:0}
+#netsensai-shield-plugin .nss-lic-heading h2{margin:0;padding:0;font-size:18px;line-height:1.3}
+#netsensai-shield-plugin .nss-lic-heading p{margin:1px 0 0;color:#38495b;line-height:1.45}
+#netsensai-shield-plugin .nss-lic-state{display:inline-flex;align-items:center;gap:7px;flex:none;max-width:44%;box-sizing:border-box;margin:0;padding:4px 11px;border:1px solid color-mix(in srgb,var(--nss-tone) 45%,#d4dce5);border-radius:14px;background:#fff;color:color-mix(in srgb,var(--nss-tone) 82%,#17283c);font-size:12px;font-weight:600;line-height:1.35}
+#netsensai-shield-plugin .nss-lic-state:before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--nss-tone)}
+#netsensai-shield-plugin .nss-lic-body{display:grid;gap:12px;padding:14px 18px 16px}
+#netsensai-shield-plugin .nss-lic-body>:empty{display:none}
+#netsensai-shield-plugin .nss-lic-msg{padding:8px 12px;border-left:3px solid var(--nss-tone);border-radius:0 6px 6px 0;background:color-mix(in srgb,var(--nss-tone) 8%,transparent);overflow-wrap:anywhere}
+#netsensai-shield-plugin .nss-lic-msg p{margin:0;line-height:1.5}
+#netsensai-shield-plugin .nss-lic-msg:focus{outline:0}
+#netsensai-shield-plugin .nss-lic-sites{margin:8px 0 2px}
+#netsensai-shield-plugin .nss-lic-sites li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;margin:6px 0 0;font-size:13px}
+#netsensai-shield-plugin .nss-lic-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 18px;margin:0}
+#netsensai-shield-plugin .nss-lic-facts div{min-width:0}
+#netsensai-shield-plugin .nss-lic-facts dt{color:#48596b;font-size:12px;line-height:1.4}
+#netsensai-shield-plugin .nss-lic-facts dd{margin:1px 0 0;font-size:14px;font-weight:600;line-height:1.4;overflow-wrap:anywhere}
+#netsensai-shield-plugin .nss-lic-key{min-width:0}
+#netsensai-shield-plugin .nss-lic-key>label,#netsensai-shield-plugin .nss-exchange label[for],#netsensai-shield-plugin .nss-ex-grid label{display:block;font-size:13px;font-weight:600}
+#netsensai-shield-plugin .nss-lic-row{display:flex;align-items:flex-start;gap:8px;margin-top:4px}
+#netsensai-shield-plugin .nss-lic-row :is(textarea,input){flex:1 1 auto;min-width:0;width:auto;min-height:38px;margin:0;padding:7px 10px;border-radius:6px;font-size:14px}
+#netsensai-shield-plugin .nss-lic-row textarea{display:block;overflow:hidden;resize:none;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;line-height:22px}
+#netsensai-shield-plugin .nss-lic-row textarea[rows="5"]{overflow:auto;resize:vertical}
+#netsensai-shield-plugin .nss-lic-row .button{flex:none;min-height:38px;padding:0 18px}
+#netsensai-shield-plugin :is(textarea,input)[aria-invalid=true]{border-color:#b3261e;box-shadow:0 0 0 1px #b3261e}
+#netsensai-shield-plugin .nss-lic-tab .button-primary{background:#163f65;border-color:#163f65;color:#fff}
+#netsensai-shield-plugin .nss-lic-tab .button-primary:hover{background:#0d2b47;border-color:#0d2b47}
+#netsensai-shield-plugin .nss-lic-tab .button-primary[disabled]{background:#5a7288!important;border-color:#5a7288!important;color:#fff!important}
+#netsensai-shield-plugin .nss-lic-result:not(:empty){margin-top:8px}
+#netsensai-shield-plugin .nss-lic-note{margin:6px 0 0;color:#48596b;font-size:12px;line-height:1.45}
+#netsensai-shield-plugin .nss-lic-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px}
+#netsensai-shield-plugin .nss-lic-actions form{margin:0}
+#netsensai-shield-plugin .nss-lic-release{margin-left:auto;padding:4px 0;border:0;background:none;color:#a3261e;font:inherit;font-size:13px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#netsensai-shield-plugin .nss-lic-release:hover{color:#7c1c16}
+.js #netsensai-shield-plugin .nss-lic-reveal:not(.is-open){display:none}
+#netsensai-shield-plugin .nss-lic-panel{padding:12px 14px;border:1px solid #e4e9ef;border-radius:6px;background:#f7f9fb}
+#netsensai-shield-plugin .nss-lic-panel p:first-child{margin-top:0}
+#netsensai-shield-plugin .nss-lic-confirm-actions{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+#netsensai-shield-plugin .nss-lic-danger{background:#b3261e;border-color:#b3261e;color:#fff}
+#netsensai-shield-plugin .nss-lic-danger:hover,#netsensai-shield-plugin .nss-lic-danger:focus{background:#8f1e18;border-color:#8f1e18;color:#fff}
+#netsensai-shield-plugin .nss-lic-foot{margin:-2px 0 0;color:#48596b;font-size:12px}
+#netsensai-shield-plugin .nss-lic-more{margin-top:12px;padding:0}
+#netsensai-shield-plugin .nss-lic-more>details{padding:0 18px;border-top:1px solid #e4e9ef}
+#netsensai-shield-plugin .nss-lic-more>details:first-child{border-top:0}
+#netsensai-shield-plugin .nss-lic-more>details>summary{padding:10px 0;font-size:14px}
+#netsensai-shield-plugin .nss-lic-more>details[open]{padding-bottom:14px}
+#netsensai-shield-plugin .nss-lic-more>details[open]>summary{margin-bottom:0}
+#netsensai-shield-plugin .nss-lic-more>.nss-comparison{margin:0}
+#netsensai-shield-plugin .nss-lic-more .nss-table-scroll{margin-top:4px}
+#netsensai-shield-plugin .nss-exchange p{margin:6px 0}
+#netsensai-shield-plugin .nss-exchange form{margin:0}
+#netsensai-shield-plugin .nss-exchange .button-link{font-size:13px;color:#135d95;text-underline-offset:3px}
+#netsensai-shield-plugin .nss-exchange>.nss-lic-actions{margin-top:10px}
+#netsensai-shield-plugin .nss-exchange>.nss-lic-reveal{margin-top:8px}
+#netsensai-shield-plugin .nss-ex-choice{display:flex;flex-wrap:wrap;gap:4px 20px;margin:4px 0 8px;padding:0;border:0}
+#netsensai-shield-plugin .nss-ex-choice label{font-size:13px}
+#netsensai-shield-plugin .nss-ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;margin-top:6px}
+#netsensai-shield-plugin .nss-ex-grid input{display:block;box-sizing:border-box;width:100%;margin:3px 0 0}
+#netsensai-shield-plugin .nss-ex-submit{display:flex;justify-content:flex-end;margin:8px 0 0}
+#netsensai-shield-plugin .nss-lic-table{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px;margin:2px 0 0}
+#netsensai-shield-plugin .nss-lic-table div{display:flex;justify-content:space-between;gap:12px;padding:3px 0;border-bottom:1px solid #eef2f6;font-size:13px}
+#netsensai-shield-plugin .nss-lic-table dt{color:#48596b}
+#netsensai-shield-plugin .nss-lic-table dd{margin:0;font-weight:500;text-align:right;overflow-wrap:anywhere}
+#netsensai-shield-plugin .nss-lic-tech form{margin:10px 0 0}
+#netsensai-shield-plugin .nss-lic-tech form .nss-lic-note{margin:0 0 6px}
+/* Features that wait for the activation say so in one line and lead to it. */
+#netsensai-shield-plugin .nss-locked{display:flex;align-items:center;gap:12px;margin:12px 0;padding:12px 16px;border:1px solid #e7d98a;border-radius:8px;background:#fdfbe8}
+#netsensai-shield-plugin .nss-locked-icon{flex:none;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;background:#17283c;color:#e9ec18}
+#netsensai-shield-plugin .nss-locked-body{flex:1 1 auto;min-width:0}
+#netsensai-shield-plugin .nss-locked-body p{margin:0}
+#netsensai-shield-plugin .nss-locked .button{flex:none}
+#netsensai-shield-plugin .nss-locked .button-primary{background:#163f65;border-color:#163f65;color:#fff}
+#netsensai-shield-plugin .nss-locked-2fa{padding-top:6px;padding-bottom:12px}
+#netsensai-shield-plugin .nss-locked-2fa .nss-option{border-top:0}
+#netsensai-shield-plugin .nss-chips{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0 0}
+#netsensai-shield-plugin .nss-chips li{margin:0;padding:1px 9px;border:1px solid #c5d2df;border-radius:12px;background:#fff;font-size:12px}
+#netsensai-shield-plugin .nss-chips li:before{content:"\2713";margin-right:5px;color:#176141;font-weight:700}
+/* Free: the move to PRO at the end of the plans tab. */
+#netsensai-shield-plugin .nss-edition-off{background:#e7edf3;color:#38495b}
+@media(max-width:900px){#netsensai-shield-plugin .nss-lic-facts{grid-template-columns:repeat(2,minmax(0,1fr))}#netsensai-shield-plugin .nss-lic-table{grid-template-columns:1fr}}
+@media(max-width:600px){#netsensai-shield-plugin .nss-lic-head{flex-wrap:wrap;padding:12px 14px}#netsensai-shield-plugin .nss-lic-heading{flex-basis:calc(100% - 52px)}#netsensai-shield-plugin .nss-lic-state{max-width:100%}#netsensai-shield-plugin .nss-lic-body{padding:12px 14px 14px}#netsensai-shield-plugin .nss-lic-more>details{padding:0 14px}#netsensai-shield-plugin .nss-lic-row{flex-direction:column;align-items:stretch}#netsensai-shield-plugin .nss-lic-row :is(textarea,input){flex:none;width:100%}#netsensai-shield-plugin .nss-lic-release{margin-left:0}#netsensai-shield-plugin .nss-ex-grid{grid-template-columns:1fr}#netsensai-shield-plugin .nss-locked{flex-wrap:wrap}#netsensai-shield-plugin .nss-locked-body{flex-basis:calc(100% - 48px)}#netsensai-shield-plugin h1{white-space:normal}}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-head{background:color-mix(in srgb,var(--nss-tone) 12%,#1b2938);border-color:color-mix(in srgb,var(--nss-tone) 30%,#435366)}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-start .nss-lic-head{background:#2a2a14;border-color:#6b6330}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-lic-icon,.nss-locked-icon){background:#0f1924}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-heading p{color:#bac9d9}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-state{background:#101923;color:var(--nss-tone);border-color:color-mix(in srgb,var(--nss-tone) 55%,#435366)}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-lic-facts dt,.nss-lic-table dt,.nss-lic-note,.nss-lic-foot){color:#bac9d9}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-panel{background:#162333;border-color:#435366}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-tab input[type=email]{background:#111d2a;color:#e8eef6;border-color:#71859a}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-more>details{border-color:#2f4053}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-table div{border-color:#2f4053}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-release{color:#f58a80}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-release:hover{color:#ffb4ab}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-danger{background:#f58a80;border-color:#f58a80;color:#2a0d0b}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-danger:hover,#netsensai-shield-plugin[data-theme=dark] .nss-lic-danger:focus{background:#ffb4ab;border-color:#ffb4ab;color:#2a0d0b}
+#netsensai-shield-plugin[data-theme=dark] .nss-exchange .button-link{color:#8dcbff}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-tab .button-primary,#netsensai-shield-plugin[data-theme=dark] .nss-locked .button-primary{background:#a5d7ff;border-color:#a5d7ff;color:#102439}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-tab .button-primary:hover{background:#c6e6ff;border-color:#c6e6ff;color:#102439}
+#netsensai-shield-plugin[data-theme=dark] .nss-lic-tab .button-primary[disabled]{background:#50677d!important;border-color:#50677d!important;color:#dfe8f0!important}
+#netsensai-shield-plugin[data-theme=dark] :is(textarea,input)[aria-invalid=true]{border-color:#f58a80;box-shadow:0 0 0 1px #f58a80}
+#netsensai-shield-plugin[data-theme=dark] .nss-locked{background:#2a2a14;border-color:#6b6330}
+#netsensai-shield-plugin[data-theme=dark] .nss-chips li{background:#1b2938;border-color:#637f9b}
+#netsensai-shield-plugin[data-theme=dark] .nss-chips li:before{color:#4fc897}
+#netsensai-shield-plugin[data-theme=dark] .nss-edition-off{background:#2f4053;color:#d3dfeb}
+/* Three buttons beside the language: a narrower header leaves out the word before the list. */
+@media(max-width:1300px){#netsensai-shield-plugin .nss-lang-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}#netsensai-shield-plugin .nss-lang-control select{max-width:150px}#netsensai-shield-plugin .nss-header-tools{gap:8px}}
+/* The panel fills everything beside the WordPress menu, down to the bottom of the window; a longer menu leaves the page in the colour of the panel. */
+#wpcontent:has(#netsensai-shield-plugin){padding-left:0}
+#wpbody #wpbody-content:has(>#netsensai-shield-plugin){--nss-bar:var(--wp-admin--admin-bar--height,32px);display:flex;flex-direction:column;box-sizing:border-box;min-height:calc(100vh - var(--nss-bar));padding-bottom:0}
+#wpbody-content:has(>#netsensai-shield-plugin)>:is(.notice,.update-nag,.updated,.error){margin:12px clamp(10px,1.5vw,28px)}
+#wpcontent:has(#netsensai-shield-plugin)~#wpfooter,#wpcontent:has(#netsensai-shield-plugin) #wpfooter{display:none}
+body:has(#netsensai-shield-plugin[data-theme=dark]){background:#101923}
+#wpbody #netsensai-shield-plugin.nss-panel{flex:1 0 auto;box-sizing:border-box;max-width:none;margin:0;padding:14px clamp(10px,1.5vw,28px);border-radius:0}
+@media(min-width:1101px){
+#netsensai-shield-plugin.nss-panel,#netsensai-shield-plugin :is(.nss-layout,.nss-main){display:flex;flex-direction:column}
+#netsensai-shield-plugin :is(.nss-layout,.nss-main,.nss-panels){flex:1 0 auto}
+/* What is inside grows with the window. */
+#netsensai-shield-plugin #nss-protection,#netsensai-shield-plugin #nss-settings-form,#netsensai-shield-plugin #nss-diagnostics,#netsensai-shield-plugin .nss-diag:not([hidden]){display:flex;flex-direction:column}
+#netsensai-shield-plugin :is(#nss-settings-form,.nss-groups,.nss-diag,.nss-diag-grid){flex:1 0 auto}
+#netsensai-shield-plugin .nss-diag-grid{grid-auto-rows:1fr}
+#netsensai-shield-plugin .nss-start-step.is-current[data-nss-step-id=map],#netsensai-shield-plugin [data-nss-step-id=map] :is(.nss-map-wrap,.nss-map,.nss-map-level){display:flex;flex-direction:column}
+#netsensai-shield-plugin [data-nss-step-id=map] :is(.nss-map-wrap,.nss-map,.nss-map-stage,.nss-map-row,.nss-map-cols){flex:1 0 auto}
+#netsensai-shield-plugin .nss-map-col{grid-template-rows:auto;grid-auto-rows:1fr;align-content:stretch}
+#netsensai-shield-plugin [data-nss-step-id=map] .nss-map-stage{display:flex;flex-direction:column;gap:clamp(25px,3.4vh,64px)}
+#netsensai-shield-plugin .nss-map-stage>.nss-map-cf{flex:2 0 auto}
+#netsensai-shield-plugin .nss-map-stage>.nss-map-shield{flex:3 0 auto}
+#netsensai-shield-plugin .nss-map-stage>.nss-map-site{flex:1 0 auto}
+}
+/* A tall window: on the map the sign stands above the name, so long words fit; wide windows also get larger type. More air between the settings. */
+@media(min-width:1250px) and (min-height:1300px){
+#netsensai-shield-plugin.nss-panel .nss-map-row .nss-map-chip{position:relative;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding:4px 10px}
+#netsensai-shield-plugin.nss-panel .nss-map-row .nss-map-chip>:not(.nss-map-dot){flex:none;max-width:100%}
+#netsensai-shield-plugin.nss-panel .nss-map-row .nss-map-pro{position:absolute;top:8px;right:8px}
+#netsensai-shield-plugin.nss-panel .nss-map-chip .nss-map-dot{width:20px;height:20px;font-size:13px}
+#netsensai-shield-plugin.nss-panel .nss-map-level h4{font-size:17px}
+#netsensai-shield-plugin.nss-panel .nss-groups .nss-option{padding:20px 0 19px}
+}
+@media(min-width:1600px) and (min-height:1300px){
+#netsensai-shield-plugin.nss-panel .nss-map-chip{font-size:14.5px}
+#netsensai-shield-plugin.nss-panel .nss-map-chip small{font-size:12.5px}
+#netsensai-shield-plugin.nss-panel .nss-map-col h5{font-size:13.5px;line-height:20px}
+}
+@media(min-width:1101px) and (max-height:900px){#wpbody #netsensai-shield-plugin.nss-panel{padding-top:7px;padding-bottom:7px}#netsensai-shield-plugin .nss-groups .nss-option{padding:6px 0 5px}}
+/* Full screen: only the panel is left on the page. The tabs grow with the screen; the header and the pop-ups keep their size, so the pop-ups stay in place. */
+#netsensai-shield-plugin #nss-full[hidden],#nss-full[aria-pressed=false] .nss-full-out,#nss-full[aria-pressed=true] .nss-full-in{display:none}
+html.nss-full.wp-toolbar{padding-top:0}
+html.nss-full :is(#wpadminbar,#adminmenumain,#screen-meta,#screen-meta-links,#wpbody-content>:not(#netsensai-shield-plugin)){display:none}
+html.nss-full #wpcontent{margin:0}
+html.nss-full #wpbody{padding:0}
+html.nss-full #wpbody #wpbody-content:has(>#netsensai-shield-plugin){--nss-bar:0px}
+html.nss-full #netsensai-shield-plugin .nss-header-tools .nss-toasts{top:88px}
+@media(min-width:1101px) and (min-height:901px){html.nss-full #netsensai-shield-plugin .nss-groups .nss-option{padding:8px 0 7px}}
+@media(min-width:1700px) and (min-height:920px){html.nss-full #netsensai-shield-plugin .nss-panels{zoom:1.15}}
+@media(min-width:2300px) and (min-height:1250px){html.nss-full #netsensai-shield-plugin .nss-panels{zoom:1.4}}
+/* Help and access tab. */
+#netsensai-shield-plugin .nss-help{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:stretch}
+#netsensai-shield-plugin .nss-help-box{border:1px solid #d4dce5;border-radius:8px;padding:16px 18px;min-width:0}
+#netsensai-shield-plugin .nss-help-box h3{margin:0 0 6px;font-size:15px}
+#netsensai-shield-plugin .nss-help-box p{margin:0 0 10px}
+#netsensai-shield-plugin .nss-help-box p:last-child{margin-bottom:0}
+#netsensai-shield-plugin .nss-help-main{background:#f4f7fa}
+#netsensai-shield-plugin .nss-help-rows{margin:12px 0 14px}
+#netsensai-shield-plugin .nss-help-rows div{display:grid;grid-template-columns:minmax(110px,32%) minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid #d4dce5}
+#netsensai-shield-plugin .nss-help-rows dt{color:#48596b}
+#netsensai-shield-plugin .nss-help-rows dd{margin:0;font-weight:600;overflow-wrap:anywhere;user-select:all}
+#netsensai-shield-plugin .nss-help-actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+#netsensai-shield-plugin .nss-help-actions .button{min-height:36px;padding:0 14px}
+#netsensai-shield-plugin .nss-help-actions .button-primary:not([disabled]){background:#163f65;border-color:#163f65;color:#fff}
+#netsensai-shield-plugin .nss-help-actions .button-primary:not([disabled]):hover{background:#0d2b47;border-color:#0d2b47}
+#netsensai-shield-plugin .nss-help-status{font-weight:600;color:#176141}
+#netsensai-shield-plugin .nss-help-status[data-tone=bad]{color:#b3261e}
+#netsensai-shield-plugin .nss-help-note{color:#48596b;font-size:13px}
+#netsensai-shield-plugin .nss-help-steps{margin:0;padding:0;list-style:none}
+#netsensai-shield-plugin .nss-help-steps li{margin:0;padding:9px 0;border-top:1px solid #e3e9f0}
+#netsensai-shield-plugin .nss-help-steps li:first-child{border-top:0;padding-top:4px}
+#netsensai-shield-plugin .nss-help-steps strong{display:block;margin-bottom:2px}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-help-box,.nss-help-rows div,.nss-help-steps li){border-color:#3b4f64}
+#netsensai-shield-plugin[data-theme=dark] .nss-help-main{background:#25394e}
+#netsensai-shield-plugin[data-theme=dark] :is(.nss-help-rows dt,.nss-help-note){color:#b4c3d2}
+#netsensai-shield-plugin[data-theme=dark] .nss-help-status{color:#7fd6ab}
+#netsensai-shield-plugin[data-theme=dark] .nss-help-status[data-tone=bad]{color:#ff9d94}
+#netsensai-shield-plugin[data-theme=dark] .nss-help-actions .button-primary:not([disabled]){background:#a5d7ff;border-color:#a5d7ff;color:#102439}
+@media(max-width:900px){#netsensai-shield-plugin .nss-help{grid-template-columns:minmax(0,1fr)}}

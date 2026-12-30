@@ -77,7 +77,8 @@ add_filter( 'plugin_row_meta', 'ns_shield_custom_row_meta', 10, 2 );
  * lekki efekt poświaty.  Linkowi usuwamy podkreślenie, aby pasował do innych
  * meta‑linków w wierszu wtyczki.
  */
-function ns_shield_rate_link_styles() {
+function ns_shield_rate_link_styles( $hook = '' ) {
+    if ( 'plugins.php' !== $hook ) { return; } // The stars exist only in the plugin rows of this screen.
     $css = '
         .ns-rate-link .stars {
             color: #b8860b;

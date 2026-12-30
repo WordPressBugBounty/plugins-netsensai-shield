@@ -1,0 +1,2796 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: cs_CZ\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=((n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "Zapnuté volby: %1$d z %2$d"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Nic to nezastavilo. Pomůže: %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Zastaví: %2$s."
+
+msgid "%d settings enabled"
+msgstr "Zapnutá nastavení: %d"
+
+msgid "%d times"
+msgstr "%d krát"
+
+msgid "(opens in a new tab)"
+msgstr "(otevře se v nové záložce)"
+
+msgid "1. Scan the QR code"
+msgstr "1. Naskenujte QR kód"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Přihlášení a účty"
+
+msgid "2. Confirm with a code"
+msgstr "2. Potvrďte kódem"
+
+msgid "2. WordPress access"
+msgstr "2. Přístup do WordPressu"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "2FA spravuje zásuvný modul Two-Factor, dokud nebudou jeho data importována a modul deaktivován."
+
+msgid "2FA of %s"
+msgstr "2FA uživatele %s"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "2FA tohoto účtu bylo resetováno. Jeho relace a důvěryhodná zařízení byla ukončena; při příštím přihlášení musí 2FA znovu nastavit."
+
+msgid "2FA of this account was turned off."
+msgstr "2FA tohoto účtu bylo vypnuto."
+
+msgid "2FA of users"
+msgstr "2FA uživatelů"
+
+msgid "2FA policy saved"
+msgstr "Zásady 2FA byly uloženy"
+
+msgid "2FA required by role, with a grace period"
+msgstr "2FA vyžadováno podle role, s přechodným obdobím"
+
+msgid "2FA required for chosen roles"
+msgstr "Povinné 2FA pro vybrané role"
+
+msgid "2FA reset"
+msgstr "Reset 2FA"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "Reset 2FA (WP-CLI)"
+
+msgid "2FA status"
+msgstr "Stav 2FA"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "2FA zastaví běžné přihlášení, ale heslo aplikace ho obejde."
+
+msgid "2FA turned off by an administrator"
+msgstr "2FA vypnul správce"
+
+msgid "3. Server and browser"
+msgstr "3. Server a prohlížeč"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Poté obdržíte záložní kódy pro případ, že telefon nebude k dispozici."
+
+msgid "404 Not Found"
+msgstr "404 Nenalezeno"
+
+msgid "5 failed sign-in codes detected"
+msgstr "Zjištěno 5 neúspěšných přihlašovacích kódů"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "Bot otevře složku a vidí všechny soubory."
+
+msgid "A bot tries password after password until one fits."
+msgstr "Bot zkouší jedno heslo za druhým, dokud některé nesedí."
+
+msgid "A code was sent to the email address of this account."
+msgstr "Kód byl odeslán na e-mailovou adresu tohoto účtu."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "Operace s databází selhala. Zkuste mazání dat zopakovat."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "Cizí stránka zobrazí uvnitř tu vaši a vyláká z návštěvníka kliknutí."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "Je nainstalována historická nebo neúplná edice. Nežádoucí edici deaktivujte ručně a potom obě edice znovu nainstalujte nebo aktualizujte, než mezi nimi budete přepínat."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "Stále je aktivní starší konfigurace HSTS s includeSubDomains a preload. Hlavička je dočasně zachována, aby nedošlo k narušení provozu webu. Než ji vypnete, přesuňte tuto pokročilou konfiguraci HSTS na webový server, do Cloudflare nebo do spravovaného řešení."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Zpráva byla odeslána před chvílí. Než odešlete další, počkejte minutu."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "Stránka může načítat obrázky přes http, zastaralé objekty a podvrženou základní adresu odkazů."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "Čeká změna telefonu. Pro dokončení zadejte kód z nové aplikace, nebo změnu zrušte a ponechte stávající aplikaci."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "Pravidelný přehled toho, co se dělo na vašich webech."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "Uložená hodnota 0 nechá důvěryhodná zařízení vypnutá. Nastavte 30, aby se při přihlášení nabízela možnost „Důvěřovat tomuto zařízení 30 dní“."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "Jednoduchá adresa prozradí jméno autora, často stejné jako přihlašovací jméno."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "Ke vstupu do nástěnky stačí ukradené heslo."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "Ukradené heslo k přihlášení nestačí. Přihlášení ještě potvrdíte kódem z telefonu."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "Nepřihlášený návštěvník dostane místo jména stránku 404."
+
+msgid "Access blocked"
+msgstr "Přístup zablokován"
+
+msgid "Access for the dashboard"
+msgstr "Access pro nástěnku"
+
+msgid "Access from outside"
+msgstr "Přístup zvenčí"
+
+msgid "According to you"
+msgstr "Podle vás"
+
+msgid "Account"
+msgstr "Účet"
+
+msgid "Account locked after failed codes"
+msgstr "Účet zablokován po neúspěšných kódech"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "Sledování přejmenování účtů bylo ponecháno, aby bylo obnovení přístupu bezpečné. Než sledování odstraníte, musí správce tuto změnu účtu vyřešit."
+
+msgid "Activate 2FA"
+msgstr "Aktivovat 2FA"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Pro změnu aktivujte Shield PRO."
+
+msgid "Activate license"
+msgstr "Aktivovat licenci"
+
+msgid "Activated"
+msgstr "Aktivováno"
+
+msgid "Active"
+msgstr "Aktivní"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "Další HSTS pro všechny subdomény"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Přidává druhý krok přihlášení pomocí ověřovací aplikace (QR kód), záložních kódů a volitelného kódu e-mailem. Je součástí Shieldu; žádný jiný zásuvný modul není potřeba."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Přidává bezpečnostní hlavičky prohlížeče. Po uložení otestujte vložený obsah a skripty. Nastavení serveru a mezipaměti mohou ovlivnit výslednou odpověď."
+
+msgid "Administrator"
+msgstr "Správce"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "Po sérii chyb se adresa na 15 minut zablokuje."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "Po jeho skončení mohou uživatelé těchto rolí bez 2FA otevřít pouze stránku nastavení 2FA."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "Po uložení zkontrolujte vložená videa, mapy a platby."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "Po uložení otevřete nejdůležitější stránky a zkontrolujte, zda z nich nic nezmizelo."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "Po uložení se odhlaste a vyzkoušejte formuláře, obchod a integrace."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "Po první návštěvě prohlížeč sám volí HTTPS, i pro subdomény."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "Po importu deaktivujte zásuvný modul Two-Factor. Dokud tak neučiníte, dál zpracovává přihlášení a 2FA v Shieldu zůstává neaktivní."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "Po zadání hesla si web vyžádá kód z vašeho telefonu. Ten zloděj nemá."
+
+msgid "Alerts"
+msgstr "Upozornění"
+
+msgid "All"
+msgstr "Všechny"
+
+msgid "All protection settings stay as they were."
+msgstr "Všechna nastavení ochrany zůstanou beze změny."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Povoleno jako samostatné přístupové údaje integrace"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Odebrat také hesla aplikací tohoto uživatele"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "Další přihlášení u Cloudflare před vstupem do wp-admin."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "Další kontrola v registračním formuláři. Funguje jen společně s ochranou registrací."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "Správce vás žádá o nastavení dvoufaktorového přihlášení k vašemu účtu."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "Správce odebral důvěryhodná zařízení vašeho účtu."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "Správce vyžaduje dvoufaktorové přihlášení pro tento účet."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "Správce resetoval vaše 2FA. Nastavte 2FA znovu."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "Správce vypnul 2FA pro váš účet."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "Zapnuté nastavení je konfigurace, nikoli důkaz, že je chráněn každý požadavek. Uložte změny a poté ověřte dotčenou funkci."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "Starý odkaz http jde bez šifrování a někdo ve stejné síti ho může číst."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "Probíhá jiná změna účtu. Zkuste to prosím znovu."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Jiný zásuvný modul se přihlásil k vašemu účtu bez kódu 2FA. Pokud to nepoznáváte, změňte heslo."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "Kdokoli si může od webu vyžádat seznam autorů."
+
+msgid "Appearance"
+msgstr "Vzhled"
+
+msgid "Application Passwords"
+msgstr "Hesla aplikací"
+
+msgid "Application password created"
+msgstr "Heslo aplikace vytvořeno"
+
+msgid "Application passwords of this account were removed."
+msgstr "Hesla aplikací tohoto účtu byla odstraněna."
+
+msgid "Application passwords off"
+msgstr "Vypnutá hesla aplikací"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Hesla aplikací odstraněna správcem"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Hesla aplikací se přihlašují bez kódu 2FA. Chcete-li je znovu povolit, potvrďte to svým heslem. Ostatní nastavení to nevyžadují."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Hesla aplikací obcházejí 2FA. Bez nich se touto cestou nikdo nepřihlásí."
+
+msgid "Application passwords stay disabled."
+msgstr "Hesla aplikací zůstanou vypnutá."
+
+msgid "Apply Security Headers"
+msgstr "Použít bezpečnostní hlavičky"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Zeptejte se poskytovatele hostingu, proč web neodesílá e-maily."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "Při příštím přihlášení může tento uživatel otevřít pouze stránku nastavení 2FA, dokud si nenastaví vlastní ověřovací aplikaci. Jeho klíč nikdy neuvidíte."
+
+msgid "Attack addresses recorded"
+msgstr "Záznam adres útočníků"
+
+msgid "Attack charts"
+msgstr "Grafy útoků"
+
+msgid "Attack on a known hole"
+msgstr "Útok na známou díru"
+
+msgid "Attack through XML-RPC"
+msgstr "Útok přes XML-RPC"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Útočníci nejdřív zkoušejí zřejmá jména, například admin nebo název webu. Jiné jméno jim hádání ztíží."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Limity pokusů a skryté pole s pastí zastavují boty. Člověk se registruje jako obvykle."
+
+msgid "Authenticator app"
+msgstr "Ověřovací aplikace"
+
+msgid "Authenticator app: on"
+msgstr "Ověřovací aplikace: zapnuto"
+
+msgid "Authenticator phone changed"
+msgstr "Telefon s ověřovací aplikací změněn"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Tajné klíče ověřovacích aplikací jsou šifrovány instalačním klíčem z wp-config.php. Uchovávejte kopii tohoto klíče mimo tento server."
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Author names protected"
+msgstr "Ochrana jmen autorů"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Automaticky (jazyk profilu WordPressu)"
+
+msgid "Automatic event analysis"
+msgstr "Automatická analýza událostí"
+
+msgid "Automatically — %s"
+msgstr "Automaticky — %s"
+
+msgid "Available in PRO"
+msgstr "Dostupné v PRO"
+
+msgid "Back"
+msgstr "Zpět"
+
+msgid "Back to sign in"
+msgstr "Zpět na přihlášení"
+
+msgid "Back to users"
+msgstr "Zpět na uživatele"
+
+msgid "Backup"
+msgstr "Záloha"
+
+msgid "Backup code"
+msgstr "Záložní kód"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Nepoužitý záložní kód: %d"
+msgstr[1] "Nepoužité záložní kódy: %d"
+msgstr[2] "Nepoužitých záložních kódů: %d"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Níže jsou aktuální údaje potřebné k přihlášení do nástěnky WordPressu."
+
+msgid "Block XML-RPC"
+msgstr "Blokovat XML-RPC"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Blokují nebo prověřují vybraný provoz, například požadavky na wp-login.php."
+
+msgid "Blocked for users with 2FA"
+msgstr "Zablokováno pro uživatele s 2FA"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Zablokuje adresu na 15 minut po 20 neúspěšných přihlášeních a jedno uživatelské jméno z jedné adresy po 5. Platí pro přihlašovací stránku, XML-RPC a hesla aplikací. Nic se neblokuje natrvalo a útočník nemůže uživatelské jméno zablokovat ostatním."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Blokuje výčet veřejných archivů autorů. Odkazy na autory mohou být při zapnuté volbě nedostupné."
+
+msgid "Bots and people send the same form."
+msgstr "Boti i lidé odesílají stejný formulář."
+
+msgid "Bots create one account after another."
+msgstr "Boti zakládají jeden účet za druhým."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Boti posílají přes staré rozhraní stovky hesel."
+
+msgid "Browser"
+msgstr "Prohlížeč"
+
+msgid "Browsing folders"
+msgstr "Procházení složek"
+
+msgid "By"
+msgstr "od"
+
+msgid "Cancel"
+msgstr "Zrušit"
+
+msgid "Cancel and sign in again"
+msgstr "Zrušit a znovu se přihlásit"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Nelze naskenovat? Zadejte tento klíč ručně (založený na čase):"
+
+msgid "Central service"
+msgstr "Centrální služba"
+
+msgid "Change Login URL"
+msgstr "Změnit URL přihlášení"
+
+msgid "Change login address"
+msgstr "Změnit přihlašovací adresu"
+
+msgid "Change of e-mail address"
+msgstr "Změna e-mailové adresy"
+
+msgid "Change phone"
+msgstr "Změnit telefon"
+
+msgid "Change settings"
+msgstr "Změnit nastavení"
+
+msgid "Change the administrator username"
+msgstr "Změnit uživatelské jméno správce"
+
+msgid "Changed login address"
+msgstr "Změna přihlašovací adresy"
+
+msgid "Changed: %s."
+msgstr "Změněno: %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "Změní uživatelské jméno účtu admin, a pokud neexistuje, vašeho vlastního účtu. Heslo zůstává stejné. Vypnutím se obnoví předchozí jméno. V síti jej může změnit pouze superadministrátor."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "Změna e-mailové adresy účtu s dvoufaktorovým přihlášením vyžaduje vaše aktuální heslo a aktuální kód. Pro ostatní změny tato pole nechte prázdná."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Změna URL přihlášení pomáhá chránit váš web před útoky hrubou silou zaměřenými na výchozí adresu wp-login.php. Pokud výchozí URL zůstane nezměněna, mohou ji útočníci snadno zacílit a pokusit se o prolomení hesel nebo útoky credential stuffing."
+
+msgid "Check"
+msgstr "Zkontrolujte"
+
+msgid "Check every day"
+msgstr "Kontrolovat každý den"
+
+msgid "Check first"
+msgstr "Nejprve ověřte"
+
+msgid "Check now"
+msgstr "Zkontrolovat nyní"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "„Zkontrolovat nyní“ spustí běžnou kontrolu aktualizací WordPressu a potom se veřejného katalogu WordPress.org zeptá na každý zásuvný modul podle názvu jeho složky. Ukáže stáří a uzavření modulů, nehledá však známé díry v konkrétní verzi. Každodenní kontrola hlásí nové problémy pod zvonečkem."
+
+msgid "Check these plugins: %s."
+msgstr "Zkontrolujte tyto zásuvné moduly: %s."
+
+msgid "Checked: %s."
+msgstr "Zkontrolováno: %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Kontroluji zásuvné moduly: %1$d z %2$d"
+
+msgid "Checking…"
+msgstr "Kontrolujeme…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "Kontroluje registrace nových účtů ve formuláři WordPressu a ve WooCommerce, s limity pokusů a skrytým polem pasti. Po zapnutí používá doporučená nastavení; můžete je upravit v sekci Pokročilá nastavení. Objednávky bez účtu se nikdy nekontrolují."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Ověřuje, zda registrační formulář odesílá člověk, nebo bot. Funguje i tehdy, když web neběží přes Cloudflare."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Zvolte „Zkontrolovat nyní“, chcete-li se na něj zeptat WordPress.org."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Vyberte kteroukoli volbu a uvidíte, před čím chrání a kde se zapíná."
+
+msgid "Close"
+msgstr "Zavřít"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "Zavřete zbytečné vstupy do WordPressu"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Zavře staré rozhraní, přes které se často hádají hesla."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Cloudflare je ochranná známka a/nebo registrovaná ochranná známka společnosti Cloudflare, Inc. ve Spojených státech a dalších jurisdikcích. Netsensai Shield je nezávislý produkt; společnost Cloudflare jej nevytváří, nedoporučuje ani nepodporuje."
+
+msgid "Cloudflare® services"
+msgstr "Služby Cloudflare®"
+
+msgid "Code from the app"
+msgstr "Kód z aplikace"
+
+msgid "Code sent by email (weaker)"
+msgstr "Kód odeslaný e-mailem (slabší)"
+
+msgid "Codes could not be created."
+msgstr "Kódy se nepodařilo vytvořit."
+
+msgid "Collecting user names"
+msgstr "Sbírání uživatelských jmen"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Porovnejte PRO a plánovaný Cloud, přičemž si zachováte stávající ochranu Free."
+
+msgid "Compare plans"
+msgstr "Porovnat balíčky"
+
+msgid "Content Security Policy (CSP)"
+msgstr "Zásady zabezpečení obsahu (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "Zásady obsahu (CSP)"
+
+msgid "Contributor"
+msgstr "Přispěvatel"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Řídí dodatečné zásady obsahu prohlížeče. Po uložení otestujte vložený obsah. Explicitní zásada nastavená na serveru může stále platit."
+
+msgid "Copied"
+msgstr "Zkopírováno"
+
+msgid "Copied."
+msgstr "Zkopírováno."
+
+msgid "Copy key"
+msgstr "Kopírovat klíč"
+
+msgid "Copy link"
+msgstr "Kopírovat odkaz"
+
+msgid "Copy login address"
+msgstr "Kopírovat přihlašovací adresu"
+
+msgid "Create new backup codes"
+msgstr "Vytvořit nové záložní kódy"
+
+msgid "Current code or backup code"
+msgstr "Aktuální kód nebo záložní kód"
+
+msgid "Current password"
+msgstr "Aktuální heslo"
+
+msgid "Custom rules"
+msgstr "Vlastní pravidla"
+
+msgid "DDoS protection"
+msgstr "Ochrana před DDoS"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Denní grafy ukazují, kolik bylo pokusů a kdy."
+
+msgid "Dark"
+msgstr "Tmavý"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Vstup do nástěnky s ukradeným heslem"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Deactivate the edition without priority"
+msgstr "Deaktivovat edici bez priority"
+
+msgid "Detected"
+msgstr "Zjištěno"
+
+msgid "Device"
+msgstr "Zařízení"
+
+msgid "Device removed"
+msgstr "Zařízení odebráno"
+
+msgid "Device trusted"
+msgstr "Zařízení označeno jako důvěryhodné"
+
+msgid "Devices removed after password change"
+msgstr "Zařízení odebrána po změně hesla"
+
+msgid "Diagnostics"
+msgstr "Diagnostika"
+
+msgid "Diagnostics and local events"
+msgstr "Diagnostika a místní události"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "Indexování adresářů umožňuje útočníkům vypsat a otevřít soubory v adresářích, které nemají indexový soubor, a odhalit tak citlivé soubory a konfigurace. Pokud indexování adresářů není vypnuto, mohou útočníci provést útoky typu Directory Traversal a získat přístup ke konfiguračním souborům, logům nebo dokonce databázím."
+
+msgid "Disable Application Passwords"
+msgstr "Vypnout hesla aplikací"
+
+msgid "Disable Default Admin"
+msgstr "Vypnout výchozí účet admin"
+
+msgid "Disable Directory Indexing"
+msgstr "Vypnout indexování adresářů"
+
+msgid "Disable File Editor"
+msgstr "Vypnout editor souborů"
+
+msgid "Disable WP API JSON"
+msgstr "Vypnout WP API JSON"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "Vypnout hesla aplikací WordPressu"
+
+msgid "Disable XML-RPC"
+msgstr "Vypnout XML-RPC"
+
+msgid "Disable directory listing"
+msgstr "Vypnout výpis adresářů"
+
+msgid "Disable the file editor"
+msgstr "Vypnout editor souborů"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "Vypíná úpravy motivů a zásuvných modulů v nástěnce WordPressu."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Vypíná toto vzdálené rozhraní. Zkontrolujte všechny publikační nástroje, které na něm závisejí."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "Vypnutí WP API JSON může váš web chránit před neoprávněným přístupem k citlivým datům přes API. Pokud zůstane zapnuté, mohou hackeři zneužít WP API JSON k získání informací o struktuře vašeho webu nebo k provádění výčtových útoků na uživatele, které mohou vést k útokům hrubou silou."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "Vypnutí XML-RPC blokuje pokusy o neoprávněný vzdálený přístup, což může zvýšit zabezpečení. Pokud zůstane XML-RPC zapnuto, mohou hackeři zkoušet útoky DDoS odesíláním velkého počtu požadavků nebo útoky hrubou silou na hesla, aby získali kontrolu nad vaším webem."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Vypnutí hesel aplikací chrání před vytvořením neoprávněného přístupu k API vašeho webu. Pokud zůstanou zapnutá, mohou hackeři zneužít hesla aplikací k trvalému přístupu k vašemu webu, což jim umožní provádět neoprávněné požadavky na API nebo dokonce zvýšit svá oprávnění."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "Vypnutí editoru souborů v nástěnce WP zabraňuje neoprávněným nebo náhodným změnám kódu. Pokud zůstane zapnutý, mohou útočníci, kteří získají přístup do vašeho administračního panelu, vložit škodlivý kód do souborů motivu nebo zásuvného modulu, což může vést ke znetvoření webu nebo k nasazení malwaru."
+
+msgid "Do not enter passwords or codes."
+msgstr "Nezadávejte hesla ani kódy."
+
+msgid "Do not update"
+msgstr "Neaktualizovat"
+
+msgid "Download as text file"
+msgstr "Stáhnout jako textový soubor"
+
+msgid "During the subscription"
+msgstr "Po dobu předplatného"
+
+msgid "During the subscription; security releases always"
+msgstr "Po dobu předplatného; bezpečnostní aktualizace vždy"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Každý kód funguje jen jednou. Uložte je na bezpečné místo odděleně od telefonu."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Každý kód funguje jen jednou. Uložte je na bezpečné místo odděleně od telefonu. Znovu se nezobrazí."
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Email code (weaker backup): off"
+msgstr "Kód e-mailem (slabší záloha): vypnuto"
+
+msgid "Email code (weaker backup): on"
+msgstr "Kód e-mailem (slabší záloha): zapnuto"
+
+msgid "Email codes are disabled."
+msgstr "Kódy e-mailem jsou vypnuty."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "Kódy e-mailem jsou zapnuty jako záložní metoda."
+
+msgid "Email codes off"
+msgstr "Kódy e-mailem vypnuty"
+
+msgid "Email codes on"
+msgstr "Kódy e-mailem zapnuty"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Zapínejte pouze tehdy, pokud HTTPS funguje na doméně a všech subdoménách. Stávající HSTS z verze Free se uchovává odděleně; jeho základní zásada se řídí nastavením Bezpečnostní hlavičky."
+
+msgid "Enabled on %s."
+msgstr "Zapnuto: %s."
+
+msgid "Encryption key"
+msgstr "Šifrovací klíč"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Šifruje a ověřuje i spojení mezi Cloudflare a vaším serverem."
+
+msgid "Encrypts the connection with your site."
+msgstr "Šifruje spojení s vaším webem."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Zadejte aktuální kód z ověřovací aplikace nebo nepoužitý záložní kód. Kód již použitý k přihlášení bude znovu platný až po dalším 30sekundovém intervalu."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "Zadejte důvod vypnutí 2FA (až 120 znaků)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "Zadejte platné, jedinečné uživatelské jméno, které se liší od admin."
+
+msgid "Enter new admin login"
+msgstr "Zadejte nové přihlašovací jméno správce"
+
+msgid "Enter new login URL"
+msgstr "Zadejte novou URL přihlášení"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Zadejte jeden ze svých záložních kódů. Každý kód funguje jen jednou."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Zadejte jeden ze svých záložních kódů. Pokud žádný nemáte, požádejte jiného správce o reset dvoufaktorového přihlášení vašeho účtu."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "Zadejte šestimístný kód z e-mailu. E-mail je slabší metoda než ověřovací aplikace."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Zadejte šestimístný kód z ověřovací aplikace."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Zadejte šestimístný kód, který aplikace zobrazuje, a stiskněte „Aktivovat 2FA“."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Zadejte své aktuální heslo a v případě, že váš účet používá 2FA, také aktuální kód."
+
+msgid "Erase personal data"
+msgstr "Vymazat osobní údaje"
+
+msgid "Error"
+msgstr "Chyba"
+
+msgid "Event"
+msgstr "Událost"
+
+msgid "Event analysis"
+msgstr "Analýza událostí"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Události jsou seřazeny tak, abyste viděli, co vyžaduje pozornost."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Každý bot ví, kde je přihlašovací stránka."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Každá změna vyžaduje vaše aktuální heslo a aktuální kód (nebo nepoužitý záložní kód)."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Každé zařízení tohoto uživatele bude při příštím přihlášení žádat o kód."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Každá subdoména musí fungovat přes HTTPS. Prohlížeče si to pamatují dlouho."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Každý si 2FA zapíná sám. Zloději stačí jeden účet bez něj."
+
+msgid "Existing Free protections"
+msgstr "Stávající ochrana Free"
+
+msgid "Exit full screen"
+msgstr "Ukončit celou obrazovku"
+
+msgid "Expires"
+msgstr "Vyprší"
+
+msgid "Explore Cloud"
+msgstr "Prohlédnout možnosti Cloud"
+
+msgid "Export personal data"
+msgstr "Exportovat osobní údaje"
+
+msgid "Failed sign-in limit"
+msgstr "Limit chybných přihlášení"
+
+msgid "Fake accounts"
+msgstr "Falešné účty"
+
+msgid "Feature"
+msgstr "Funkce"
+
+msgid "File editor off"
+msgstr "Vypnutý editor souborů"
+
+msgid "Filter anonymous REST access"
+msgstr "Filtrovat anonymní přístup k REST"
+
+msgid "Fine"
+msgstr "V pořádku"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Nejprve doplňte zaznamenávání IP adres do svých zásad ochrany osobních údajů."
+
+msgid "First steps"
+msgstr "První kroky"
+
+msgid "Flood of traffic"
+msgstr "Záplava požadavků"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "Pro pokročilé uživatele. Vrácení zpět může trvat měsíce."
+
+msgid "For shops and sites where people create accounts."
+msgstr "Pro obchody a weby, kde si lidé zakládají účty."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "Po dobu předplatného; poté zůstanou zachovány ochrana a nastavení verze Free."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "Po dobu předplatného; zakoupená oprávnění PRO zůstanou zachována."
+
+msgid "Forbidden"
+msgstr "Přístup zakázán"
+
+msgid "Force a password change"
+msgstr "Vynutit změnu hesla"
+
+msgid "Forget trusted devices"
+msgstr "Zapomenout důvěryhodná zařízení"
+
+msgid "Free"
+msgstr "Zdarma"
+
+msgid "Free and PRO"
+msgstr "Free a PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Free uzavírá nejčastější slabá místa a je samo o sobě úplné. PRO je pro weby, které potřebují víc. Vyberte řádek a uvidíte rozdíl."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Free pokrývá pouze doménu tohoto webu. Starý odkaz http na subdoménu jde bez šifrování."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Free nezaznamenává, odkud pokusy přicházejí."
+
+msgid "Free edition"
+msgstr "Edice Free"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Free není časově omezené a nepotřebuje licenci. PRO je samostatný plugin s předplatným; když skončí, ochrana a nastavení Free zůstanou."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Free je aktivní v celé síti a má přednost. Vyřešení konfliktu deaktivuje PRO bez odstranění jeho nastavení."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Free web chrání, ale neukazuje, kolik bylo pokusů."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "Od té chvíle se přihlašujete novým jménem. Heslo zůstává stejné."
+
+msgid "Full check: %s."
+msgstr "Úplná kontrola: %s."
+
+msgid "Full screen"
+msgstr "Celá obrazovka"
+
+msgid "Get Shield PRO"
+msgstr "Získat Shield PRO"
+
+msgid "Go to homepage"
+msgstr "Přejít na domovskou stránku"
+
+msgid "Go to login"
+msgstr "Přejít na přihlášení"
+
+msgid "Go to this option"
+msgstr "Přejít na tuto volbu"
+
+msgid "Grace period (days)"
+msgstr "Přechodné období (dny)"
+
+msgid "HSTS for subdomains"
+msgstr "HSTS pro subdomény"
+
+msgid "HSTS preload directive"
+msgstr "Direktiva HSTS preload"
+
+msgid "Help and access"
+msgstr "Nápověda a přístup"
+
+msgid "Hidden errors"
+msgstr "Skryté chyby"
+
+msgid "Hidden folder lists"
+msgstr "Skryté výpisy složek"
+
+msgid "Hidden server"
+msgstr "Skrytý server"
+
+msgid "Hide this offer"
+msgstr "Skrýt tuto nabídku"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Skrývá výchozí cesty přihlášení. Nijak neomezuje počet pokusů o zadání hesla. Uschovejte si adresu pro obnovení přístupu."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Skryje výchozí přihlašovací stránku před jednoduchými boty. Hádání hesel neomezuje."
+
+msgid "History"
+msgstr "Historie"
+
+msgid "How to get the Turnstile keys"
+msgstr "Jak získat klíče Turnstile"
+
+msgid "I do not have it"
+msgstr "Nemám to"
+
+msgid "I have saved the codes"
+msgstr "Kódy jsem uložil(a)"
+
+msgid "I have this on"
+msgstr "Mám to zapnuté"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Pokud uživatel vašeho webu požádá o kopii nebo odstranění svých údajů, použijte nástroje WordPressu. Zahrnují i to, co ukládá Shield."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Pokud konflikt přetrvává, deaktivujte edici bez priority ručně na obrazovce Zásuvné moduly."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Pokud jste tuto změnu neprovedli vy, ihned si změňte heslo."
+
+msgid "Import %d users from Two-Factor"
+msgstr "Importovat uživatele z Two-Factor: %d"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Importovat ze zásuvného modulu Two-Factor"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "Importováno %1$d z %2$d uživatelů. Uživatelé si ponechají záznamy ověřovací aplikace a záložní kódy."
+
+msgid "Imported from Two-Factor"
+msgstr "Importováno z Two-Factor"
+
+msgid "In Free"
+msgstr "Ve Free"
+
+msgid "In PRO"
+msgstr "V PRO"
+
+msgid "In development"
+msgstr "Ve vývoji"
+
+msgid "In preparation"
+msgstr "V přípravě"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "Ve správci souborů svého hostingu otevřete wp-content/plugins a přejmenujte složku %1$s. Shield se vypne a znovu se přihlásíte přes %2$s. Potom obnovte název a Shield znovu zapněte."
+
+msgid "Inactive"
+msgstr "Neaktivní"
+
+msgid "Included"
+msgstr "Zahrnuto"
+
+msgid "Information"
+msgstr "Informace"
+
+msgid "Installed, not active"
+msgstr "Nainstalováno, není aktivní"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Integrace, které se přihlašují heslem aplikace, přestanou fungovat."
+
+msgid "Internet: customers and attacks"
+msgstr "Internet: zákazníci a útoky"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Neplatný požadavek na vyřešení konfliktu edic. Obnovte tuto stránku a zkuste to znovu."
+
+msgid "Invalid nonce."
+msgstr "Neplatný nonce."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Neplatný nebo již použitý kód. Zbývající pokusy: %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Neplatná hodnota nebo obsazená cesta přihlášení. Předchozí nastavení bylo zachováno."
+
+msgid "Invitation sent"
+msgstr "Pozvánka odeslána"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Pozvánka odeslána. Účet musí 2FA nastavit také při příštím přihlášení. Zpráva neobsahuje žádný klíč ani QR kód."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "Nepoužívá WordPress.org, takže zde nelze ověřit jeho stáří."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "Opravy odtud už nedostává. Odstraňte ho a vyberte náhradu."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "Čeká %d den."
+msgstr[1] "Čeká %d dny."
+msgstr[2] "Čeká %d dní."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "Není v katalogu WordPress.org a neuvádí jiný zdroj aktualizací. Zeptejte se autora, jak budete dostávat opravy."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "Je vypnutý, ale jeho soubory jsou stále na serveru. Pokud ho nepotřebujete, odstraňte ho."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "Vyžaduje PHP %s nebo novější. Verzi může změnit váš poskytovatel hostingu."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "Vyžaduje WordPress %s nebo novější. Nejprve aktualizujte WordPress."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "Přihlašuje se bez kódu 2FA. Pokud jste to nebyli vy, zrušte ho ve svém profilu."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "Obvykle funguje sám, bez opisování písmen a vybírání obrázků. V Shieldu chrání registrační formulář před hromadným zakládáním falešných účtů."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "Datum poslední verze: %s. Je tedy možné, že bezpečnostní díry už nikdo neopravuje. Zvažte náhradu, která se stále vyvíjí."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Záložní kódy uložte na bezpečné místo. Toto nastavení se týká vašeho účtu."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Uložte si je na bezpečné místo, zejména pokud jste změnili přihlašovací adresu. Bez ní přihlašovací stránku nenajdete."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Uschovejte tuto zprávu na bezpečném místě a nesdílejte ji s třetími stranami."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Zachovává oprávnění WordPressu pro přihlášené uživatele. Po změně tohoto nastavení zkontrolujte formuláře, obchod a veřejné integrace."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Uchovává 30 dní úplnou IP adresu neúspěšných přihlášení a odmítnutých požadavků a zobrazuje je na kartě Diagnostika. IP adresa je osobní údaj: popište to v zásadách ochrany osobních údajů, než tuto možnost zapnete."
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Last used"
+msgstr "Naposledy použito"
+
+msgid "Leaked password detection"
+msgstr "Odhalení uniklých hesel"
+
+msgid "Learn more"
+msgstr "Zjistit více"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "Nezapínejte, pokud používáte Jetpack nebo mobilní aplikaci WordPress."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "Nezapínejte, pokud váš web používá stránky autorů."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Umožňuje uživateli přeskočit kód na zařízení, kterému se rozhodl důvěřovat, nejvýše na tento počet dní. Zařízení nikdy nepřeskakuje heslo. Uživatelé mohou odebírat svá zařízení a správce může odebrat všechna zařízení účtu."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Umožní obnovit web po výpadku nebo napadení. Zásuvný modul ji nedokáže zjistit."
+
+msgid "Level 1: Basic Security"
+msgstr "Úroveň 1: Základní zabezpečení"
+
+msgid "Level 2: Intermediate Security"
+msgstr "Úroveň 2: Střední zabezpečení"
+
+msgid "Level 3: Advanced Security"
+msgstr "Úroveň 3: Pokročilé zabezpečení"
+
+msgid "License"
+msgstr "Licence"
+
+msgid "License activated"
+msgstr "Licence aktivována"
+
+msgid "License deactivated"
+msgstr "Licence deaktivována"
+
+msgid "Limit failed sign-ins"
+msgstr "Omezit neúspěšná přihlášení"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Omezuje, kolik požadavků smí poslat jedna adresa, například na přihlašovací stránku."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Odkaz pro messenger (přihlašovací adresa; neobsahuje žádný klíč ani QR kód)"
+
+msgid "List of attacking addresses"
+msgstr "Seznam útočících adres"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Načítá prvky stránky přes HTTPS a blokuje zastaralé objekty a podvržení základní adresy odkazů."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Místní ochrana WordPressu pod vaší kontrolou."
+
+msgid "Local diagnostics"
+msgstr "Místní diagnostika"
+
+msgid "Local protection"
+msgstr "Místní ochrana"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Místní ochrana ve výchozím nastavení neodesílá bezpečnostní události do NETSENSAI. Nastavení, sledování přejmenování účtů a zavřená upozornění se ukládají ve WordPressu. Když se změní přihlašovací adresa nebo uživatelské jméno správce, nebo když o to správce požádá, WordPress odešle jeho přihlašovací údaje bez hesla na e-mailovou adresu jeho účtu. PRO uchovává souhrnné kumulativní počítadla až do výslovného odstranění dat, denní počítadla až po dobu 120 dnů a pseudonymní detekční okna až po dobu 10 minut; nejsou důkazem, že byly útoky zablokovány. Volitelný přenos do Cloud vyžaduje výslovné připojení a odesílá typ události, čas, počet a identifikátory instalace nebo klienta, bez obsahu požadavků, hesel, cookies nebo údajů o platebních kartách. Místní fronta je omezena na 100 událostí a na 24hodinový limit stáří; čistí se každou hodinu, když se spustí WordPress cron. Logy hostingu, klíče serveru, uchovávání na straně služby a zálohy se spravují odděleně. Provozovatel musí před zapnutím skutečné služby doplnit skutečného poskytovatele služby, účel a podmínky uchovávání. Odinstalace zachová nastavení a oprávnění, pokud není zvoleno výslovné vymazání. Nástroje WordPressu pro ochranu osobních údajů exportují nebo odstraňují související předvolby; nezbytné sledování pro obnovení přístupu se hlásí jako zachované."
+
+msgid "Login address"
+msgstr "Přihlašovací adresa"
+
+msgid "Login address suffix"
+msgstr "Koncovka přihlašovací adresy"
+
+msgid "Looking for updates…"
+msgstr "Hledám aktualizace…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Ztěžuje nepřihlášeným návštěvníkům zjištění uživatelských jmen a ID účtů prostřednictvím archivů autorů a REST API. Neskrývá jména autorů, která jsou na webu záměrně zveřejněna."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Ztěžuje podvržení adresy vaší domény."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Ztěžuje zjištění uživatelských jmen ze stránek autorů."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Ztěžuje práci jednoduchým botům, které Cloudflare rozpozná."
+
+msgid "Manage"
+msgstr "Spravovat"
+
+msgid "Manage 2FA of this user"
+msgstr "Spravovat 2FA tohoto uživatele"
+
+msgid "Manage my 2FA"
+msgstr "Spravovat své 2FA"
+
+msgid "Manage two-factor sign-in"
+msgstr "Spravovat dvoufaktorové přihlášení"
+
+msgid "Many registration attempts"
+msgstr "Mnoho pokusů o registraci"
+
+msgid "Mark all as read"
+msgstr "Označit vše jako přečtené"
+
+msgid "Mark as read"
+msgstr "Označit jako přečtené"
+
+msgid "Missing"
+msgstr "Chybí"
+
+msgid "Monitoring"
+msgstr "Monitoring"
+
+msgid "Monthly reports"
+msgstr "Měsíční přehledy"
+
+msgid "Monthly security reports"
+msgstr "Měsíční bezpečnostní přehledy"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "Většina útoků začíná hádáním hesla. Nejvíc pomůže dvoufaktorové přihlášení a limit neúspěšných pokusů."
+
+msgid "Move to notifications"
+msgstr "Přesunout do oznámení"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Přesune klíče ověřovacích aplikací a záložní kódy do Shieldu (šifrovaně). Nikdo nemusí skenovat nový QR kód. Data z Two-Factor se nemažou; opakované spuštění importu přeskočí uživatele, kteří už jsou v Shieldu."
+
+msgid "My 2FA"
+msgstr "Moje 2FA"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD: čištění se nedokončilo. Data byla ponechána pro další pokus; zkontrolujte databázi a oprávnění k souborům."
+
+msgid "NETSENSAI information and contact"
+msgstr "Informace o NETSENSAI a kontakt"
+
+msgid "Need attention"
+msgstr "Vyžadují pozornost"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Netsensai Shield Free i PRO jsou obě označeny jako aktivní. Může běžet pouze jedna edice. Před přepnutím edic tento konflikt vyřešte. Žádná nastavení nebyla odstraněna."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Netsensai Shield Free a PRO nemohou být aktivní současně. Před aktivací této edice deaktivujte právě aktivní edici."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Netsensai Shield Free byl deaktivován kvůli vyřešení konfliktu edic. PRO zůstává aktivní. Všechna nastavení byla zachována."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Netsensai Shield Free nebyl načten, aby se předešlo konfliktu edic. Vyřešte konflikt na obrazovce správy zásuvných modulů."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Netsensai Shield PRO byl deaktivován kvůli vyřešení konfliktu edic. Free zůstává aktivní. Všechna nastavení byla zachována."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Netsensai Shield se nemohl spustit, protože instalace je neúplná. Před aktivací tuto edici znovu nainstalujte. Žádná nastavení nebyla odstraněna."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Netsensai Shield vyžaduje databázi MySQL nebo MariaDB. Tato databáze nepodporuje pojmenované zámky (GET_LOCK), které Shield používá k ochraně svých nastavení, proto zásuvný modul nebyl aktivován."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Netsensai Shield odesílá tuto zprávu po každé změně přihlašovací adresy nebo uživatelského jména."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Netsensai-Shield chrání tento web"
+
+msgid "New"
+msgstr "Nové"
+
+msgid "New administrator username"
+msgstr "Nové uživatelské jméno správce"
+
+msgid "New application password"
+msgstr "Nové heslo aplikace"
+
+msgid "New backup codes"
+msgstr "Nové záložní kódy"
+
+msgid "New backup codes created"
+msgstr "Nové záložní kódy vytvořeny"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "Byly vytvořeny nové záložní kódy. Předchozí kódy již nefungují."
+
+msgid "New username for the account %s"
+msgstr "Nové uživatelské jméno pro účet %s"
+
+msgid "Next"
+msgstr "Další"
+
+msgid "No changes in this step."
+msgstr "V tomto kroku nejsou žádné změny."
+
+msgid "No changes to save"
+msgstr "Žádné změny k uložení"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Šifrovací klíč není k dispozici, takže 2FA nelze zapnout. Viz nastavení 2FA v Shieldu."
+
+msgid "No events yet."
+msgstr "Zatím žádné události."
+
+msgid "No longer developed"
+msgstr "Už se nevyvíjí"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Zatím žádná oznámení. Zde se zobrazí dokončené akce a bezpečnostní události."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Žádná důvěryhodná zařízení. Zařízení můžete označit jako důvěryhodné na obrazovce kódu při přihlášení."
+
+msgid "No unsaved changes."
+msgstr "Žádné neuložené změny."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Není k dispozici použitelný klíč. Definujte NETSENSAI_SHIELD_2FA_KEYS v souboru wp-config.php nebo nastavte jedinečné soli WordPressu; do té doby nikdo nemůže zapnout 2FA."
+
+msgid "No users found."
+msgstr "Nebyli nalezeni žádní uživatelé."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "Na tomto webu zatím nikdo nemůže nastavit 2FA: nemá použitelný šifrovací klíč. Viz nastavení 2FA."
+
+msgid "Not Found"
+msgstr "Nenalezeno"
+
+msgid "Not active"
+msgstr "Neaktivní"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Zatím není aktivní. Rozsah, ceny a podmínky budou potvrzeny před spuštěním."
+
+msgid "Not available:"
+msgstr "Nedostupné:"
+
+msgid "Not checked yet"
+msgstr "Zatím nezkontrolovaný"
+
+msgid "Not detected"
+msgstr "Nezjištěno"
+
+msgid "Not found."
+msgstr "Nenalezeno."
+
+msgid "Not included"
+msgstr "Není zahrnuto"
+
+msgid "Not known"
+msgstr "Neznámý stav"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Zatím nic není zapnuto. Nastavení ochrany se otevřou po aktivaci."
+
+msgid "Nothing works"
+msgstr "Nic nefunguje"
+
+msgid "Notification history"
+msgstr "Historie oznámení"
+
+msgid "Notifications"
+msgstr "Oznámení"
+
+msgid "Notifications, unread: %d"
+msgstr "Oznámení, nepřečtená: %d"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Off"
+msgstr "Vypnuto"
+
+msgid "Offers"
+msgstr "Nabídky"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Staré a opuštěné zásuvné moduly jsou častou cestou, jak se útočníci dostanou na web s WordPressem. Zde vidíte, které je třeba aktualizovat nebo nahradit."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Staré zásuvné moduly a šablony jsou častou cestou, jak se dostat do webu na WordPressu."
+
+msgid "On"
+msgstr "Zapnuto"
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Jedno z polí na kartě Ochrana má chybnou hodnotu. Opravte ji tam a uložte znovu."
+
+msgid "Open"
+msgstr "Otevřít"
+
+msgid "Open 2FA settings"
+msgstr "Otevřít nastavení 2FA"
+
+msgid "Open Cloudflare"
+msgstr "Otevřít Cloudflare"
+
+msgid "Open Site Health"
+msgstr "Otevřít Stav webu"
+
+msgid "Open WordPress Site Health"
+msgstr "Otevřít Stav webu"
+
+msgid "Open help and access"
+msgstr "Otevřít nápovědu a přístup"
+
+msgid "Open in Plugins"
+msgstr "Otevřít v Pluginech"
+
+msgid "Open license settings"
+msgstr "Otevřít nastavení licence"
+
+msgid "Open plugin control"
+msgstr "Otevřít kontrolu zásuvných modulů"
+
+msgid "Open protection settings"
+msgstr "Otevřít nastavení ochrany"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Otevřete ověřovací aplikaci a přidejte účet naskenováním tohoto QR kódu."
+
+msgid "Open updates"
+msgstr "Otevřít aktualizace"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Otevřete svou přihlašovací adresu, zvolte obnovení hesla a zadejte uživatelské jméno nebo e-mailovou adresu."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Operace s dvoufaktorovým přihlášením za posledních 90 dní. Protokol neobsahuje klíče, kódy ani hesla."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "Volitelné PRO a plánovaný Cloud"
+
+msgid "Outdated version"
+msgstr "Zastaralá verze"
+
+msgid "POST required."
+msgstr "Vyžadován POST."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "PRO přidává"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "V této konfiguraci má PRO přednost. Vyřešení konfliktu deaktivuje Free bez odstranění jeho nastavení."
+
+msgid "PRO is not active."
+msgstr "PRO není aktivní."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "Období aktualizací a podpory PRO, limity webů, uchovávání dat služby, harmonogram kontrol, SLA a rozsah zásahů vyžadují potvrzení od poskytovatele. Stávající zakoupená oprávnění jsou zachována."
+
+msgid "Paid IT interventions"
+msgstr "Placené IT zásahy"
+
+msgid "Password change forced by an administrator"
+msgstr "Změna hesla vynucená správcem"
+
+msgid "Password guessing"
+msgstr "Hádání hesel"
+
+msgid "Password recovery"
+msgstr "Obnovení hesla"
+
+msgid "Periodic security review"
+msgstr "Pravidelná bezpečnostní kontrola"
+
+msgid "Permission denied."
+msgstr "Přístup odepřen."
+
+msgid "Phone changed"
+msgstr "Telefon změněn"
+
+msgid "Plan and license"
+msgstr "Balíček a licence"
+
+msgid "Plan comparison"
+msgstr "Porovnání balíčků"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Plánovaná nabídka. Dostupnost služby a podmínky je nutné potvrdit před nákupem."
+
+msgid "Planned service, not active yet"
+msgstr "Plánovaná služba, zatím neaktivní"
+
+msgid "Planned — not an active service"
+msgstr "Plánováno — služba není aktivní"
+
+msgid "Please refresh the page and try again."
+msgstr "Obnovte prosím stránku a zkuste to znovu."
+
+msgid "Plugin activation blocked"
+msgstr "Aktivace zásuvného modulu je zablokována"
+
+msgid "Plugin control"
+msgstr "Kontrola zásuvných modulů"
+
+msgid "Plugin unavailable"
+msgstr "Zásuvný modul není k dispozici"
+
+msgid "Plugins"
+msgstr "Pluginy"
+
+msgid "Plugins need attention"
+msgstr "Zásuvné moduly vyžadují pozornost"
+
+msgid "Plugins up to date"
+msgstr "Aktuální zásuvné moduly"
+
+msgid "Policy"
+msgstr "Zásady"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "Připravte si oba klíče a doplňte Turnstile do svých zásad ochrany osobních údajů."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Připraví doménu na zařazení do seznamu HTTPS, který mají prohlížeče v sobě."
+
+msgid "Preparing your key…"
+msgstr "Připravujeme váš klíč…"
+
+msgid "Presentation"
+msgstr "Prezentace"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "Zachovává dřívější zásadu Free s includeSubDomains a preload. Vypněte ji až po kontrole zděděné konfigurace HTTPS; prohlížeče si mohou pamatovat dřívější zásadu."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "Zabraňuje ověřování pomocí hesel aplikací WordPressu. Integrace, které je používají, budou potřebovat jinou podporovanou metodu."
+
+msgid "Previous login address"
+msgstr "Předchozí přihlašovací adresa"
+
+msgid "Previous username"
+msgstr "Předchozí uživatelské jméno"
+
+msgid "Price"
+msgstr "Cena"
+
+msgid "Print"
+msgstr "Vytisknout"
+
+msgid "Priority support"
+msgstr "Prioritní podpora"
+
+msgid "Protect Usernames"
+msgstr "Chránit uživatelská jména"
+
+msgid "Protect author usernames"
+msgstr "Chránit uživatelská jména autorů"
+
+msgid "Protect registration from bots"
+msgstr "Chránit registraci před boty"
+
+msgid "Protect signing in"
+msgstr "Zabezpečte přihlášení"
+
+msgid "Protection"
+msgstr "Ochrana"
+
+msgid "Protection map"
+msgstr "Mapa ochrany"
+
+msgid "Protection setting changed"
+msgstr "Nastavení ochrany změněno"
+
+msgid "Protection settings"
+msgstr "Nastavení ochrany"
+
+msgid "Protection settings saved"
+msgstr "Nastavení ochrany uložena"
+
+msgid "Protection turned off"
+msgstr "Ochrana vypnuta"
+
+msgid "QR code for the authenticator app"
+msgstr "QR kód pro ověřovací aplikaci"
+
+msgid "Questions?"
+msgstr "Máte dotazy?"
+
+msgid "REST API filter"
+msgstr "Filtr REST API"
+
+msgid "Rate the plugin"
+msgstr "Ohodnotit zásuvný modul"
+
+msgid "Read"
+msgstr "Přečteno"
+
+msgid "Reason"
+msgstr "Důvod"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Důvod (nepovinný, zobrazí se v historii)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Důvod (povinný, zobrazí se v historii)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Rozpozná přihlášení heslem známým z úniků. Samo jen zjišťuje, blokuje až pravidlo, které přidáte."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Doporučeno, pokud mohl být účet převzat: kdokoli, kdo zná heslo, by mohl jako první nastavit 2FA. Stávající heslo přestane fungovat a uživatel obdrží e-mailem odkaz pro obnovení hesla."
+
+msgid "Recommended plan"
+msgstr "Doporučený balíček"
+
+msgid "Record attacking addresses"
+msgstr "Zaznamenávat adresy útočníků"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "Zaznamenávání adres útočníků, je-li zapnuté, uchovává 30 dní úplnou IP adresu (IPv6 jako síť /64), druh události, počet událostí a čas první a poslední z nich, aby bylo možné rozpoznat a zastavit útoky na tento web. Uživatelská jména ani obsah požadavků se neuchovávají a seznam se nikam neodesílá. Správce ho může kdykoli smazat."
+
+msgid "Recover password"
+msgstr "Obnovit heslo"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "Odmítá anonymní dotazy na rozhraní WordPressu, například sbírání uživatelských jmen."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Odmítá požadavky, které odpovídají známým útokům na weby."
+
+msgid "Registration"
+msgstr "Registrace"
+
+msgid "Registration and files"
+msgstr "Registrace a soubory"
+
+msgid "Registration protection"
+msgstr "Ochrana registrací"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "Ochrana registrací nyní na chvíli povolí každé adrese jen jeden pokus. Pokusy zkontrolujte v diagnostice."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "Ochrana registrací po zapnutí uchovává 30 dní krátkou historii zablokovaných pokusů o registraci: čas, maskovanou IP adresu a pouze doménu e-mailové adresy. Limity pokusů se ukládají až na 24 hodin jako hash s klíčem (HMAC), nikdy jako čisté adresy. Pokud je zapnuta volitelná kontrola Cloudflare Turnstile, registrační formulář načte skript z Cloudflare a výsledek kontroly a IP adresa návštěvníka se k ověření odesílají na Cloudflare."
+
+msgid "Remove"
+msgstr "Odebrat"
+
+msgid "Remove all trusted devices"
+msgstr "Odebrat všechna důvěryhodná zařízení"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "Odebere jejich 2FA a požadavek na něj a ukončí jejich relace. Používejte pouze v odůvodněných případech: účet je pak chráněn pouze heslem."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "Odstranění všech dat při odinstalaci zůstává vypnuto."
+
+msgid "Renamed admin account"
+msgstr "Přejmenovaný účet admin"
+
+msgid "Request limit"
+msgstr "Limit požadavků"
+
+msgid "Require 2FA"
+msgstr "Vyžadovat 2FA"
+
+msgid "Require 2FA for roles"
+msgstr "Vyžadovat 2FA pro role"
+
+msgid "Require and send invitation"
+msgstr "Vyžadovat a odeslat pozvánku"
+
+msgid "Require setup at next sign-in"
+msgstr "Vyžadovat nastavení při příštím přihlášení"
+
+msgid "Required on %1$s by %2$s"
+msgstr "Vyžadováno od %1$s, nastavil: %2$s"
+
+msgid "Requirement"
+msgstr "Požadavek"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Vyžaduje platné HTTPS pro doménu a všechny subdomény. Pouze nastavuje hlavičku; neodesílá ani nepotvrzuje zařazení do seznamu preload prohlížečů."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "Vyžadování 2FA pro celé role s přechodným obdobím je dostupné v Shield PRO. Ve všech edicích můžete vyžadovat 2FA pro jednotlivý účet na záložce Uživatelé."
+
+msgid "Reset 2FA"
+msgstr "Resetovat 2FA"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Zbývající operace resetu a vypnutí v tuto hodinu: %1$d z %2$d."
+
+msgid "Resume the animation"
+msgstr "Pokračovat v animaci"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Zachovat starší HSTS z Free"
+
+msgid "Role"
+msgstr "Role"
+
+msgid "Save 2FA policy"
+msgstr "Uložit zásady 2FA"
+
+msgid "Save and continue"
+msgstr "Uložit a pokračovat"
+
+msgid "Save settings"
+msgstr "Uložit nastavení"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Uložte tato nastavení jako oprávněný správce."
+
+msgid "Save to a file"
+msgstr "Uložit do souboru"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Uložte své záložní kódy: zobrazí se pouze jednou."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "Uložení zásad vyžaduje vaše aktuální heslo a aktuální kód, pokud váš účet používá 2FA."
+
+msgid "Saving…"
+msgstr "Ukládání…"
+
+msgid "Scope and price require confirmation"
+msgstr "Rozsah a cena vyžadují potvrzení"
+
+msgid "Search users"
+msgstr "Hledat uživatele"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "Vyhledejte ve své poště „Netsensai Shield“. Nejnovější zpráva obsahuje aktuální přihlašovací adresu a uživatelské jméno."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Tajné klíče jsou šifrovány klíčem odvozeným od solí WordPressu. Změna solí zneplatní každé nastavení ověřovací aplikace (uživatelé se pak přihlásí záložními kódy a 2FA znovu nastaví). Přidejte NETSENSAI_SHIELD_2FA_KEYS do souboru wp-config.php (wp shield 2fa keygen) a poté spusťte wp shield 2fa rekey."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "Na tomto webu nelze šifrovat tajné klíče. Viz nastavení 2FA."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "Na tomto webu nelze šifrovat tajné klíče: definujte NETSENSAI_SHIELD_2FA_KEYS v souboru wp-config.php (wp shield 2fa keygen) nebo nastavte jedinečné soli WordPressu."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Tajné klíče používají klíč odvozený od solí WordPressu. Přidejte vyhrazený klíč do souboru wp-config.php (viz nastavení 2FA v Shieldu)."
+
+msgid "Security"
+msgstr "Zabezpečení"
+
+msgid "Security Options"
+msgstr "Možnosti zabezpečení"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Bezpečnostní události z vašich webů se posílají do jednoho monitorovacího systému."
+
+msgid "Security headers"
+msgstr "Bezpečnostní hlavičky"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Bezpečnostní hlavičky brání jiným webům v zobrazení vašich stránek v rámu (clickjacking), brání prohlížečům v hádání typů souborů a omezují data odesílaná jiným webům. Na stránkách HTTPS zapínají také základní HSTS, ale jen pro aktuální doménu. Samy o sobě neblokují útoky XSS (cross-site scripting)."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Aktuální ceny najdete v obchodě Netsensai"
+
+msgid "See how it works"
+msgstr "Podívejte se, jak to funguje"
+
+msgid "Select recommended"
+msgstr "Vybrat doporučené"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Vybraná upozornění vyhodnocena specialistou"
+
+msgid "Send a code by email"
+msgstr "Odeslat kód e-mailem"
+
+msgid "Send the invitation again"
+msgstr "Odeslat pozvánku znovu"
+
+msgid "Send to my e-mail"
+msgstr "Poslat na můj e-mail"
+
+msgid "Sending…"
+msgstr "Odesílání…"
+
+msgid "Separate quote"
+msgstr "Samostatná nabídka"
+
+msgid "Server and browser"
+msgstr "Server a prohlížeč"
+
+msgid "Service connection consent"
+msgstr "Souhlas s připojením ke službě"
+
+msgid "Set rules for the server and the browser"
+msgstr "Nastavte pravidla pro server a prohlížeč"
+
+msgid "Set up 2FA"
+msgstr "Nastavit 2FA"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "Settings and personal data"
+msgstr "Nastavení a osobní údaje"
+
+msgid "Settings saved."
+msgstr "Nastavení uložena."
+
+msgid "Setup could not be saved. Try again."
+msgstr "Nastavení se nepodařilo uložit. Zkuste to znovu."
+
+msgid "Setup could not be started. Try again."
+msgstr "Nastavení se nepodařilo spustit. Zkuste to znovu."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "Pro tento účet je nyní vyžadováno nastavení. Uživatel musí nastavit 2FA při příštím přihlášení."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "Pro tento účet je vyžadováno nastavení, ale e-mail s pozvánkou se nepodařilo odeslat. Zkopírujte odkaz a odešlete jej sami."
+
+msgid "Setup required"
+msgstr "Vyžadováno nastavení"
+
+msgid "Shield 2FA"
+msgstr "Shield 2FA"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "Shield 2FA dál funguje, ale bezpečnostní protokol se nepodařilo aktualizovat, takže operace správce se zapisují bez uživatele, který je provedl. Aktualizace se opakuje každou hodinu; zkontrolujte oprávnění databáze."
+
+msgid "Shield 2FA sections"
+msgstr "Sekce Shield 2FA"
+
+msgid "Shield 2FA settings"
+msgstr "Nastavení Shield 2FA"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Tabulky Shield 2FA nejsou k dispozici"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Shield PRO není aktivní. Účty s 2FA se nadále přihlašují pomocí 2FA. Požadavky pro role a změny zásad se vrátí po aktivaci licence."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Shield PRO má nyní licenci na tomto webu."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Shield ji také sám odešle po každé změně vaší přihlašovací adresy nebo uživatelského jména. Nikdy neobsahuje heslo."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Shield vytváří společnost NETSENSAI. Na našem webu najdete informace o pluginu a kontaktní údaje."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Shield běží pouze na tomto webu. Přihlášení na jiném webu sítě zde přeskočí kód 2FA, protože relace je sdílená. Aktivujte Shield pro celou síť."
+
+msgid "Shield sections"
+msgstr "Sekce Shield"
+
+msgid "Show less"
+msgstr "Zobrazit méně"
+
+msgid "Show more"
+msgstr "Zobrazit více"
+
+msgid "Show plugins"
+msgstr "Zobrazit zásuvné moduly"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Ukazuje, odkud pokusy přicházejí. Nic neblokuje."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Přihlaste se uživatelským jménem a heslem. Budete přesměrováni přímo na stránku nastavení, kde se zobrazí váš vlastní QR kód. Naskenujte jej ověřovací aplikací, například Microsoft Authenticator, Google Authenticator nebo 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Přihlašovací údaje odeslány"
+
+msgid "Sign-in details were not sent"
+msgstr "Přihlašovací údaje nebyly odeslány"
+
+msgid "Sign-in without Shield"
+msgstr "Přihlášení bez Shieldu"
+
+msgid "Signing in"
+msgstr "Přihlášení"
+
+msgid "Skip to the map"
+msgstr "Přeskočit na mapu"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Kdo se zmocní účtu, nemůže v nástěnce změnit kód zásuvných modulů a šablon."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Ten, kdo se zmocnil účtu, přidá v nástěnce vlastní kód."
+
+msgid "Start with the license"
+msgstr "Začněte licencí"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "Stav se načítá bez otevírání jakéhokoli klíče. Shield nikdy nezobrazuje cizí klíč ani QR kód: každý uživatel si nastavuje vlastní."
+
+msgid "Stop fake accounts"
+msgstr "Zastavte falešné účty"
+
+msgid "Stop the animation"
+msgstr "Zastavit animaci"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Zastavuje boty, kteří hromadně zakládají falešné účty."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Zastaví záplavu požadavků dřív, než dorazí na váš server. Funguje, když provoz jde přes Cloudflare."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Zastaví hádání hesel: po sérii chyb se adresa na 15 minut zablokuje."
+
+msgid "Subscriber"
+msgstr "Odběratel"
+
+msgid "Success"
+msgstr "Úspěch"
+
+msgid "Supported PHP"
+msgstr "Podporovaná verze PHP"
+
+msgid "Switch to the new phone"
+msgstr "Přepnout na nový telefon"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Říká prohlížeči, co má odmítnout, například zobrazení vašeho webu uvnitř cizí stránky."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "Služba DNS nedala jasnou odpověď. Zkuste to později."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "Karta Diagnostika ukazuje adresy a počet pokusů. Volba zaznamenává, neblokuje."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "QR kód se vytváří ve vašem prohlížeči. Klíč se neodesílá do žádné externí služby."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "Zásuvný modul Two-Factor je aktivní a stále zpracovává přihlášení. Správce může jeho nastavení importovat do Shieldu a poté jej deaktivovat."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "Zásuvný modul Two-Factor je aktivní a stále zpracovává přihlášení. Importujte jeho data v nastavení Shield 2FA a poté jej deaktivujte."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "Zásuvný modul Two-Factor je aktivní, takže Shield nikoho nevyzývá ke kódu. %d účet s 2FA v Shieldu se nyní přihlašuje pouze heslem, pokud není nastaven také v Two-Factor. Deaktivujte jeden ze dvou zásuvných modulů."
+msgstr[1] "Zásuvný modul Two-Factor je aktivní, takže Shield nikoho nevyzývá ke kódu. %d účty s 2FA v Shieldu se nyní přihlašují pouze heslem, pokud nejsou nastaveny také v Two-Factor. Deaktivujte jeden ze dvou zásuvných modulů."
+msgstr[2] "Zásuvný modul Two-Factor je aktivní, takže Shield nikoho nevyzývá ke kódu. %d účtů s 2FA v Shieldu se nyní přihlašuje pouze heslem, pokud nejsou nastavena také v Two-Factor. Deaktivujte jeden ze dvou zásuvných modulů."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "Samotné heslo účtu nikdy nefunguje přes XML-RPC nebo REST pro uživatele s 2FA."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Účet správce nebylo možné ověřit. Žádný účet nebyl změněn."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "Anonymní dotaz je odmítnut. Přihlášení uživatelé pracují jako dřív."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "Prohlížeč změní http na HTTPS a zastaralé objekty i podvrženou adresu odmítne."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "Prohlížeč se připojuje jen přes HTTPS, a to i k subdoménám."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "Prohlížeč váš web uvnitř cizí stránky nezobrazí."
+
+msgid "The check is finished."
+msgstr "Kontrola je dokončena."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "Kontrola odešle veřejné službě DNS společnosti Cloudflare pouze název vaší domény."
+
+msgid "The code could not be prepared. Try again."
+msgstr "Kód se nepodařilo připravit. Zkuste to znovu."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "Kód nesouhlasí. Zkontrolujte čas v telefonu a zadejte aktuální kód."
+
+msgid "The current password is not correct."
+msgstr "Aktuální heslo není správné."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "Vlastní URL přihlášení vyžaduje hezké trvalé odkazy. Dokud nebudou nastaveny, zůstává k dispozici standardní přihlášení WordPressu."
+
+msgid "The daily check is off."
+msgstr "Každodenní kontrola je vypnutá."
+
+msgid "The daily check is on."
+msgstr "Každodenní kontrola je zapnutá."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "Databáze tohoto webu neumožňuje bezpečně změnit uživatelské jméno. Žádný účet nebyl změněn."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "Výchozí uživatelské jméno „admin“ je hlavním cílem útočníků. Jeho změna výrazně ztěžuje zneužití běžných přihlašovacích údajů. Ponechání výchozího uživatelského jména admin aktivní zvyšuje zranitelnost vůči útokům hrubou silou."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "Zařízení bylo odebráno. Při příštím přihlášení bude vyžadovat kód."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "E-mailová adresa vašeho účtu byla změněna, proto se přihlašovací kódy již neposílají e-mailem. Použijte ověřovací aplikaci nebo záložní kód.\n\nPokud jste tuto změnu neprovedli vy, okamžitě kontaktujte správce webu."
+
+msgid "The e-mail address was not changed."
+msgstr "E-mailová adresa nebyla změněna."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "Editor v nástěnce je vypnutý, takže se tam kód změnit nedá."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "E-mail se nepodařilo odeslat. Použijte ověřovací aplikaci nebo záložní kód."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "Stávající ochrana dál funguje. Změny budou možné po aktivaci."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "Rozhraní je zavřené, takže pokusy končí odmítnutím."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "Licence zpřístupní nastavení PRO a aktualizace. Klíč najdete ve zprávě, kterou jste dostali po nákupu."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "Poštovní server odmítl zprávu. Zkontrolujte, zda adresa odesílatele v nastavení e-mailu webu patří k vaší schránce."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "Poštovní server odmítl přihlášení. Zkontrolujte uživatelské jméno a heslo v nastavení e-mailu webu."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "Mapa ukazuje nastavení, ne výsledek testu. Pohyblivé body jsou příklady, ne vaše návštěvnost."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "Zpráva půjde na %s, tedy na adresu vašeho účtu."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "Zpráva je na cestě na %s. Pokud nedorazí během několika minut, zkontrolujte složku se spamem."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "Jméno admin existuje, takže zbývá uhodnout jen heslo."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "Nový telefon je aktivní a starý již nefunguje. Důvěryhodná zařízení a vaše ostatní relace byly ukončeny. Uložte si nyní nové záložní kódy — zobrazí se pouze jednou."
+
+msgid "The new rules for user roles now apply."
+msgstr "Nová pravidla pro role uživatelů nyní platí."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "Stará adresa vrací 404 a vy používáte vlastní. Volba stránku skryje, ale hádání hesel neomezuje."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "Operaci se nepodařilo potvrdit. Obnovte stránku a zkuste to znovu."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Heslo tohoto účtu bylo změněno na náhodné a uživatel obdržel e-mailem odkaz pro obnovení hesla."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Heslo tohoto účtu bylo změněno na náhodné, ale odkaz pro obnovení se nepodařilo odeslat. Použijte možnost „Odeslat obnovení hesla“ na obrazovce Uživatelé."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "Změna telefonu byla zrušena. Vaše stávající aplikace dál funguje."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "Předvolbu se nepodařilo uložit. Zkuste to prosím znovu."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "Předchozí aplikace a záložní kódy již nefungují."
+
+msgid "The previous backup codes no longer work."
+msgstr "Předchozí záložní kódy již nefungují."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "Žádost selhala. Obnovte stránku a zkuste to znovu."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "Druhý krok přihlášení se nepodařilo spustit. Zkuste to znovu."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "Server odmítne seznam zobrazit. Soubor, jehož přesnou adresu někdo zná, lze otevřít i nadále."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Přihlašovací formulář vypršel. Přihlaste se znovu."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "Web se nemůže připojit k poštovnímu serveru. Zkontrolujte jeho adresu, port a šifrování v nastavení e-mailu webu."
+
+msgid "The username could not be changed. Please retry."
+msgstr "Uživatelské jméno se nepodařilo změnit. Zkuste to prosím znovu."
+
+msgid "The very first visit may still start with http."
+msgstr "Úplně první návštěva ještě může začít přes http."
+
+msgid "The way around is closed too."
+msgstr "Zavřená je i tato oklika."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Jejich relace a důvěryhodná zařízení budou ukončena a klíč aplikace odstraněn. Při příštím přihlášení musí 2FA znovu nastavit."
+
+msgid "There has been no full check yet."
+msgstr "Úplná kontrola zatím neproběhla."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "Účet s názvem admin neexistuje. Útočník musí uhodnout i jméno."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "Tyto volby nemění vzhled webu, ale po uložení některých je potřeba web zkontrolovat."
+
+msgid "This account already has 2FA."
+msgstr "Tento účet již má 2FA."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Tento účet nemá 2FA ani požadavek, který by bylo možné vypnout."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Tento účet nemá aktivní 2FA, které by bylo možné resetovat."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Tento účet používá dvoufaktorové přihlášení. Přihlaste se přes přihlašovací stránku, nebo pro integrace použijte heslo aplikace."
+
+msgid "This device is no longer on the list."
+msgstr "Toto zařízení již není v seznamu."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Tato zpráva neobsahuje klíč, kód ani QR kód. Nikdo, ani správci, nemůže váš klíč vidět."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Tuto zprávu vygeneroval Netsensai Shield na žádost správce webu."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Tato stránka neprovádí externí bezpečnostní sken. Účinnost hlaviček, pravidla Apache ani členství v seznamu preload zde nejsou ověřovány."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Tuto stránku chrání NETSENSAI Shield."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Tento krok přihlášení vypršel. Přihlaste se znovu."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Toto přihlášení bylo již dokončeno nebo vypršelo. Přihlaste se znovu."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Tento web nemá funkční nastavení e-mailu. V nabídce Pluginy > Přidat plugin vyhledejte „SMTP“, nainstalujte takový plugin a zadejte údaje své schránky."
+
+msgid "This site no longer uses the license."
+msgstr "Tento web licenci již nepoužívá."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Tento krok se otevře po aktivaci licence. Ochrana, která už funguje, zůstává zapnutá."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Toto uživatelské jméno je již použito. Žádný účet nebyl změněn."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "Role tohoto uživatele vyžaduje 2FA, takže nastavení bude po přechodném období vyžádáno znovu."
+
+msgid "Threat notifications"
+msgstr "Oznámení o hrozbách"
+
+msgid "To replace: %d"
+msgstr "K výměně: %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "Příliš mnoho pokusů pro toto přihlášení. Přihlaste se znovu."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "Za poslední hodinu bylo provedeno příliš mnoho změn tohoto druhu. Zkuste to později."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "Současně se kontroluje příliš mnoho kódů. Počkejte chvíli a zkuste to znovu."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "Bylo odesláno příliš mnoho kódů. Počkejte několik minut nebo použijte jinou metodu."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "Příliš mnoho neúspěšných kódů (%1$d). Přihlášení je zablokováno. Zkuste to znovu za %2$s."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "Příliš mnoho neúspěšných pokusů o přihlášení. Počkejte 15 minut a zkuste to znovu."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "Příliš mnoho nesprávných pokusů. Počkejte několik minut a zkuste to znovu."
+
+msgid "Traffic through Cloudflare"
+msgstr "Provoz přes Cloudflare"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Důvěřovat tomuto zařízení %d den"
+msgstr[1] "Důvěřovat tomuto zařízení %d dny"
+msgstr[2] "Důvěřovat tomuto zařízení %d dní"
+
+msgid "Trust this device for 30 days"
+msgstr "Důvěřovat tomuto zařízení 30 dní"
+
+msgid "Trusted devices"
+msgstr "Důvěryhodná zařízení"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Důvěryhodná zařízení (dny, 0 = vypnuto)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Důvěryhodná zařízení vyžadují HTTPS, takže na tomto webu jsou prozatím vypnuta."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "Důvěryhodná zařízení tohoto účtu byla odebrána. Při příštím přihlášení bude potřeba kód."
+
+msgid "Trusted devices removed"
+msgstr "Důvěryhodná zařízení odebrána"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Důvěryhodná zařízení odebrána správcem"
+
+msgid "Trusted devices were forgotten."
+msgstr "Důvěryhodná zařízení byla zapomenuta."
+
+msgid "Trusted since"
+msgstr "Důvěryhodné od"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel nebo Authenticated Origin Pulls. Nikdo neobejde Cloudflare tím, že se připojí přímo k serveru."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Zapněte ho v Cloudflare v části DNS a pak přidejte záznam DS u firmy, kde jste doménu koupili."
+
+msgid "Turn off 2FA"
+msgstr "Vypnout 2FA"
+
+msgid "Turn off email codes"
+msgstr "Vypnout kódy e-mailem"
+
+msgid "Turn off two-factor sign-in"
+msgstr "Vypnout dvoufaktorové přihlášení"
+
+msgid "Turn on email codes"
+msgstr "Zapnout kódy e-mailem"
+
+msgid "Turn on two-factor sign-in"
+msgstr "Zapnout dvoufaktorové přihlášení"
+
+msgid "Turned off"
+msgstr "Vypnuté"
+
+msgid "Turned off by the user"
+msgstr "Vypnuto uživatelem"
+
+msgid "Turned off: %s."
+msgstr "Vypnuto: %s."
+
+msgid "Turned on"
+msgstr "Zapnuto"
+
+msgid "Turned on: %s."
+msgstr "Zapnuto: %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "K vypnutí této volby je potřeba vaše heslo. Vypnete ji na kartě Ochrana."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Turnstile ověří, kdo formulář odesílá. Boti neprojdou, člověk ano."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Turnstile je bezplatný nástroj Cloudflare, který ověřuje, zda formulář odesílá člověk, nebo bot."
+
+msgid "Turnstile secret key"
+msgstr "Tajný klíč Turnstile"
+
+msgid "Turnstile site key"
+msgstr "Klíč webu Turnstile"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "Pro tento účet je vyžadováno nastavení dvoufaktorového přihlášení, ale nelze je spustit: tento web nemá použitelný šifrovací klíč. Správce musí v souboru wp-config.php definovat NETSENSAI_SHIELD_2FA_KEYS."
+
+msgid "Two-factor setup is required for this account."
+msgstr "Pro tento účet je vyžadováno nastavení dvoufaktorového přihlášení."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "Pro tento účet je vyžadováno nastavení dvoufaktorového přihlášení. Pro jeho provedení se přihlaste přes přihlašovací stránku."
+
+msgid "Two-factor sign-in"
+msgstr "Dvoufaktorové přihlášení"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "Dvoufaktorové přihlášení (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "Dvoufaktorové přihlášení (2FA): tabulka uživatelů, pozvánky, důvěryhodná zařízení"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "Dvoufaktorové přihlášení (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "Dvoufaktorové přihlášení po zadání hesla vyžaduje kód z telefonu. Funguje s Google Authenticator, Microsoft Authenticator, Authy, 1Password a dalšími aplikacemi TOTP."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "Dvoufaktorové přihlášení po zadání hesla vyžaduje kód z telefonu. Funguje s Microsoft Authenticator, Google Authenticator, 2FAS a dalšími aplikacemi TOTP."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "Dvoufaktorové přihlášení je pro tento účet již zapnuto."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "Dvoufaktorové přihlášení je pro váš účet vypnuto."
+
+msgid "Two-factor sign-in is on."
+msgstr "Dvoufaktorové přihlášení je zapnuto."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "Dvoufaktorové přihlášení je zapnuto. Uložte si nyní záložní kódy — zobrazí se pouze jednou."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "Pro váš účet je vyžadováno dvoufaktorové přihlášení. Použijte „Změnit telefon“, nebo požádejte správce o reset."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "Nastavení dvoufaktorového přihlášení byla zachována, aby účet zůstal chráněn. Vypnout je může uživatel nebo správce."
+
+msgid "Two-factor sign-in turned off"
+msgstr "Dvoufaktorové přihlášení vypnuto"
+
+msgid "Two-factor sign-in turned on"
+msgstr "Dvoufaktorové přihlášení zapnuto"
+
+msgid "Two-factor sign-in was reset"
+msgstr "Dvoufaktorové přihlášení bylo resetováno"
+
+msgid "Two-step sign-in"
+msgstr "Dvoufaktorové přihlášení"
+
+msgid "Unknown device"
+msgstr "Neznámé zařízení"
+
+msgid "Unknown language choice."
+msgstr "Neznámá volba jazyka."
+
+msgid "Unknown update source"
+msgstr "Neznámý zdroj aktualizací"
+
+msgid "Unread: %d"
+msgstr "Nepřečtená: %d"
+
+msgid "Up to date."
+msgstr "Aktuální."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "Aktuální. Datum poslední verze: %s."
+
+msgid "Update available"
+msgstr "Je aktualizace"
+
+msgid "Update waiting"
+msgstr "Čeká na aktualizaci"
+
+msgid "Updates"
+msgstr "Aktualizace"
+
+msgid "Updates close known holes."
+msgstr "Aktualizace zavírají známé bezpečnostní díry."
+
+msgid "Updates from its author"
+msgstr "Aktualizace od autora"
+
+msgid "Updates waiting: %d"
+msgstr "Čeká aktualizací: %d"
+
+msgid "Usage rights"
+msgstr "Práva k užívání"
+
+msgid "Use a backup code"
+msgstr "Použít záložní kód"
+
+msgid "Use a code sent by email"
+msgstr "Použít kód zaslaný e-mailem"
+
+msgid "Use the authenticator app"
+msgstr "Použít ověřovací aplikaci"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Při příštím přihlášení použijte níže uvedené údaje. Předchozí už nefungují."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Hodí se, když si zákazníci mohou na webu nebo v obchodě zakládat účty. Jinak tento krok přeskočte."
+
+msgid "User"
+msgstr "Uživatel"
+
+msgid "Username"
+msgstr "Uživatelské jméno"
+
+msgid "Users"
+msgstr "Uživatelé"
+
+msgid "Verify"
+msgstr "Ověřit"
+
+msgid "Version %s is available."
+msgstr "K dispozici je verze %s."
+
+msgid "View plans"
+msgstr "Zobrazit balíčky"
+
+msgid "Visible"
+msgstr "Viditelné"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Návštěvníci si nemohou procházet složky na vašem serveru."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Návštěvníci se připojují ke Cloudflare a k vašemu serveru se připojuje jen Cloudflare."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Návštěvníci nevidí technická hlášení serveru."
+
+msgid "WAF firewall"
+msgstr "Firewall WAF"
+
+msgid "Warning"
+msgstr "Varování"
+
+msgid "Warning:"
+msgstr "Varování:"
+
+msgid "Wazuh monitoring"
+msgstr "Monitoring Wazuh"
+
+msgid "Website"
+msgstr "Web"
+
+msgid "Website address"
+msgstr "Adresa webu"
+
+msgid "What does PRO add?"
+msgstr "Co přidává PRO?"
+
+msgid "When"
+msgstr "Kdy"
+
+msgid "When bots still fill in the registration form."
+msgstr "Když boti stále vyplňují registrační formulář."
+
+msgid "When older content still uses http addresses."
+msgstr "Když starší obsah stále používá adresy http."
+
+msgid "When several people work on the site."
+msgstr "Když na webu pracuje více lidí."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "Když je doména na seznamu prohlížečů, je šifrovaná i první návštěva. Volba doménu připraví, přihlásíte ji sami."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "Když máte i subdomény, například obchod."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "Když plugin smažete, jeho nastavení zůstanou ve WordPressu. Po nové instalaci bude vše fungovat jako dříve."
+
+msgid "When you want to know where the attempts come from."
+msgstr "Když chcete vědět, odkud pokusy přicházejí."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "Když chcete vidět, zda útoků přibývá."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Zda tato verze PHP ještě dostává bezpečnostní opravy. Verzi můžete změnit u poskytovatele hostingu."
+
+msgid "Will be saved:"
+msgstr "Uloží se:"
+
+msgid "With this option"
+msgstr "S touto volbou"
+
+msgid "Withdrawn"
+msgstr "Uzavřený"
+
+msgid "Without this option"
+msgstr "Bez této volby"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "WordPress nemohl zprávu odeslat. Uložte údaje do souboru."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "WordPress má rozhraní, která mnoho webů nepotřebuje. Nechte zapnuté jen to, co používáte."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "WordPress zatím aktualizace nehledal."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "WordPress naposledy hledal aktualizace: %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "WordPress by měl hledat aktualizace dvakrát denně, ale už více než 3 dny to neudělal. Jeho naplánované úlohy možná nefungují."
+
+msgid "WordPress up to date"
+msgstr "Aktuální WordPress"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "WordPress.org tento zásuvný modul uzavřel kvůli bezpečnostnímu problému."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "WordPress.org tento zásuvný modul uzavřel (%s) kvůli bezpečnostnímu problému."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "WordPress.org tento zásuvný modul uzavřel (%s)."
+
+msgid "WordPress.org closed this plugin."
+msgstr "WordPress.org tento zásuvný modul uzavřel."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "WordPress.org neodpověděl na všechny dotazy. Dřívější výsledky zůstávají. Zkuste to znovu později."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "WordPress.org má pod stejným názvem složky jiný zásuvný modul: %s. Aktualizace by jím nahradila ten váš. Přejmenujte složku svého modulu nebo se zeptejte jeho autora."
+
+msgid "Works with Cloudflare"
+msgstr "Funguje s Cloudflare"
+
+msgid "Worth turning on"
+msgstr "Vyplatí se zapnout"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Než nástěnku opustíte, zapište si novou adresu. Ta stará přestane fungovat."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Zapíše pravidlo Apache, pokud je podporováno. Server musí povolovat přepisování pomocí .htaccess; odezvu ověřte samostatně."
+
+msgid "XML-RPC blocked"
+msgstr "Blokování XML-RPC"
+
+msgid "You already have in Free"
+msgstr "Toto už máte ve Free"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "Nemáte oprávnění spravovat dvoufaktorové přihlášení tohoto uživatele."
+
+msgid "You are not allowed to perform this action."
+msgstr "Nemáte oprávnění k provedení této akce."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Tuto stránku jste otevřeli přes Access. Zvlášť ověřte, zda chrání i wp-login.php."
+
+msgid "You cannot sign in?"
+msgstr "Nemůžete se přihlásit?"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "Vyberete role, které musí používat 2FA, a dáte lidem čas na nastavení."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "Nemáte telefon s přihlašovacími kódy"
+
+msgid "You do not remember the login address"
+msgstr "Nepamatujete si přihlašovací adresu"
+
+msgid "You do not remember the password"
+msgstr "Nepamatujete si heslo"
+
+msgid "You have signed in. You can continue your work."
+msgstr "Přihlášení proběhlo. Můžete pokračovat v práci."
+
+msgid "You have unsaved changes."
+msgstr "Máte neuložené změny."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "Máte neuložené změny. Změnit jazyk a změny zahodit?"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "O hrozbě se dozvíte, aniž byste otevírali panel."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Pro přístup k tomuto koncovému bodu musíte být přihlášeni."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "Potřebujete bezplatný účet Cloudflare a dva klíče. Váš web nemusí běžet přes Cloudflare. Turnstile odesílá údaje o návštěvnících do Cloudflare, proto jej doplňte do svých zásad ochrany osobních údajů."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "Vidíte, že to někdo zkouší, ale nevíte odkud."
+
+msgid "Your access details"
+msgstr "Vaše přístupové údaje"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Váš účet nemá platnou e-mailovou adresu. Doplňte ji ve svém profilu WordPress."
+
+msgid "Your account is now protected by its password only."
+msgstr "Váš účet je nyní chráněn pouze heslem."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Váš účet nyní vyžaduje kód při každém přihlášení."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Váš účet byl zablokován na 5 minut. Pokud jste to nebyli vy, změňte heslo."
+
+msgid "Your backup codes"
+msgstr "Vaše záložní kódy"
+
+msgid "Your current plan"
+msgstr "Váš aktuální balíček"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Nové přihlašovací údaje jsou na cestě na vaši e-mailovou adresu."
+
+msgid "Your other sessions were ended."
+msgstr "Vaše ostatní relace byly ukončeny."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "Váš vlastní účet nemá dvoufaktorové přihlášení, takže tyto operace chrání pouze vaše heslo. Zapněte 2FA pro svůj účet."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Vaše heslo se změnilo, takže každé zařízení znovu vyžaduje kód."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Vaše heslo není součástí této zprávy. Netsensai Shield nikdy neodesílá hesla, tokeny ani údaje o relacích."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Vaše role vyžaduje dvoufaktorové přihlášení. Nastavte 2FA do %d dne."
+msgstr[1] "Vaše role vyžaduje dvoufaktorové přihlášení. Nastavte 2FA do %d dnů."
+msgstr[2] "Vaše role vyžaduje dvoufaktorové přihlášení. Nastavte 2FA do %d dnů."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Váš přihlašovací kód je: %1$s\n\nJe platný %2$d min a lze jej použít jen jednou. Pokud jste se nepokoušeli přihlásit, změňte heslo."
+
+msgid "Your sign-in details"
+msgstr "Vaše přihlašovací údaje"
+
+msgid "Your sign-in details have changed"
+msgstr "Vaše přihlašovací údaje se změnily"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Vaše přihlašovací údaje se změnily, ale WordPress nemohl zprávu odeslat. Uložte si je do souboru na kartě Nápověda."
+
+msgid "Your site"
+msgstr "Váš web"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Váš web zobrazený uvnitř cizí stránky"
+
+msgid "Your store"
+msgstr "Váš obchod"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] Nastavte dvoufaktorové přihlášení"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Přihlašovací kód"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] Přihlašovací kódy e-mailem vypnuty"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Přístupové údaje k webu"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Vaše přihlašovací údaje se změnily"
+
+msgid "already configured in Shield"
+msgstr "již nakonfigurováno v Shieldu"
+
+msgid "attack (example)"
+msgstr "útok (příklad)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "ověřovací aplikace není v Two-Factor zapnuta"
+
+msgid "backup codes"
+msgstr "záložní kódy"
+
+msgid "changed"
+msgstr "změněno"
+
+msgid "create new codes soon"
+msgstr "brzy vytvořte nové kódy"
+
+msgid "database write failed"
+msgstr "zápis do databáze selhal"
+
+msgid "imported before; a later reset stays in force"
+msgstr "importováno dříve; pozdější reset zůstává v platnosti"
+
+msgid "invalid authenticator key"
+msgstr "neplatný klíč ověřovací aplikace"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "dub"
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "srp"
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "pro"
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "úno"
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "led"
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "čvc"
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "čvn"
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "bře"
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "kvě"
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "lis"
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "říj"
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "zář"
+
+msgctxt "month name"
+msgid "April"
+msgstr "dubna"
+
+msgctxt "month name"
+msgid "August"
+msgstr "srpna"
+
+msgctxt "month name"
+msgid "December"
+msgstr "prosince"
+
+msgctxt "month name"
+msgid "February"
+msgstr "února"
+
+msgctxt "month name"
+msgid "January"
+msgstr "ledna"
+
+msgctxt "month name"
+msgid "July"
+msgstr "července"
+
+msgctxt "month name"
+msgid "June"
+msgstr "června"
+
+msgctxt "month name"
+msgid "March"
+msgstr "března"
+
+msgctxt "month name"
+msgid "May"
+msgstr "května"
+
+msgctxt "month name"
+msgid "November"
+msgstr "listopadu"
+
+msgctxt "month name"
+msgid "October"
+msgstr "října"
+
+msgctxt "month name"
+msgid "September"
+msgstr "září"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "bez ověřovací aplikace (pouze e-mail nebo záložní kódy) — je nutné nastavit 2FA v Shieldu"
+
+msgid "no encryption key configured"
+msgstr "šifrovací klíč není nakonfigurován"
+
+msgid "not known"
+msgstr "není známo"
+
+msgid "off"
+msgstr "vypnuto"
+
+msgid "on"
+msgstr "zapnuto"
+
+msgid "temporarily locked"
+msgstr "dočasně zamčeno"
+
+msgid "turned off"
+msgstr "vypnutý"
+
+msgid "user no longer exists"
+msgstr "uživatel již neexistuje"
+
+msgid "visitors"
+msgstr "návštěvníci"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "Pá"
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "Po"
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "So"
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "Ne"
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "Čt"
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "Út"
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "St"
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "Pátek"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "Pondělí"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "Sobota"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "Neděle"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "Čtvrtek"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "Úterý"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "Středa"

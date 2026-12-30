@@ -1,0 +1,2791 @@
+# UTF-8 catalog: existing messages retained; local panel additions compiled by v3_build_translations.py.
+
+msgid ""
+msgstr "Project-Id-Version: NETSENSAI Shield private V3\nLanguage: fr_FR\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "%1$d of %2$d options on"
+msgstr "Options activées : %1$d sur %2$d"
+
+msgid "%1$s. Nothing stopped it. This would help: %2$s."
+msgstr "%1$s. Rien n'y a fait obstacle. Ce qui aiderait : %2$s."
+
+msgid "%1$s. Stopped by: %2$s."
+msgstr "%1$s. Ce qui l'arrête : %2$s."
+
+msgid "%d settings enabled"
+msgstr "%d réglages activés"
+
+msgid "%d times"
+msgstr "%d fois"
+
+msgid "(opens in a new tab)"
+msgstr "(s'ouvre dans un nouvel onglet)"
+
+msgid "1. Scan the QR code"
+msgstr "1. Scannez le code QR"
+
+msgid "1. Sign-in and accounts"
+msgstr "1. Connexion et comptes"
+
+msgid "2. Confirm with a code"
+msgstr "2. Confirmez avec un code"
+
+msgid "2. WordPress access"
+msgstr "2. Accès à WordPress"
+
+msgid "2FA is managed by the Two-Factor plugin until its data is imported and it is deactivated."
+msgstr "La 2FA est gérée par l'extension Two-Factor tant que ses données ne sont pas importées et que celle-ci n'est pas désactivée."
+
+msgid "2FA of %s"
+msgstr "2FA de %s"
+
+msgid "2FA of this account was reset. Their sessions and trusted devices ended; they must set up 2FA again at the next sign-in."
+msgstr "La 2FA de ce compte a été réinitialisée. Ses sessions et appareils de confiance ont été fermés ; il devra configurer de nouveau la 2FA lors de sa prochaine connexion."
+
+msgid "2FA of this account was turned off."
+msgstr "La 2FA de ce compte a été désactivée."
+
+msgid "2FA of users"
+msgstr "2FA des utilisateurs"
+
+msgid "2FA policy saved"
+msgstr "Politique 2FA enregistrée"
+
+msgid "2FA required by role, with a grace period"
+msgstr "2FA exigée par rôle, avec une période de grâce"
+
+msgid "2FA required for chosen roles"
+msgstr "2FA obligatoire pour les rôles choisis"
+
+msgid "2FA reset"
+msgstr "Réinitialisation de la 2FA"
+
+msgid "2FA reset (WP-CLI)"
+msgstr "Réinitialisation de la 2FA (WP-CLI)"
+
+msgid "2FA status"
+msgstr "Statut de la 2FA"
+
+msgid "2FA stops the usual sign-in, but an application password goes around it."
+msgstr "La 2FA arrête la connexion habituelle, mais un mot de passe d'application la contourne."
+
+msgid "2FA turned off by an administrator"
+msgstr "2FA désactivée par un administrateur"
+
+msgid "3. Server and browser"
+msgstr "3. Serveur et navigateur"
+
+msgid "3. You will then receive backup codes for when your phone is unavailable."
+msgstr "3. Vous recevrez ensuite des codes de secours à utiliser si votre téléphone est indisponible."
+
+msgid "404 Not Found"
+msgstr "404 Introuvable"
+
+msgid "5 failed sign-in codes detected"
+msgstr "5 codes de connexion incorrects détectés"
+
+msgid "A bot opens the folder and sees all the files."
+msgstr "Un bot ouvre le dossier et voit tous les fichiers."
+
+msgid "A bot tries password after password until one fits."
+msgstr "Un bot essaie un mot de passe après l'autre jusqu'à trouver le bon."
+
+msgid "A code was sent to the email address of this account."
+msgstr "Un code a été envoyé à l'adresse e-mail de ce compte."
+
+msgid "A database operation failed. Please retry the erasure."
+msgstr "Une opération sur la base de données a échoué. Veuillez réessayer l'effacement."
+
+msgid "A foreign page shows yours inside and tricks the visitor into a click."
+msgstr "La page d'un autre site affiche la vôtre et pousse le visiteur à cliquer par ruse."
+
+msgid "A historical or incomplete edition is installed. Deactivate the unwanted edition manually, then reinstall or update both editions before switching between them."
+msgstr "Une édition ancienne ou incomplète est installée. Désactivez manuellement l'édition non souhaitée, puis réinstallez ou mettez à jour les deux éditions avant de passer de l'une à l'autre."
+
+msgid "A legacy HSTS configuration with includeSubDomains and preload is still active. The header is temporarily preserved to avoid disrupting the website. Move this advanced HSTS configuration to the web server, Cloudflare, or a managed solution before disabling it."
+msgstr "Une ancienne configuration HSTS avec includeSubDomains et preload est encore active. L'en-tête est temporairement conservé pour ne pas perturber le site. Transférez cette configuration HSTS avancée vers le serveur web, Cloudflare ou une solution gérée avant de la désactiver."
+
+msgid "A message was sent a moment ago. Wait a minute before you send another one."
+msgstr "Un message vient d'être envoyé. Attendez une minute avant d'en envoyer un autre."
+
+msgid "A page may load images over http, outdated objects and a swapped base address of links."
+msgstr "Une page peut charger des images en http, des objets obsolètes et une adresse de base des liens falsifiée."
+
+msgid "A phone change is waiting. Enter the code from the new app to finish it, or cancel and keep the current app."
+msgstr "Un changement de téléphone est en attente. Saisissez le code de la nouvelle application pour le finaliser, ou annulez et conservez l'application actuelle."
+
+msgid "A regular summary of what happened on your sites."
+msgstr "Un récapitulatif régulier de ce qui s'est passé sur vos sites."
+
+msgid "A saved value of 0 keeps trusted devices off. Set 30 to offer “Trust this device for 30 days” at sign-in."
+msgstr "Une valeur enregistrée de 0 garde les appareils de confiance désactivés. Réglez 30 pour proposer « Faire confiance à cet appareil pendant 30 jours » lors de la connexion."
+
+msgid "A simple address reveals the name of the author, often the same as the sign-in name."
+msgstr "Une simple adresse révèle le nom de l'auteur, souvent identique à l'identifiant de connexion."
+
+msgid "A stolen password is enough to enter the dashboard."
+msgstr "Un mot de passe volé suffit pour entrer dans le tableau de bord."
+
+msgid "A stolen password is not enough to sign in. You also confirm with a code from your phone."
+msgstr "Un mot de passe volé ne suffit pas pour se connecter. Il faut aussi confirmer avec un code de votre téléphone."
+
+msgid "A visitor who is not signed in gets a 404 page instead of the name."
+msgstr "Un visiteur non connecté obtient une page 404 au lieu du nom."
+
+msgid "Access blocked"
+msgstr "Accès bloqué"
+
+msgid "Access for the dashboard"
+msgstr "Access (tableau de bord)"
+
+msgid "Access from outside"
+msgstr "Accès extérieurs"
+
+msgid "According to you"
+msgstr "Indiqué par vous"
+
+msgid "Account"
+msgstr "Compte"
+
+msgid "Account locked after failed codes"
+msgstr "Compte verrouillé après des codes erronés"
+
+msgid "Account rename tracking was retained to keep access recovery safe. An administrator must resolve that account change before removing its tracking."
+msgstr "Le suivi des changements de nom de compte a été conservé pour que la récupération d'accès reste sûre. Un administrateur doit traiter ce changement de compte avant de supprimer son suivi."
+
+msgid "Activate 2FA"
+msgstr "Activer la 2FA"
+
+msgid "Activate Shield PRO to change this."
+msgstr "Activez Shield PRO pour modifier ceci."
+
+msgid "Activate license"
+msgstr "Activer la licence"
+
+msgid "Activated"
+msgstr "Activée"
+
+msgid "Active"
+msgstr "Active"
+
+msgid "Additional HSTS for all subdomains"
+msgstr "HSTS supplémentaire pour tous les sous-domaines"
+
+msgid "Adds a second sign-in step with an authenticator app (QR code), backup codes and an optional email code. Built into Shield; no other plugin is needed."
+msgstr "Ajoute une deuxième étape de connexion avec une application d'authentification (code QR), des codes de secours et un code par e-mail facultatif. Intégré à Shield ; aucune autre extension n'est nécessaire."
+
+msgid "Adds browser security headers. Test embedded content and scripts after saving. Server and cache settings can affect the final response."
+msgstr "Ajoute des en-têtes de sécurité du navigateur. Testez les contenus intégrés et les scripts après l'enregistrement. Les réglages du serveur et du cache peuvent modifier la réponse finale."
+
+msgid "Administrator"
+msgstr "Administrateur"
+
+msgid "After a series of mistakes the address is blocked for 15 minutes."
+msgstr "Après une série d'erreurs, l'adresse est bloquée pendant 15 minutes."
+
+msgid "After it ends, users of these roles without 2FA can only open the 2FA setup page."
+msgstr "Une fois celle-ci terminée, les utilisateurs de ces rôles sans 2FA ne pourront ouvrir que la page de configuration de la 2FA."
+
+msgid "After saving, check embedded videos, maps and payments."
+msgstr "Après l'enregistrement, vérifiez les vidéos intégrées, les cartes et les paiements."
+
+msgid "After saving, open the most important pages and check that nothing disappeared."
+msgstr "Après l'enregistrement, ouvrez les pages les plus importantes et vérifiez que rien n'a disparu."
+
+msgid "After saving, test your forms, store and integrations while signed out."
+msgstr "Après l'enregistrement, déconnectez-vous et testez vos formulaires, votre boutique et vos intégrations."
+
+msgid "After the first visit the browser chooses HTTPS by itself, also for subdomains."
+msgstr "Après la première visite, le navigateur choisit HTTPS de lui-même, y compris pour les sous-domaines."
+
+msgid "After the import, deactivate the Two-Factor plugin. Until then it keeps handling sign-in and Shield 2FA stays inactive."
+msgstr "Après l'importation, désactivez l'extension Two-Factor. Jusque-là, elle continue de gérer la connexion et la 2FA de Shield reste inactive."
+
+msgid "After the password the site asks for a code from your phone. The thief does not have it."
+msgstr "Après le mot de passe, le site demande un code de votre téléphone. Le voleur ne l'a pas."
+
+msgid "Alerts"
+msgstr "Alertes"
+
+msgid "All"
+msgstr "Toutes"
+
+msgid "All protection settings stay as they were."
+msgstr "Tous les réglages de protection restent inchangés."
+
+msgid "Allowed as separate integration credentials"
+msgstr "Autorisés comme identifiants d'intégration distincts"
+
+msgid "Also remove this user’s application passwords"
+msgstr "Supprimer aussi les mots de passe d'application de cet utilisateur"
+
+msgid "An additional Cloudflare sign-in before wp-admin."
+msgstr "Une connexion Cloudflare supplémentaire avant d'accéder à wp-admin."
+
+msgid "An additional check for the registration form. It works only together with registration protection."
+msgstr "Une vérification supplémentaire pour le formulaire d'inscription. Fonctionne uniquement avec la protection des inscriptions."
+
+msgid "An administrator asks you to set up two-factor sign-in for your account."
+msgstr "Un administrateur vous demande de configurer la connexion en deux étapes pour votre compte."
+
+msgid "An administrator removed the trusted devices of your account."
+msgstr "Un administrateur a supprimé les appareils de confiance de votre compte."
+
+msgid "An administrator requires two-factor sign-in for this account."
+msgstr "Un administrateur exige la connexion en deux étapes pour ce compte."
+
+msgid "An administrator reset your 2FA. Set it up again."
+msgstr "Un administrateur a réinitialisé votre 2FA. Configurez-la de nouveau."
+
+msgid "An administrator turned off 2FA for your account."
+msgstr "Un administrateur a désactivé la 2FA de votre compte."
+
+msgid "An enabled setting is configuration, not proof that every request is protected. Save changes, then verify the affected feature."
+msgstr "Un réglage activé correspond à une configuration, et non à la preuve que chaque requête est protégée. Enregistrez les modifications, puis vérifiez la fonction concernée."
+
+msgid "An old http link goes without encryption, and someone on the same network can read it."
+msgstr "Un ancien lien http n'est pas chiffré : une personne sur le même réseau peut lire ce qui passe."
+
+msgid "Another account change is in progress. Please retry."
+msgstr "Une autre modification de compte est en cours. Veuillez réessayer."
+
+msgid "Another plugin signed in to your account without the 2FA code. If you do not recognise this, change your password."
+msgstr "Une autre extension s'est connectée à votre compte sans le code 2FA. Si vous ne reconnaissez pas cette connexion, changez votre mot de passe."
+
+msgid "Anyone can ask the site for a list of its authors."
+msgstr "N'importe qui peut demander au site la liste de ses auteurs."
+
+msgid "Appearance"
+msgstr "Apparence"
+
+msgid "Application Passwords"
+msgstr "Mots de passe d'application"
+
+msgid "Application password created"
+msgstr "Mot de passe d'application créé"
+
+msgid "Application passwords of this account were removed."
+msgstr "Les mots de passe d'application de ce compte ont été supprimés."
+
+msgid "Application passwords off"
+msgstr "Mots de passe d'appli bloqués"
+
+msgid "Application passwords removed by an administrator"
+msgstr "Mots de passe d'application supprimés par un administrateur"
+
+msgid "Application passwords sign in without a 2FA code. To allow them again, confirm with your password. Other settings do not need this."
+msgstr "Les mots de passe d'application se connectent sans code 2FA. Pour les autoriser de nouveau, confirmez avec votre mot de passe. Les autres réglages ne nécessitent pas cette confirmation."
+
+msgid "Application passwords skip 2FA. Without them nobody signs in around it."
+msgstr "Les mots de passe d'application contournent la 2FA. Sans eux, personne ne peut passer par là."
+
+msgid "Application passwords stay disabled."
+msgstr "Les mots de passe d'application restent désactivés."
+
+msgid "Apply Security Headers"
+msgstr "Appliquer les en-têtes de sécurité"
+
+msgid "Ask your hosting provider why the site does not send e-mail."
+msgstr "Demandez à votre hébergeur pourquoi le site n’envoie pas d’e-mails."
+
+msgid "At the next sign-in this user can only open the 2FA setup page until they have set up their own authenticator app. You never see their key."
+msgstr "Lors de sa prochaine connexion, cet utilisateur ne pourra ouvrir que la page de configuration de la 2FA tant qu'il n'aura pas configuré sa propre application d'authentification. Vous ne voyez jamais sa clé."
+
+msgid "Attack addresses recorded"
+msgstr "IP des attaques enregistrées"
+
+msgid "Attack charts"
+msgstr "Graphiques des attaques"
+
+msgid "Attack on a known hole"
+msgstr "Attaque sur une faille connue"
+
+msgid "Attack through XML-RPC"
+msgstr "Attaque via XML-RPC"
+
+msgid "Attackers try obvious names first, such as admin or the name of the site. Another name makes guessing harder."
+msgstr "Les attaquants essaient d’abord des noms évidents, comme admin ou le nom du site. Un autre nom leur complique la tâche."
+
+msgid "Attempt limits and a hidden trap field stop the bots. A person signs up as usual."
+msgstr "Des limites de tentatives et un champ piège invisible arrêtent les bots. Une personne s'inscrit comme d'habitude."
+
+msgid "Authenticator app"
+msgstr "Application d'authentification"
+
+msgid "Authenticator app: on"
+msgstr "Application d'authentification : activée"
+
+msgid "Authenticator phone changed"
+msgstr "Téléphone de l'application d'authentification modifié"
+
+msgid "Authenticator secrets are encrypted with the installation key from wp-config.php. Keep a copy of that key off this server."
+msgstr "Les secrets des applications d'authentification sont chiffrés avec la clé d'installation de wp-config.php. Conservez une copie de cette clé en dehors de ce serveur."
+
+msgid "Author"
+msgstr "Auteur"
+
+msgid "Author names protected"
+msgstr "Noms d'auteurs protégés"
+
+msgid "Automatic (WordPress profile language)"
+msgstr "Automatique (langue du profil WordPress)"
+
+msgid "Automatic event analysis"
+msgstr "Analyse automatique des événements"
+
+msgid "Automatically — %s"
+msgstr "Automatiquement — %s"
+
+msgid "Available in PRO"
+msgstr "Disponible dans PRO"
+
+msgid "Back"
+msgstr "Retour"
+
+msgid "Back to sign in"
+msgstr "Retour à la connexion"
+
+msgid "Back to users"
+msgstr "Retour aux utilisateurs"
+
+msgid "Backup"
+msgstr "Sauvegarde"
+
+msgid "Backup code"
+msgstr "Code de secours"
+
+msgid "Backup codes: %d unused"
+msgid_plural "Backup codes: %d unused"
+msgstr[0] "Code de secours non utilisé : %d"
+msgstr[1] "Codes de secours non utilisés : %d"
+
+msgid "Below are the current details required to sign in to your WordPress dashboard."
+msgstr "Voici les informations actuelles nécessaires pour vous connecter au tableau de bord WordPress."
+
+msgid "Block XML-RPC"
+msgstr "Bloquer XML-RPC"
+
+msgid "Block or check chosen traffic, for example requests to wp-login.php."
+msgstr "Bloquent ou vérifient le trafic de votre choix, par exemple les requêtes vers wp-login.php."
+
+msgid "Blocked for users with 2FA"
+msgstr "Bloqué pour les utilisateurs avec 2FA"
+
+msgid "Blocks an address for 15 minutes after 20 failed sign-ins, and one username from one address after 5. Covers the login page, XML-RPC and Application Passwords. Nothing is blocked for good, and an attacker cannot lock out a username for others."
+msgstr "Bloque une adresse pendant 15 minutes après 20 connexions échouées, et un nom d’utilisateur depuis une adresse après 5. S’applique à la page de connexion, à XML-RPC et aux mots de passe d’application. Rien n’est bloqué définitivement, et un attaquant ne peut pas bloquer un nom d’utilisateur pour les autres."
+
+msgid "Blocks public author archive enumeration. Author links may become unavailable while enabled."
+msgstr "Bloque l'énumération via les archives publiques d'auteurs. Les liens vers les auteurs peuvent devenir indisponibles tant que cette option est activée."
+
+msgid "Bots and people send the same form."
+msgstr "Bots et humains envoient le même formulaire."
+
+msgid "Bots create one account after another."
+msgstr "Les bots créent un compte après l'autre."
+
+msgid "Bots send hundreds of passwords through the old interface."
+msgstr "Les bots envoient des centaines de mots de passe par l'ancienne interface."
+
+msgid "Browser"
+msgstr "Navigateur"
+
+msgid "Browsing folders"
+msgstr "Exploration des dossiers"
+
+msgid "By"
+msgstr "Par"
+
+msgid "Cancel"
+msgstr "Annuler"
+
+msgid "Cancel and sign in again"
+msgstr "Annuler et se reconnecter"
+
+msgid "Cannot scan? Enter this key manually (time-based):"
+msgstr "Impossible de scanner ? Saisissez cette clé manuellement (basée sur le temps) :"
+
+msgid "Central service"
+msgstr "Service central"
+
+msgid "Change Login URL"
+msgstr "Modifier l'URL de connexion"
+
+msgid "Change login address"
+msgstr "Modifier l'adresse de connexion"
+
+msgid "Change of e-mail address"
+msgstr "Changement d'adresse e-mail"
+
+msgid "Change phone"
+msgstr "Changer de téléphone"
+
+msgid "Change settings"
+msgstr "Modifier les réglages"
+
+msgid "Change the administrator username"
+msgstr "Changer le nom d’utilisateur de l’administrateur"
+
+msgid "Changed login address"
+msgstr "Adresse de connexion modifiée"
+
+msgid "Changed: %s."
+msgstr "Modifié : %s."
+
+msgid "Changes the username of the account named admin or, if there is none, of your own account. The password stays the same. Turning this off restores the previous name. In a network, only the super administrator can change it."
+msgstr "Change le nom d’utilisateur du compte admin ou, s’il n’existe pas, de votre propre compte. Le mot de passe reste le même. La désactivation rétablit le nom précédent. Sur un réseau, seul le super administrateur peut le modifier."
+
+msgid "Changing the e-mail address of an account with two-factor sign-in needs your current password and a current code. Leave these fields empty for other changes."
+msgstr "Modifier l'adresse e-mail d'un compte avec connexion en deux étapes nécessite votre mot de passe actuel et un code actuel. Laissez ces champs vides pour les autres modifications."
+
+msgid "Changing the login URL helps protect your site from brute-force attacks aimed at the default wp-login.php endpoint. If the default URL remains unchanged, attackers could easily target it to attempt password cracking or credential stuffing attacks."
+msgstr "Modifier l'URL de connexion aide à protéger votre site contre les attaques brute force visant le point d'accès par défaut wp-login.php. Si l'URL par défaut reste inchangée, les attaquants peuvent facilement la cibler pour tenter de casser des mots de passe ou de mener des attaques de credential stuffing."
+
+msgid "Check"
+msgstr "À vérifier"
+
+msgid "Check every day"
+msgstr "Vérifier chaque jour"
+
+msgid "Check first"
+msgstr "À vérifier d'abord"
+
+msgid "Check now"
+msgstr "Vérifier maintenant"
+
+msgid "Check now runs the usual WordPress update check and then asks the public WordPress.org directory about each plugin by its folder name. It shows age and closures; it does not search for known holes in a given version. The daily check reports new problems under the bell."
+msgstr "« Vérifier maintenant » lance la recherche habituelle de mises à jour de WordPress, puis interroge le répertoire public WordPress.org sur chaque extension d'après le nom de son dossier. Le résultat indique l'ancienneté et les fermetures ; les failles connues d'une version donnée ne sont pas recherchées. La vérification quotidienne signale les nouveaux problèmes sous la cloche."
+
+msgid "Check these plugins: %s."
+msgstr "Vérifiez ces extensions : %s."
+
+msgid "Checked: %s."
+msgstr "Vérifié : %s."
+
+msgid "Checking plugins: %1$d of %2$d"
+msgstr "Vérification des extensions : %1$d sur %2$d"
+
+msgid "Checking…"
+msgstr "Vérification…"
+
+msgid "Checks new account sign-ups on the WordPress form and in WooCommerce with attempt limits and a hidden trap field. Turning it on uses the recommended settings; you can adjust them under Advanced settings. Orders without an account are never checked."
+msgstr "Contrôle les inscriptions de comptes dans le formulaire WordPress et dans WooCommerce, avec des limites de tentatives et un champ piège masqué. Une fois activé, il utilise les réglages recommandés ; vous pouvez les modifier dans Réglages avancés. Les commandes sans compte ne sont jamais contrôlées."
+
+msgid "Checks whether a person or a bot sends the registration form. It also works when the site does not go through Cloudflare."
+msgstr "Vérifie si le formulaire d'inscription est envoyé par une personne ou par un bot. Fonctionne aussi quand le site ne passe pas par Cloudflare."
+
+msgid "Choose Check now to ask WordPress.org about it."
+msgstr "Choisissez « Vérifier maintenant » pour interroger WordPress.org à son sujet."
+
+msgid "Choose any option to see what it protects against and where to turn it on."
+msgstr "Choisissez une option pour voir contre quoi elle protège et où l'activer."
+
+msgid "Close"
+msgstr "Fermer"
+
+msgid "Close unnecessary entrances to WordPress"
+msgstr "Fermez les accès inutiles à WordPress"
+
+msgid "Closes an old interface that is often used to guess passwords."
+msgstr "Ferme une ancienne interface souvent utilisée pour deviner les mots de passe."
+
+msgid "Cloudflare Turnstile"
+msgstr "Cloudflare Turnstile"
+
+msgid "Cloudflare is a trademark and/or registered trademark of Cloudflare, Inc. in the United States and other jurisdictions. Netsensai Shield is an independent product; Cloudflare does not make, recommend or support it."
+msgstr "Cloudflare est une marque commerciale et/ou une marque déposée de Cloudflare, Inc. aux États-Unis et dans d'autres juridictions. Netsensai Shield est un produit indépendant ; Cloudflare ne le fabrique pas, ne le recommande pas et n'en assure pas l'assistance."
+
+msgid "Cloudflare® services"
+msgstr "Services Cloudflare®"
+
+msgid "Code from the app"
+msgstr "Code de l'application"
+
+msgid "Code sent by email (weaker)"
+msgstr "Code envoyé par e-mail (moins sûr)"
+
+msgid "Codes could not be created."
+msgstr "Les codes n'ont pas pu être créés."
+
+msgid "Collecting user names"
+msgstr "Collecte de noms d'utilisateur"
+
+msgid "Compare PRO and planned Cloud while keeping your existing Free protections."
+msgstr "Comparez PRO et le Cloud prévu, tout en conservant vos protections Free actuelles."
+
+msgid "Compare plans"
+msgstr "Comparer les offres"
+
+msgid "Content Security Policy (CSP)"
+msgstr "Politique de sécurité du contenu (CSP)"
+
+msgid "Content policy (CSP)"
+msgstr "Politique de contenu (CSP)"
+
+msgid "Contributor"
+msgstr "Contributeur"
+
+msgid "Controls the additional browser content policy. Test embedded content after saving. An explicit server policy can still apply."
+msgstr "Contrôle la politique de contenu supplémentaire du navigateur. Testez les contenus intégrés après l'enregistrement. Une politique explicite du serveur peut toujours s'appliquer."
+
+msgid "Copied"
+msgstr "Copié"
+
+msgid "Copied."
+msgstr "Copié."
+
+msgid "Copy key"
+msgstr "Copier la clé"
+
+msgid "Copy link"
+msgstr "Copier le lien"
+
+msgid "Copy login address"
+msgstr "Copier l'adresse de connexion"
+
+msgid "Create new backup codes"
+msgstr "Créer de nouveaux codes de secours"
+
+msgid "Current code or backup code"
+msgstr "Code actuel ou code de secours"
+
+msgid "Current password"
+msgstr "Mot de passe actuel"
+
+msgid "Custom rules"
+msgstr "Règles personnalisées"
+
+msgid "DDoS protection"
+msgstr "Protection DDoS"
+
+msgid "Daily charts show how many attempts there were and when."
+msgstr "Des graphiques quotidiens montrent combien de tentatives ont eu lieu et quand."
+
+msgid "Dark"
+msgstr "Sombre"
+
+msgid "Dashboard sign-in with a stolen password"
+msgstr "Accès au tableau de bord avec un mot de passe volé"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Deactivate the edition without priority"
+msgstr "Désactiver l'édition sans priorité"
+
+msgid "Detected"
+msgstr "Détecté"
+
+msgid "Device"
+msgstr "Appareil"
+
+msgid "Device removed"
+msgstr "Appareil supprimé"
+
+msgid "Device trusted"
+msgstr "Appareil de confiance"
+
+msgid "Devices removed after password change"
+msgstr "Appareils supprimés après le changement de mot de passe"
+
+msgid "Diagnostics"
+msgstr "Diagnostic"
+
+msgid "Diagnostics and local events"
+msgstr "Diagnostic et événements locaux"
+
+msgid "Directory indexing allows attackers to list and access files in directories that lack an index file, exposing sensitive files and configurations. If directory indexing is not disabled, attackers can execute Directory Traversal attacks, gaining access to configuration files, logs, or even databases."
+msgstr "L'indexation des répertoires permet aux attaquants de lister et d'accéder aux fichiers des répertoires qui ne disposent pas de fichier d'index, ce qui expose des fichiers et des configurations sensibles. Si l'indexation des répertoires n'est pas désactivée, les attaquants peuvent mener des attaques de type Directory Traversal et accéder aux fichiers de configuration, aux journaux, voire aux bases de données."
+
+msgid "Disable Application Passwords"
+msgstr "Désactiver les mots de passe d'application"
+
+msgid "Disable Default Admin"
+msgstr "Désactiver le compte admin par défaut"
+
+msgid "Disable Directory Indexing"
+msgstr "Désactiver l'indexation des répertoires"
+
+msgid "Disable File Editor"
+msgstr "Désactiver l'éditeur de fichiers"
+
+msgid "Disable WP API JSON"
+msgstr "Désactiver l'API JSON de WP"
+
+msgid "Disable WordPress Application Passwords"
+msgstr "Désactiver les mots de passe d'application WordPress"
+
+msgid "Disable XML-RPC"
+msgstr "Désactiver XML-RPC"
+
+msgid "Disable directory listing"
+msgstr "Désactiver la liste des répertoires"
+
+msgid "Disable the file editor"
+msgstr "Désactiver l'éditeur de fichiers"
+
+msgid "Disables theme and plugin editing in the WordPress dashboard."
+msgstr "Désactive la modification des thèmes et des extensions depuis le tableau de bord WordPress."
+
+msgid "Disables this remote interface. Check any publishing tools that depend on it."
+msgstr "Désactive cette interface distante. Vérifiez les outils de publication qui en dépendent."
+
+msgid "Disabling WP API JSON can protect your site from unauthorized access to sensitive data through the API. If left enabled, hackers may exploit WP API JSON to gather information about your site’s structure or perform enumeration attacks on users, which can lead to brute-force attacks."
+msgstr "Désactiver l'API JSON de WP peut protéger votre site contre les accès non autorisés à des données sensibles via l'API. S'il reste activé, des pirates peuvent exploiter l'API JSON de WP pour recueillir des informations sur la structure de votre site ou mener des attaques d'énumération d'utilisateurs, qui peuvent conduire à des attaques brute force."
+
+msgid "Disabling XML-RPC blocks unauthorized remote access attempts, which can enhance security. If XML-RPC remains enabled, hackers might attempt to perform DDoS attacks by sending multiple requests or brute-force password attacks to gain control over your site."
+msgstr "Désactiver XML-RPC bloque les tentatives d'accès distant non autorisées, ce qui peut renforcer la sécurité. Si XML-RPC reste activé, des pirates pourraient tenter des attaques DDoS en envoyant de multiples requêtes, ou des attaques brute force sur les mots de passe, pour prendre le contrôle de votre site."
+
+msgid "Disabling application passwords secures against creating unauthorized accesses to your site’s API. If left enabled, hackers may exploit application passwords to gain persistent access to your site, enabling them to execute unauthorized API requests or even escalate their privileges."
+msgstr "Désactiver les mots de passe d'application protège contre la création d'accès non autorisés à l'API de votre site. S'ils restent activés, des pirates peuvent exploiter ces mots de passe pour obtenir un accès persistant à votre site, leur permettant d'exécuter des requêtes API non autorisées, voire d'élever leurs privilèges."
+
+msgid "Disabling the file editor in the WP dashboard prevents unauthorized or accidental code changes. If left enabled, attackers who gain access to your admin panel could inject malicious code into your theme or plugin files, leading to a defacement of the site or the deployment of malware."
+msgstr "Désactiver l'éditeur de fichiers du tableau de bord WP empêche les modifications de code non autorisées ou accidentelles. S'il reste activé, les attaquants qui accèdent à votre panneau d'administration pourraient injecter du code malveillant dans les fichiers de votre thème ou de votre extension, ce qui pourrait entraîner la défiguration du site ou le déploiement de logiciels malveillants."
+
+msgid "Do not enter passwords or codes."
+msgstr "Ne saisissez pas de mots de passe ni de codes."
+
+msgid "Do not update"
+msgstr "Ne pas mettre à jour"
+
+msgid "Download as text file"
+msgstr "Télécharger au format texte"
+
+msgid "During the subscription"
+msgstr "Pendant l'abonnement"
+
+msgid "During the subscription; security releases always"
+msgstr "Pendant l'abonnement ; mises à jour de sécurité dans tous les cas"
+
+msgid "Each code works once. Store them somewhere safe, away from your phone."
+msgstr "Chaque code ne fonctionne qu'une fois. Conservez-les en lieu sûr, à l'écart de votre téléphone."
+
+msgid "Each code works once. Store them somewhere safe, away from your phone. They will not be shown again."
+msgstr "Chaque code ne fonctionne qu'une fois. Conservez-les en lieu sûr, à l'écart de votre téléphone. Ils ne seront plus affichés."
+
+msgid "Editor"
+msgstr "Éditeur"
+
+msgid "Email code (weaker backup): off"
+msgstr "Code par e-mail (secours moins sûr) : désactivé"
+
+msgid "Email code (weaker backup): on"
+msgstr "Code par e-mail (secours moins sûr) : activé"
+
+msgid "Email codes are disabled."
+msgstr "Les codes par e-mail sont désactivés."
+
+msgid "Email codes are enabled as a backup method."
+msgstr "Les codes par e-mail sont activés comme méthode de secours."
+
+msgid "Email codes off"
+msgstr "Codes par e-mail désactivés"
+
+msgid "Email codes on"
+msgstr "Codes par e-mail activés"
+
+msgid "Enable only with HTTPS working on the domain and every subdomain. Existing Free HSTS is retained separately; its basic policy follows Security headers."
+msgstr "Activez uniquement si HTTPS fonctionne sur le domaine et sur tous les sous-domaines. Le HSTS existant de Free est conservé séparément ; sa politique de base suit les en-têtes de sécurité."
+
+msgid "Enabled on %s."
+msgstr "Activé le %s."
+
+msgid "Encryption key"
+msgstr "Clé de chiffrement"
+
+msgid "Encrypts and verifies the connection between Cloudflare and your server as well."
+msgstr "Chiffre et vérifie aussi la connexion entre Cloudflare et votre serveur."
+
+msgid "Encrypts the connection with your site."
+msgstr "Chiffre la connexion avec votre site."
+
+msgid "Enter a current code from your authenticator app or an unused backup code. A code already used to sign in works again only after the next 30-second step."
+msgstr "Saisissez un code actuel de votre application d'authentification ou un code de secours non utilisé. Un code déjà utilisé pour vous connecter ne fonctionnera de nouveau qu'après la prochaine période de 30 secondes."
+
+msgid "Enter a reason for turning off 2FA (up to 120 characters)."
+msgstr "Saisissez un motif de désactivation de la 2FA (120 caractères maximum)."
+
+msgid "Enter a valid, unique username different from admin."
+msgstr "Saisissez un nom d'utilisateur valide, unique et différent de admin."
+
+msgid "Enter new admin login"
+msgstr "Saisissez le nouvel identifiant administrateur"
+
+msgid "Enter new login URL"
+msgstr "Saisissez la nouvelle URL de connexion"
+
+msgid "Enter one of your backup codes. Each code works once."
+msgstr "Saisissez l'un de vos codes de secours. Chaque code ne fonctionne qu'une fois."
+
+msgid "Enter one of your backup codes. If you have none, ask another administrator to reset the two-factor sign-in of your account."
+msgstr "Saisissez l'un de vos codes de secours. Si vous n'en avez pas, demandez à un autre administrateur de réinitialiser la connexion en deux étapes de votre compte."
+
+msgid "Enter the 6-digit code from the email. Email is a weaker method than an authenticator app."
+msgstr "Saisissez le code à 6 chiffres reçu par e-mail. L'e-mail est une méthode moins sûre qu'une application d'authentification."
+
+msgid "Enter the 6-digit code from your authenticator app."
+msgstr "Saisissez le code à 6 chiffres de votre application d'authentification."
+
+msgid "Enter the six-digit code the app shows and press “Activate 2FA”."
+msgstr "Saisissez le code à six chiffres affiché par l'application, puis appuyez sur « Activer la 2FA »."
+
+msgid "Enter your current password, and a current code if your account uses 2FA."
+msgstr "Saisissez votre mot de passe actuel et, si votre compte utilise la 2FA, un code actuel."
+
+msgid "Erase personal data"
+msgstr "Effacer les données personnelles"
+
+msgid "Error"
+msgstr "Erreur"
+
+msgid "Event"
+msgstr "Événement"
+
+msgid "Event analysis"
+msgstr "Analyse des événements"
+
+msgid "Events are sorted so you can see what needs attention."
+msgstr "Les événements sont triés pour que vous voyiez ce qui nécessite votre attention."
+
+msgid "Every bot knows where the sign-in page is."
+msgstr "Tous les bots savent où se trouve la page de connexion."
+
+msgid "Every change needs your current password and a current code (or an unused backup code)."
+msgstr "Chaque modification nécessite votre mot de passe actuel et un code actuel (ou un code de secours non utilisé)."
+
+msgid "Every device of this user will ask for a code at the next sign-in."
+msgstr "Chaque appareil de cet utilisateur demandera un code lors de la prochaine connexion."
+
+msgid "Every subdomain must work over HTTPS. Browsers remember this for a long time."
+msgstr "Tous les sous-domaines doivent fonctionner en HTTPS. Les navigateurs s'en souviennent longtemps."
+
+msgid "Everyone turns 2FA on for themselves. One account without it is enough for a thief."
+msgstr "Chacun active la 2FA pour soi. Un seul compte sans 2FA suffit à un voleur."
+
+msgid "Existing Free protections"
+msgstr "Protections Free existantes"
+
+msgid "Exit full screen"
+msgstr "Quitter le plein écran"
+
+msgid "Expires"
+msgstr "Expire le"
+
+msgid "Explore Cloud"
+msgstr "Voir les options de Cloud"
+
+msgid "Export personal data"
+msgstr "Exporter les données personnelles"
+
+msgid "Failed sign-in limit"
+msgstr "Limite d'échecs de connexion"
+
+msgid "Fake accounts"
+msgstr "Faux comptes"
+
+msgid "Feature"
+msgstr "Fonctionnalité"
+
+msgid "File editor off"
+msgstr "Éditeur de fichiers désactivé"
+
+msgid "Filter anonymous REST access"
+msgstr "Filtrer l'accès REST anonyme"
+
+msgid "Fine"
+msgstr "En ordre"
+
+msgid "First add recording IP addresses to your privacy policy."
+msgstr "Mentionnez d'abord l'enregistrement des adresses IP dans votre politique de confidentialité."
+
+msgid "First steps"
+msgstr "Premiers pas"
+
+msgid "Flood of traffic"
+msgstr "Afflux massif de trafic"
+
+msgid "For advanced users. Undoing it can take months."
+msgstr "Pour utilisateurs avancés. Revenir en arrière peut prendre des mois."
+
+msgid "For shops and sites where people create accounts."
+msgstr "Pour les boutiques et les sites où l’on crée des comptes."
+
+msgid "For the subscription period; Free protections and settings stay afterwards."
+msgstr "Pendant la durée de l'abonnement ; les protections et réglages Free restent ensuite."
+
+msgid "For the subscription period; purchased PRO rights remain."
+msgstr "Pendant la durée de l'abonnement ; les droits PRO achetés restent."
+
+msgid "Forbidden"
+msgstr "Accès interdit"
+
+msgid "Force a password change"
+msgstr "Forcer un changement de mot de passe"
+
+msgid "Forget trusted devices"
+msgstr "Oublier les appareils de confiance"
+
+msgid "Free"
+msgstr "Gratuit"
+
+msgid "Free and PRO"
+msgstr "Free et PRO"
+
+msgid "Free closes the most common weak points and is complete on its own. PRO is for sites that need more. Choose a line to see the difference."
+msgstr "Free corrige les points faibles les plus courants et se suffit à lui-même. PRO s’adresse aux sites qui ont besoin de plus. Choisissez une ligne pour voir la différence."
+
+msgid "Free covers only the domain of this site. An old http link to a subdomain goes without encryption."
+msgstr "Free couvre uniquement le domaine de ce site. Un ancien lien http vers un sous-domaine passe sans chiffrement."
+
+msgid "Free does not record where the attempts come from."
+msgstr "Free n’enregistre pas d’où viennent les tentatives."
+
+msgid "Free edition"
+msgstr "Édition Free"
+
+msgid "Free has no time limit and needs no license. PRO is a separate plugin with a subscription; when it ends, the Free protections and settings stay."
+msgstr "Free est sans limite de durée et sans licence. PRO est une extension distincte avec abonnement ; à son terme, les protections et réglages de Free restent."
+
+msgid "Free is active network-wide and has priority. Resolving the conflict will deactivate PRO without removing its settings."
+msgstr "Free est actif à l'échelle du réseau et a la priorité. Résoudre le conflit désactivera PRO sans supprimer ses réglages."
+
+msgid "Free protects the site, but does not show how many attempts there were."
+msgstr "Free protège le site, mais ne montre pas combien de tentatives ont eu lieu."
+
+msgid "From then on you sign in with the new name. The password stays the same."
+msgstr "Vous vous connecterez ensuite avec le nouveau nom. Le mot de passe reste le même."
+
+msgid "Full check: %s."
+msgstr "Vérification complète : %s."
+
+msgid "Full screen"
+msgstr "Plein écran"
+
+msgid "Get Shield PRO"
+msgstr "Obtenir Shield PRO"
+
+msgid "Go to homepage"
+msgstr "Aller à la page d'accueil"
+
+msgid "Go to login"
+msgstr "Aller à la connexion"
+
+msgid "Go to this option"
+msgstr "Aller à cette option"
+
+msgid "Grace period (days)"
+msgstr "Période de grâce (jours)"
+
+msgid "HSTS for subdomains"
+msgstr "HSTS des sous-domaines"
+
+msgid "HSTS preload directive"
+msgstr "Directive HSTS preload"
+
+msgid "Help and access"
+msgstr "Aide et accès"
+
+msgid "Hidden errors"
+msgstr "Erreurs masquées"
+
+msgid "Hidden folder lists"
+msgstr "Listes de dossiers masquées"
+
+msgid "Hidden server"
+msgstr "Serveur masqué"
+
+msgid "Hide this offer"
+msgstr "Masquer cette offre"
+
+msgid "Hides the default login paths. This does not limit password attempts. Keep your recovery address."
+msgstr "Masque les chemins de connexion par défaut. Cela ne limite pas les tentatives de mot de passe. Conservez votre adresse de récupération."
+
+msgid "Hides the default sign-in page from simple bots. It does not limit password guessing."
+msgstr "Cache la page de connexion par défaut aux bots simples. Ne limite pas les essais de mots de passe."
+
+msgid "History"
+msgstr "Historique"
+
+msgid "How to get the Turnstile keys"
+msgstr "Comment obtenir les clés Turnstile"
+
+msgid "I do not have it"
+msgstr "Je ne l'ai pas"
+
+msgid "I have saved the codes"
+msgstr "J'ai enregistré les codes"
+
+msgid "I have this on"
+msgstr "C'est activé chez moi"
+
+msgid "If a user of your site asks for a copy or removal of their data, use the WordPress tools. They include what Shield stores."
+msgstr "Si un utilisateur de votre site demande une copie ou la suppression de ses données, utilisez les outils de WordPress. Ils incluent ce que Shield enregistre."
+
+msgid "If the conflict remains, manually deactivate the edition without priority on the Plugins screen."
+msgstr "Si le conflit persiste, désactivez manuellement l'édition sans priorité sur l'écran Extensions."
+
+msgid "If you did not make this change, change your password now."
+msgstr "Si vous n'êtes pas à l'origine de ce changement, changez votre mot de passe immédiatement."
+
+msgid "Import %d users from Two-Factor"
+msgstr "Importer %d utilisateurs depuis Two-Factor"
+
+msgid "Import from the Two-Factor plugin"
+msgstr "Importer depuis l'extension Two-Factor"
+
+msgid "Imported %1$d of %2$d users. Users keep their authenticator app entries and backup codes."
+msgstr "%1$d utilisateurs sur %2$d importés. Les utilisateurs conservent leurs entrées d'application d'authentification et leurs codes de secours."
+
+msgid "Imported from Two-Factor"
+msgstr "Importé depuis Two-Factor"
+
+msgid "In Free"
+msgstr "Dans Free"
+
+msgid "In PRO"
+msgstr "Dans PRO"
+
+msgid "In development"
+msgstr "En développement"
+
+msgid "In preparation"
+msgstr "En préparation"
+
+msgid "In the file manager of your hosting provider open wp-content/plugins and rename the folder %1$s. Shield turns off and you can sign in at %2$s again. Then restore the name and turn Shield back on."
+msgstr "Dans le gestionnaire de fichiers de votre hébergeur, ouvrez wp-content/plugins et renommez le dossier %1$s. Shield se désactive et vous pouvez de nouveau vous connecter via %2$s. Rétablissez ensuite le nom et réactivez Shield."
+
+msgid "Inactive"
+msgstr "Inactif"
+
+msgid "Included"
+msgstr "Inclus"
+
+msgid "Information"
+msgstr "Information"
+
+msgid "Installed, not active"
+msgstr "Installée, non active"
+
+msgid "Integrations that sign in with an application password will stop working."
+msgstr "Les intégrations qui se connectent avec un mot de passe d'application cesseront de fonctionner."
+
+msgid "Internet: customers and attacks"
+msgstr "Internet : clients et attaques"
+
+msgid "Invalid edition conflict request. Refresh this page and try again."
+msgstr "Demande de conflit d'édition invalide. Actualisez cette page et réessayez."
+
+msgid "Invalid nonce."
+msgstr "Jeton de sécurité invalide."
+
+msgid "Invalid or already used code. Attempts left: %d."
+msgstr "Code invalide ou déjà utilisé. Tentatives restantes : %d."
+
+msgid "Invalid value or an occupied login path. The previous setting was kept."
+msgstr "Valeur invalide ou chemin de connexion déjà occupé. Le réglage précédent a été conservé."
+
+msgid "Invitation sent"
+msgstr "Invitation envoyée"
+
+msgid "Invitation sent. The account must also set up 2FA at the next sign-in. The message holds no key or QR code."
+msgstr "Invitation envoyée. Le compte doit aussi configurer la 2FA lors de la prochaine connexion. Le message ne contient ni clé ni code QR."
+
+msgid "It does not use WordPress.org, so its age cannot be checked here."
+msgstr "Elle n'utilise pas WordPress.org, son ancienneté ne peut donc pas être vérifiée ici."
+
+msgid "It gets no fixes from there. Remove it and choose a replacement."
+msgstr "Elle ne reçoit plus de correctifs de cette source. Supprimez-la et choisissez une extension de remplacement."
+
+msgid "It has been waiting for %d day."
+msgid_plural "It has been waiting for %d days."
+msgstr[0] "En attente depuis %d jour."
+msgstr[1] "En attente depuis %d jours."
+
+msgid "It is not in the WordPress.org directory and reports no other source of updates. Ask its author how you will get fixes."
+msgstr "Elle ne figure pas dans le répertoire WordPress.org et n'indique aucune autre source de mises à jour. Demandez à son auteur comment vous recevrez les correctifs."
+
+msgid "It is turned off, but its files are still on the server. Remove it if you do not need it."
+msgstr "Elle est désactivée, mais ses fichiers sont toujours sur le serveur. Supprimez-la si vous n'en avez pas besoin."
+
+msgid "It needs PHP %s or newer. Your hosting provider can change the version."
+msgstr "Elle nécessite PHP %s ou une version plus récente. Votre hébergeur peut changer la version."
+
+msgid "It needs WordPress %s or newer. Update WordPress first."
+msgstr "Nécessite WordPress %s ou plus récent. Mettez d’abord WordPress à jour."
+
+msgid "It signs in without a 2FA code. If this was not you, revoke it in your profile."
+msgstr "Il se connecte sans code 2FA. Si ce n'était pas vous, révoquez-le dans votre profil."
+
+msgid "It usually works by itself, without retyping letters or choosing pictures. In Shield it protects the registration form against fake accounts created in bulk."
+msgstr "En général, il fonctionne tout seul, sans lettres à recopier ni images à choisir. Dans Shield, il protège le formulaire d'inscription contre la création de faux comptes en masse."
+
+msgid "Its last version is from %s, so nobody may be fixing holes. Consider a replacement that is still developed."
+msgstr "Sa dernière version date du %s : il est donc possible que plus personne ne corrige ses failles. Envisagez de la remplacer par une extension encore développée."
+
+msgid "Keep the backup codes in a safe place. This applies to your account."
+msgstr "Conservez les codes de secours en lieu sûr. Ce réglage concerne votre compte."
+
+msgid "Keep them somewhere safe, especially if you changed the login address. Without it you will not find the sign-in page."
+msgstr "Conservez-les en lieu sûr, surtout si vous avez changé l'adresse de connexion. Sans elle, vous ne trouverez pas la page de connexion."
+
+msgid "Keep this message in a secure place and do not share it with third parties."
+msgstr "Conservez ce message en lieu sûr et ne le partagez pas avec des tiers."
+
+msgid "Keeps WordPress permissions for signed-in users. Check your forms, store and public integrations after changing this setting."
+msgstr "Conserve les autorisations WordPress des utilisateurs connectés. Vérifiez vos formulaires, votre boutique et vos intégrations publiques après avoir modifié ce réglage."
+
+msgid "Keeps the full IP address of failed sign-ins and refused requests for 30 days and lists them on the Diagnostics tab. An IP address is personal data: describe this in your privacy policy before you turn it on."
+msgstr "Conserve pendant 30 jours l’adresse IP complète des connexions échouées et des requêtes refusées, et les affiche dans l’onglet Diagnostic. Une adresse IP est une donnée personnelle : décrivez cela dans votre politique de confidentialité avant de l’activer."
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Last used"
+msgstr "Dernière utilisation"
+
+msgid "Leaked password detection"
+msgstr "Mots de passe divulgués"
+
+msgid "Learn more"
+msgstr "En savoir plus"
+
+msgid "Leave it off if you use Jetpack or the WordPress mobile app."
+msgstr "N'activez pas cette option si vous utilisez Jetpack ou l'application mobile WordPress."
+
+msgid "Leave it off if your site uses author pages."
+msgstr "N'activez pas cette option si votre site utilise les pages d'auteur."
+
+msgid "Lets a user skip the code on a device they chose to trust, for at most this many days. The device never skips the password. Users can remove their devices, and an administrator can remove all of an account’s devices."
+msgstr "Permet à un utilisateur de ne pas saisir le code sur un appareil qu'il a choisi de considérer comme de confiance, pendant au maximum ce nombre de jours. L'appareil ne dispense jamais de saisir le mot de passe. Les utilisateurs peuvent supprimer leurs appareils, et un administrateur peut supprimer tous les appareils d'un compte."
+
+msgid "Lets you restore the site after a failure or a break-in. The plugin cannot detect it."
+msgstr "Permet de restaurer le site après une panne ou un piratage. L'extension ne peut pas la détecter."
+
+msgid "Level 1: Basic Security"
+msgstr "Niveau 1 : sécurité de base"
+
+msgid "Level 2: Intermediate Security"
+msgstr "Niveau 2 : sécurité intermédiaire"
+
+msgid "Level 3: Advanced Security"
+msgstr "Niveau 3 : sécurité avancée"
+
+msgid "License"
+msgstr "Licence"
+
+msgid "License activated"
+msgstr "Licence activée"
+
+msgid "License deactivated"
+msgstr "Licence désactivée"
+
+msgid "Limit failed sign-ins"
+msgstr "Limiter les connexions échouées"
+
+msgid "Limits how many requests one address may send, for example to the sign-in page."
+msgstr "Limite le nombre de requêtes qu'une même adresse peut envoyer, par exemple à la page de connexion."
+
+msgid "Link for a messenger (the sign-in address; it contains no key or QR code)"
+msgstr "Lien pour une messagerie (l'adresse de connexion ; il ne contient ni clé ni code QR)"
+
+msgid "List of attacking addresses"
+msgstr "Liste des adresses attaquantes"
+
+msgid "Loads page elements over HTTPS and blocks outdated objects and a swapped base address of links."
+msgstr "Charge les éléments de la page en HTTPS et bloque les objets obsolètes et la falsification de l'adresse de base des liens."
+
+msgid "Local WordPress protection, under your control."
+msgstr "Protection locale de WordPress, sous votre contrôle."
+
+msgid "Local diagnostics"
+msgstr "Diagnostic local"
+
+msgid "Local protection"
+msgstr "Protection locale"
+
+msgid "Local protection does not send security events to NETSENSAI by default. Settings, account rename tracking and dismissed notices are stored in WordPress. When the sign-in address or username of an administrator changes, or when they ask for it, WordPress e-mails their sign-in details without the password to the address of their account. PRO keeps cumulative aggregate counters until explicit data removal, daily counters for up to 120 days and pseudonymous detection windows for up to 10 minutes; these are not proof that attacks were blocked. Optional Cloud transmission requires an explicit connection and sends event type, time, count and installation/client identifiers, without request contents, passwords, cookies or card details. The local queue is limited to 100 events and a 24-hour age limit, cleaned hourly when WordPress cron runs. Hosting logs, server keys, service-side retention and backups are administered separately. The operator must add the actual service provider, purpose and retention terms before enabling a real service. Uninstall keeps settings and rights unless explicit erasure is selected. WordPress privacy tools export/remove associated preferences; necessary access recovery tracking is reported as retained."
+msgstr "Par défaut, la protection locale n'envoie aucun événement de sécurité à NETSENSAI. Les réglages, le suivi des changements de nom de compte et les notifications fermées sont stockés dans WordPress. Lorsque l'adresse de connexion ou le nom d'utilisateur d'un administrateur change, ou lorsqu'il le demande, WordPress envoie ses informations de connexion, sans le mot de passe, à l'adresse e-mail de son compte. PRO conserve des compteurs agrégés cumulés jusqu'à suppression explicite des données, des compteurs quotidiens pendant jusqu'à 120 jours et des fenêtres de détection pseudonymisées pendant jusqu'à 10 minutes ; ils ne prouvent pas que des attaques ont été bloquées. La transmission facultative vers Cloud nécessite une connexion explicite et envoie le type d'événement, l'heure, le nombre et les identifiants d'installation et de client, sans contenu de requêtes, mots de passe, cookies ni données de carte. La file d'attente locale est limitée à 100 événements et à 24 heures, et nettoyée toutes les heures lorsque le cron de WordPress s'exécute. Les journaux d'hébergement, les clés serveur, la conservation côté service et les sauvegardes sont administrés séparément. L'exploitant doit ajouter le prestataire de service réel, la finalité et les durées de conservation avant d'activer un service réel. La désinstallation conserve les réglages et les droits, sauf si l'effacement explicite est sélectionné. Les outils de confidentialité de WordPress exportent ou suppriment les préférences associées ; le suivi nécessaire à la récupération d'accès est signalé comme conservé."
+
+msgid "Login address"
+msgstr "Adresse de connexion"
+
+msgid "Login address suffix"
+msgstr "Suffixe de l'adresse de connexion"
+
+msgid "Looking for updates…"
+msgstr "Recherche de mises à jour…"
+
+msgid "Makes it harder for unauthenticated visitors to discover account usernames and IDs through author archives and the REST API. It does not hide author names intentionally published on the website."
+msgstr "Rend plus difficile la découverte des noms d'utilisateur et identifiants de compte par les visiteurs non connectés, via les archives d'auteurs et l'API REST. Cela ne masque pas les noms d'auteurs publiés intentionnellement sur le site."
+
+msgid "Makes it harder to forge the address of your domain."
+msgstr "Rend plus difficile la falsification de l'adresse de votre domaine."
+
+msgid "Makes it harder to read user names from author pages."
+msgstr "Rend plus difficile la lecture des noms d'utilisateur sur les pages d'auteur."
+
+msgid "Makes life harder for simple bots that Cloudflare recognises."
+msgstr "Complique la tâche des bots simples que Cloudflare reconnaît."
+
+msgid "Manage"
+msgstr "Gérer"
+
+msgid "Manage 2FA of this user"
+msgstr "Gérer la 2FA de cet utilisateur"
+
+msgid "Manage my 2FA"
+msgstr "Gérer ma 2FA"
+
+msgid "Manage two-factor sign-in"
+msgstr "Gérer la connexion en deux étapes"
+
+msgid "Many registration attempts"
+msgstr "Nombreuses tentatives d'inscription"
+
+msgid "Mark all as read"
+msgstr "Tout marquer comme lu"
+
+msgid "Mark as read"
+msgstr "Marquer comme lu"
+
+msgid "Missing"
+msgstr "Absent"
+
+msgid "Monitoring"
+msgstr "Monitoring"
+
+msgid "Monthly reports"
+msgstr "Rapports mensuels"
+
+msgid "Monthly security reports"
+msgstr "Rapports mensuels de sécurité"
+
+msgid "Most attacks begin with guessing the password. Two-factor sign-in and the limit of failed attempts help the most."
+msgstr "La plupart des attaques commencent par des essais de mots de passe. La connexion en deux étapes et la limite de tentatives échouées sont les plus utiles."
+
+msgid "Move to notifications"
+msgstr "Déplacer vers les notifications"
+
+msgid "Moves authenticator keys and backup codes into Shield (encrypted). Nobody has to scan a new QR code. Two-Factor data is not deleted; running the import again skips users already in Shield."
+msgstr "Transfère les clés des applications d'authentification et les codes de secours dans Shield (chiffrés). Personne n'a besoin de scanner un nouveau code QR. Les données de Two-Factor ne sont pas supprimées ; relancer l'importation ignore les utilisateurs déjà présents dans Shield."
+
+msgid "My 2FA"
+msgstr "Ma 2FA"
+
+msgid "NETSENSAI SHIELD: cleanup did not complete. Data was retained for a retry; check database and file permissions."
+msgstr "NETSENSAI SHIELD : le nettoyage n’a pas été terminé. Les données ont été conservées pour une nouvelle tentative ; vérifiez la base de données et les droits d’accès aux fichiers."
+
+msgid "NETSENSAI information and contact"
+msgstr "Informations et contact NETSENSAI"
+
+msgid "Need attention"
+msgstr "À surveiller"
+
+msgid "Netsensai Shield Free and PRO are both marked active. Only one edition can run. Resolve this conflict before switching editions. No settings have been removed."
+msgstr "Netsensai Shield Free et PRO sont tous deux marqués comme actifs. Une seule édition peut fonctionner. Résolvez ce conflit avant de changer d'édition. Aucun réglage n'a été supprimé."
+
+msgid "Netsensai Shield Free and PRO cannot be active together. Deactivate the currently active edition before activating this edition."
+msgstr "Netsensai Shield Free et PRO ne peuvent pas être actifs ensemble. Désactivez l'édition actuellement active avant d'activer cette édition."
+
+msgid "Netsensai Shield Free was deactivated to resolve an edition conflict. PRO remains active. All settings were preserved."
+msgstr "Netsensai Shield Free a été désactivé pour résoudre un conflit d'édition. PRO reste actif. Tous les réglages ont été conservés."
+
+msgid "Netsensai Shield Free was not loaded to prevent an edition conflict. Resolve the conflict in the plugin administration screen."
+msgstr "Netsensai Shield Free n'a pas été chargé afin d'éviter un conflit d'édition. Résolvez le conflit dans l'écran d'administration des extensions."
+
+msgid "Netsensai Shield PRO was deactivated to resolve an edition conflict. Free remains active. All settings were preserved."
+msgstr "Netsensai Shield PRO a été désactivé pour résoudre un conflit d'édition. Free reste actif. Tous les réglages ont été conservés."
+
+msgid "Netsensai Shield could not start because its installation is incomplete. Reinstall this edition before activating it. No settings have been removed."
+msgstr "Netsensai Shield n'a pas pu démarrer, car son installation est incomplète. Réinstallez cette édition avant de l'activer. Aucun réglage n'a été supprimé."
+
+msgid "Netsensai Shield requires a MySQL or MariaDB database. This database does not support the named locks (GET_LOCK) Shield uses to protect its settings, so the plugin was not activated."
+msgstr "Netsensai Shield nécessite une base de données MySQL ou MariaDB. Cette base ne prend pas en charge les verrous nommés (GET_LOCK) que Shield utilise pour protéger ses réglages ; l'extension n'a donc pas été activée."
+
+msgid "Netsensai Shield sends this message after every change of the login address or username."
+msgstr "Netsensai Shield envoie ce message après chaque changement de l'adresse de connexion ou du nom d'utilisateur."
+
+msgid "Netsensai-Shield protects this site"
+msgstr "Netsensai-Shield protège ce site"
+
+msgid "New"
+msgstr "Nouveau"
+
+msgid "New administrator username"
+msgstr "Nouveau nom d'utilisateur administrateur"
+
+msgid "New application password"
+msgstr "Nouveau mot de passe d'application"
+
+msgid "New backup codes"
+msgstr "Nouveaux codes de secours"
+
+msgid "New backup codes created"
+msgstr "Nouveaux codes de secours créés"
+
+msgid "New backup codes were created. Previous codes no longer work."
+msgstr "De nouveaux codes de secours ont été créés. Les codes précédents ne fonctionnent plus."
+
+msgid "New username for the account %s"
+msgstr "Nouveau nom d’utilisateur pour le compte %s"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "No changes in this step."
+msgstr "Aucune modification à cette étape."
+
+msgid "No changes to save"
+msgstr "Aucune modification à enregistrer"
+
+msgid "No encryption key is available, so 2FA cannot be turned on. See Shield 2FA settings."
+msgstr "Aucune clé de chiffrement n'est disponible : la 2FA ne peut donc pas être activée. Consultez les réglages 2FA de Shield."
+
+msgid "No events yet."
+msgstr "Aucun événement pour le moment."
+
+msgid "No longer developed"
+msgstr "Plus développée"
+
+msgid "No notifications yet. Completed actions and security events will appear here."
+msgstr "Aucune notification pour le moment. Les actions terminées et les événements de sécurité apparaîtront ici."
+
+msgid "No trusted devices. You can trust a device on the code screen at sign-in."
+msgstr "Aucun appareil de confiance. Vous pouvez faire confiance à un appareil sur l'écran du code lors de la connexion."
+
+msgid "No unsaved changes."
+msgstr "Aucune modification non enregistrée."
+
+msgid "No usable key. Define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php or configure unique WordPress salts; until then nobody can turn on 2FA."
+msgstr "Aucune clé utilisable. Définissez NETSENSAI_SHIELD_2FA_KEYS dans wp-config.php ou configurez des sels WordPress uniques ; d'ici là, personne ne peut activer la 2FA."
+
+msgid "No users found."
+msgstr "Aucun utilisateur trouvé."
+
+msgid "Nobody can set up 2FA on this site yet: it has no usable encryption key. See the 2FA settings."
+msgstr "Personne ne peut encore configurer la 2FA sur ce site : il ne dispose pas de clé de chiffrement utilisable. Consultez les réglages 2FA."
+
+msgid "Not Found"
+msgstr "Introuvable"
+
+msgid "Not active"
+msgstr "Non active"
+
+msgid "Not active yet. Scope, prices and terms will be confirmed before launch."
+msgstr "Pas encore actif. Le périmètre, les prix et les conditions seront confirmés avant le lancement."
+
+msgid "Not available:"
+msgstr "Non disponible :"
+
+msgid "Not checked yet"
+msgstr "Pas encore vérifiée"
+
+msgid "Not detected"
+msgstr "Non détecté"
+
+msgid "Not found."
+msgstr "Introuvable."
+
+msgid "Not included"
+msgstr "Non inclus"
+
+msgid "Not known"
+msgstr "Non déterminé"
+
+msgid "Nothing is switched on yet. Protection settings open after activation."
+msgstr "Rien n'est encore activé. Les réglages de protection seront accessibles après l'activation."
+
+msgid "Nothing works"
+msgstr "Rien ne fonctionne"
+
+msgid "Notification history"
+msgstr "Historique des notifications"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Notifications, unread: %d"
+msgstr "Notifications non lues : %d"
+
+msgid "OK"
+msgstr "OK"
+
+msgid "Off"
+msgstr "Arrêt"
+
+msgid "Offers"
+msgstr "Offres"
+
+msgid "Old and abandoned plugins are a common way into a WordPress site. Here you see which ones need an update or a replacement."
+msgstr "Les extensions anciennes et abandonnées sont une porte d'entrée fréquente dans un site WordPress. Vous voyez ici lesquelles ont besoin d'une mise à jour ou d'un remplacement."
+
+msgid "Old plugins and themes are a common way into a WordPress site."
+msgstr "Les extensions et les thèmes anciens sont une porte d'entrée fréquente dans un site WordPress."
+
+msgid "On"
+msgstr "Marche"
+
+msgid "One of the fields on the Protection tab has a wrong value. Correct it there and save again."
+msgstr "Un des champs de l'onglet Protection contient une valeur incorrecte. Corrigez-la dans cet onglet, puis enregistrez à nouveau."
+
+msgid "Open"
+msgstr "Ouvrir"
+
+msgid "Open 2FA settings"
+msgstr "Ouvrir les réglages 2FA"
+
+msgid "Open Cloudflare"
+msgstr "Ouvrir Cloudflare"
+
+msgid "Open Site Health"
+msgstr "Ouvrir Santé du site"
+
+msgid "Open WordPress Site Health"
+msgstr "Ouvrir la Santé du site WordPress"
+
+msgid "Open help and access"
+msgstr "Ouvrir l'aide et l'accès"
+
+msgid "Open in Plugins"
+msgstr "Ouvrir dans Extensions"
+
+msgid "Open license settings"
+msgstr "Ouvrir les réglages de licence"
+
+msgid "Open plugin control"
+msgstr "Ouvrir le contrôle des extensions"
+
+msgid "Open protection settings"
+msgstr "Ouvrir les réglages de protection"
+
+msgid "Open the authenticator app and add an account by scanning this QR code."
+msgstr "Ouvrez l'application d'authentification et ajoutez un compte en scannant ce code QR."
+
+msgid "Open updates"
+msgstr "Ouvrir les mises à jour"
+
+msgid "Open your login address, choose password recovery and enter your username or e-mail address."
+msgstr "Ouvrez votre adresse de connexion, choisissez la récupération du mot de passe et saisissez votre nom d'utilisateur ou votre adresse e-mail."
+
+msgid "Operations on two-factor sign-in during the last 90 days. The log holds no keys, codes or passwords."
+msgstr "Opérations sur la connexion en deux étapes au cours des 90 derniers jours. Le journal ne contient aucune clé, aucun code ni aucun mot de passe."
+
+msgid "Optional PRO and planned Cloud"
+msgstr "PRO facultatif et Cloud prévu"
+
+msgid "Outdated version"
+msgstr "Version obsolète"
+
+msgid "POST required."
+msgstr "Méthode POST requise."
+
+msgid "PRO"
+msgstr "PRO"
+
+msgid "PRO adds"
+msgstr "PRO ajoute"
+
+msgid "PRO has priority in this configuration. Resolving the conflict will deactivate Free without removing its settings."
+msgstr "PRO a la priorité dans cette configuration. Résoudre le conflit désactivera Free sans supprimer ses réglages."
+
+msgid "PRO is not active."
+msgstr "PRO n'est pas actif."
+
+msgid "PRO update and support periods, site limits, service retention, review schedule, SLA and intervention scope require confirmation from the provider. Existing purchased rights are preserved."
+msgstr "Les périodes de mise à jour et de support de PRO, les limites de sites, la conservation des données du service, le calendrier de revue, le SLA et le périmètre d'intervention doivent être confirmés par le prestataire. Les droits achetés précédemment sont conservés."
+
+msgid "Paid IT interventions"
+msgstr "Interventions informatiques payantes"
+
+msgid "Password change forced by an administrator"
+msgstr "Changement de mot de passe imposé par un administrateur"
+
+msgid "Password guessing"
+msgstr "Essais de mots de passe"
+
+msgid "Password recovery"
+msgstr "Récupération du mot de passe"
+
+msgid "Periodic security review"
+msgstr "Revue de sécurité périodique"
+
+msgid "Permission denied."
+msgstr "Autorisation refusée."
+
+msgid "Phone changed"
+msgstr "Téléphone modifié"
+
+msgid "Plan and license"
+msgstr "Offre et licence"
+
+msgid "Plan comparison"
+msgstr "Comparaison des offres"
+
+msgid "Planned offer. Service availability and terms must be confirmed before purchase."
+msgstr "Offre prévue. La disponibilité du service et les conditions doivent être confirmées avant l'achat."
+
+msgid "Planned service, not active yet"
+msgstr "Service prévu, pas encore actif"
+
+msgid "Planned — not an active service"
+msgstr "Prévu — service non actif"
+
+msgid "Please refresh the page and try again."
+msgstr "Veuillez actualiser la page et réessayer."
+
+msgid "Plugin activation blocked"
+msgstr "Activation de l'extension bloquée"
+
+msgid "Plugin control"
+msgstr "Contrôle des extensions"
+
+msgid "Plugin unavailable"
+msgstr "Extension indisponible"
+
+msgid "Plugins"
+msgstr "Extensions"
+
+msgid "Plugins need attention"
+msgstr "Des extensions nécessitent votre attention"
+
+msgid "Plugins up to date"
+msgstr "Extensions à jour"
+
+msgid "Policy"
+msgstr "Politique"
+
+msgid "Prepare both keys and add Turnstile to your privacy policy."
+msgstr "Préparez les deux clés et mentionnez Turnstile dans votre politique de confidentialité."
+
+msgid "Prepares the domain for the HTTPS list built into browsers."
+msgstr "Prépare le domaine pour la liste HTTPS intégrée aux navigateurs."
+
+msgid "Preparing your key…"
+msgstr "Préparation de votre clé…"
+
+msgid "Presentation"
+msgstr "Présentation"
+
+msgid "Preserves the previous Free policy with includeSubDomains and preload. Turn it off only after reviewing the inherited HTTPS configuration; browsers can remember an earlier policy."
+msgstr "Conserve l'ancienne politique Free avec includeSubDomains et preload. Ne la désactivez qu'après avoir vérifié la configuration HTTPS héritée ; les navigateurs peuvent mémoriser une politique antérieure."
+
+msgid "Prevents authentication with WordPress Application Passwords. Integrations using them will need another supported method."
+msgstr "Empêche l'authentification avec les mots de passe d'application WordPress. Les intégrations qui les utilisent devront passer par une autre méthode prise en charge."
+
+msgid "Previous login address"
+msgstr "Ancienne adresse de connexion"
+
+msgid "Previous username"
+msgstr "Ancien nom d'utilisateur"
+
+msgid "Price"
+msgstr "Prix"
+
+msgid "Print"
+msgstr "Imprimer"
+
+msgid "Priority support"
+msgstr "Support prioritaire"
+
+msgid "Protect Usernames"
+msgstr "Protéger les noms d'utilisateur"
+
+msgid "Protect author usernames"
+msgstr "Protéger les noms d'utilisateur des auteurs"
+
+msgid "Protect registration from bots"
+msgstr "Protéger l’inscription contre les bots"
+
+msgid "Protect signing in"
+msgstr "Protégez la connexion"
+
+msgid "Protection"
+msgstr "Protection"
+
+msgid "Protection map"
+msgstr "Carte de protection"
+
+msgid "Protection setting changed"
+msgstr "Réglage de protection modifié"
+
+msgid "Protection settings"
+msgstr "Réglages de protection"
+
+msgid "Protection settings saved"
+msgstr "Réglages de protection enregistrés"
+
+msgid "Protection turned off"
+msgstr "Protection désactivée"
+
+msgid "QR code for the authenticator app"
+msgstr "Code QR pour l'application d'authentification"
+
+msgid "Questions?"
+msgstr "Des questions ?"
+
+msgid "REST API filter"
+msgstr "Filtre de l'API REST"
+
+msgid "Rate the plugin"
+msgstr "Évaluer l'extension"
+
+msgid "Read"
+msgstr "Lu"
+
+msgid "Reason"
+msgstr "Motif"
+
+msgid "Reason (optional, shown in the history)"
+msgstr "Motif (facultatif, visible dans l'historique)"
+
+msgid "Reason (required, shown in the history)"
+msgstr "Motif (obligatoire, visible dans l'historique)"
+
+msgid "Recognises sign-ins with a password known from leaks. It only detects; a rule you add does the blocking."
+msgstr "Reconnaît les connexions avec un mot de passe déjà divulgué dans une fuite. Cette fonction ne fait que détecter ; pour bloquer, il faut ajouter une règle."
+
+msgid "Recommended if the account may have been taken over: anyone who knows the password could set up 2FA first. The current password stops working and the user receives a reset link by email."
+msgstr "Recommandé si le compte a pu être piraté : toute personne connaissant le mot de passe pourrait configurer la 2FA en premier. Le mot de passe actuel cessera de fonctionner et l'utilisateur recevra un lien de réinitialisation par e-mail."
+
+msgid "Recommended plan"
+msgstr "Offre recommandée"
+
+msgid "Record attacking addresses"
+msgstr "Enregistrer les adresses des attaquants"
+
+msgid "Recording of attacking addresses, when turned on, keeps the full IP address (IPv6 as a /64 network), the kind of event, the number of events and the time of the first and last one for 30 days, to recognise and stop attacks on this site. User names and request contents are not kept, and the list is not sent anywhere. An administrator can delete it at any time."
+msgstr "L’enregistrement des adresses des attaquants, lorsqu’il est activé, conserve pendant 30 jours l’adresse IP complète (IPv6 sous forme de réseau /64), le type d’événement, le nombre d’événements et l’heure du premier et du dernier, afin de reconnaître et d’arrêter les attaques contre ce site. Les noms d’utilisateur et le contenu des requêtes ne sont pas conservés, et la liste n’est envoyée nulle part. Un administrateur peut la supprimer à tout moment."
+
+msgid "Recover password"
+msgstr "Récupérer le mot de passe"
+
+msgid "Refuses anonymous questions to the WordPress interface, such as collecting user names."
+msgstr "Refuse les requêtes anonymes à l'interface de WordPress, par exemple pour collecter les noms d'utilisateur."
+
+msgid "Refuses requests that match known attacks on websites."
+msgstr "Refuse les requêtes qui correspondent à des attaques connues contre les sites web."
+
+msgid "Registration"
+msgstr "Inscription"
+
+msgid "Registration and files"
+msgstr "Inscriptions et fichiers"
+
+msgid "Registration protection"
+msgstr "Protection des inscriptions"
+
+msgid "Registration protection now allows each address only one attempt for a while. Check the attempts in Diagnostics."
+msgstr "La protection des inscriptions n'autorise pour l'instant qu'une seule tentative par adresse. Vérifiez les tentatives dans Diagnostic."
+
+msgid "Registration protection, when turned on, keeps a short history of blocked registration attempts for 30 days: the time, a masked IP address and only the domain of the e-mail address. Attempt limits are stored for up to 24 hours as keyed hashes (HMAC), never as plain addresses. If the optional Cloudflare Turnstile check is turned on, the registration form loads a script from Cloudflare, and the visitor's check result and IP address are sent to Cloudflare for verification."
+msgstr "La protection des inscriptions, lorsqu'elle est activée, conserve pendant 30 jours un court historique des tentatives d'inscription bloquées : l'heure, une adresse IP masquée et uniquement le domaine de l'adresse e-mail. Les limites de tentatives sont conservées jusqu'à 24 heures sous forme de hachages à clé (HMAC), jamais sous forme d'adresses en clair. Si la vérification facultative Cloudflare Turnstile est activée, le formulaire d'inscription charge un script depuis Cloudflare, et le résultat de la vérification ainsi que l'adresse IP du visiteur sont envoyés à Cloudflare pour contrôle."
+
+msgid "Remove"
+msgstr "Supprimer"
+
+msgid "Remove all trusted devices"
+msgstr "Supprimer tous les appareils de confiance"
+
+msgid "Removes their 2FA and the requirement, and ends their sessions. Use it only when justified: the account is then protected by its password only."
+msgstr "Supprime leur 2FA et l'obligation correspondante, et met fin à leurs sessions. À utiliser uniquement lorsque c'est justifié : le compte n'est alors protégé que par son mot de passe."
+
+msgid "Removing all data on uninstall stays off."
+msgstr "La suppression de toutes les données à la désinstallation reste désactivée."
+
+msgid "Renamed admin account"
+msgstr "Compte admin renommé"
+
+msgid "Request limit"
+msgstr "Limite de requêtes"
+
+msgid "Require 2FA"
+msgstr "Exiger la 2FA"
+
+msgid "Require 2FA for roles"
+msgstr "Exiger la 2FA pour les rôles"
+
+msgid "Require and send invitation"
+msgstr "Exiger et envoyer l'invitation"
+
+msgid "Require setup at next sign-in"
+msgstr "Exiger la configuration à la prochaine connexion"
+
+msgid "Required on %1$s by %2$s"
+msgstr "Exigée le %1$s par %2$s"
+
+msgid "Requirement"
+msgstr "Exigence"
+
+msgid "Requires valid HTTPS for the domain and all subdomains. This only configures the header; it does not submit or confirm inclusion in a browser preload list."
+msgstr "Exige un HTTPS valide pour le domaine et tous les sous-domaines. Cela configure uniquement l'en-tête ; cela ne soumet ni ne confirme l'inscription dans une liste de préchargement des navigateurs."
+
+msgid "Requiring 2FA for whole roles, with a grace period, is available in Shield PRO. In every edition you can require 2FA for a single account on the Users tab."
+msgstr "L'exigence de 2FA pour des rôles entiers, avec une période de grâce, est disponible dans Shield PRO. Dans chaque édition, vous pouvez exiger la 2FA pour un compte unique dans l'onglet Utilisateurs."
+
+msgid "Reset 2FA"
+msgstr "Réinitialiser la 2FA"
+
+msgid "Reset and turn-off operations left this hour: %1$d of %2$d."
+msgstr "Opérations de réinitialisation et de désactivation restantes pour cette heure : %1$d sur %2$d."
+
+msgid "Resume the animation"
+msgstr "Reprendre l'animation"
+
+msgid "Retain legacy Free HSTS"
+msgstr "Conserver l'ancien HSTS Free"
+
+msgid "Role"
+msgstr "Rôle"
+
+msgid "Save 2FA policy"
+msgstr "Enregistrer la politique 2FA"
+
+msgid "Save and continue"
+msgstr "Enregistrer et continuer"
+
+msgid "Save settings"
+msgstr "Enregistrer les réglages"
+
+msgid "Save these settings as an authorized administrator."
+msgstr "Enregistrez ces réglages en tant qu'administrateur autorisé."
+
+msgid "Save to a file"
+msgstr "Enregistrer dans un fichier"
+
+msgid "Save your backup codes: they are shown only once."
+msgstr "Enregistrez vos codes de secours : ils ne sont affichés qu'une seule fois."
+
+msgid "Saving the policy needs your current password, and a current code if your account uses 2FA."
+msgstr "L'enregistrement de la politique nécessite votre mot de passe actuel et, si votre compte utilise la 2FA, un code actuel."
+
+msgid "Saving…"
+msgstr "Enregistrement…"
+
+msgid "Scope and price require confirmation"
+msgstr "Périmètre et prix à confirmer"
+
+msgid "Search users"
+msgstr "Rechercher des utilisateurs"
+
+msgid "Search your mailbox for \"Netsensai Shield\". The latest message has your current login address and username."
+msgstr "Cherchez « Netsensai Shield » dans votre messagerie. Le dernier message contient votre adresse de connexion et votre nom d'utilisateur actuels."
+
+msgid "Secrets are encrypted with a key derived from the WordPress salts. Changing the salts will make every authenticator setup unusable (users then sign in with backup codes and set up 2FA again). Add NETSENSAI_SHIELD_2FA_KEYS to wp-config.php (wp shield 2fa keygen), then run wp shield 2fa rekey."
+msgstr "Les secrets sont chiffrés avec une clé dérivée des sels WordPress. Modifier les sels rendra inutilisable chaque configuration d'application d'authentification (les utilisateurs se connecteront alors avec leurs codes de secours et configureront de nouveau la 2FA). Ajoutez NETSENSAI_SHIELD_2FA_KEYS à wp-config.php (wp shield 2fa keygen), puis exécutez wp shield 2fa rekey."
+
+msgid "Secrets cannot be encrypted on this site. See the 2FA settings."
+msgstr "Les secrets ne peuvent pas être chiffrés sur ce site. Consultez les réglages 2FA."
+
+msgid "Secrets cannot be encrypted on this site: define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php (wp shield 2fa keygen) or configure unique WordPress salts."
+msgstr "Les secrets ne peuvent pas être chiffrés sur ce site : définissez NETSENSAI_SHIELD_2FA_KEYS dans wp-config.php (wp shield 2fa keygen) ou configurez des sels WordPress uniques."
+
+msgid "Secrets use a key derived from the WordPress salts. Add a dedicated key in wp-config.php (see Shield 2FA settings)."
+msgstr "Les secrets utilisent une clé dérivée des sels WordPress. Ajoutez une clé dédiée dans wp-config.php (voir les réglages 2FA de Shield)."
+
+msgid "Security"
+msgstr "Sécurité"
+
+msgid "Security Options"
+msgstr "Options de sécurité"
+
+msgid "Security events from your sites go to one monitoring system."
+msgstr "Les événements de sécurité de vos sites sont envoyés vers un seul système de monitoring."
+
+msgid "Security headers"
+msgstr "En-têtes de sécurité"
+
+msgid "Security headers stop other sites from showing your pages in a frame (clickjacking), stop browsers from guessing file types and limit the data sent to other sites. On HTTPS pages, this also enables basic HSTS for the current domain only. They do not block cross-site scripting (XSS) on their own."
+msgstr "Les en-têtes de sécurité empêchent d’autres sites d’afficher vos pages dans un cadre (clickjacking), empêchent les navigateurs de deviner les types de fichiers et limitent les données envoyées à d’autres sites. Sur les pages HTTPS, ils activent aussi un HSTS de base, pour le domaine actuel uniquement. À eux seuls, ils ne bloquent pas les attaques XSS (cross-site scripting)."
+
+msgid "See current prices in the Netsensai store"
+msgstr "Voir les prix actuels dans la boutique Netsensai"
+
+msgid "See how it works"
+msgstr "Voir comment ça marche"
+
+msgid "Select recommended"
+msgstr "Cocher les recommandées"
+
+msgid "Selected alerts reviewed by a specialist"
+msgstr "Alertes sélectionnées examinées par un spécialiste"
+
+msgid "Send a code by email"
+msgstr "Envoyer un code par e-mail"
+
+msgid "Send the invitation again"
+msgstr "Renvoyer l'invitation"
+
+msgid "Send to my e-mail"
+msgstr "Envoyer à mon e-mail"
+
+msgid "Sending…"
+msgstr "Envoi…"
+
+msgid "Separate quote"
+msgstr "Devis séparé"
+
+msgid "Server and browser"
+msgstr "Serveur et navigateur"
+
+msgid "Service connection consent"
+msgstr "Consentement à la connexion au service"
+
+msgid "Set rules for the server and the browser"
+msgstr "Définissez les règles du serveur et du navigateur"
+
+msgid "Set up 2FA"
+msgstr "Configurer la 2FA"
+
+msgid "Settings"
+msgstr "Réglages"
+
+msgid "Settings and personal data"
+msgstr "Réglages et données personnelles"
+
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+msgid "Setup could not be saved. Try again."
+msgstr "La configuration n'a pas pu être enregistrée. Réessayez."
+
+msgid "Setup could not be started. Try again."
+msgstr "La configuration n'a pas pu être démarrée. Réessayez."
+
+msgid "Setup is now required for this account. The user must set up 2FA at the next sign-in."
+msgstr "La configuration est désormais requise pour ce compte. L'utilisateur doit configurer la 2FA lors de la prochaine connexion."
+
+msgid "Setup is required for this account, but the invitation email could not be sent. Copy the link and send it yourself."
+msgstr "La configuration est requise pour ce compte, mais l'e-mail d'invitation n'a pas pu être envoyé. Copiez le lien et envoyez-le vous-même."
+
+msgid "Setup required"
+msgstr "Configuration requise"
+
+msgid "Shield 2FA"
+msgstr "2FA Shield"
+
+msgid "Shield 2FA keeps working, but its security log could not be upgraded, so administrator operations are logged without the acting user. The upgrade is retried every hour; check the database permissions."
+msgstr "La 2FA Shield continue de fonctionner, mais son journal de sécurité n'a pas pu être mis à niveau : les opérations des administrateurs sont donc consignées sans l'utilisateur qui les effectue. La mise à niveau est retentée chaque heure ; vérifiez les autorisations de la base de données."
+
+msgid "Shield 2FA sections"
+msgstr "Sections 2FA Shield"
+
+msgid "Shield 2FA settings"
+msgstr "Réglages 2FA Shield"
+
+msgid "Shield 2FA tables unavailable"
+msgstr "Tables 2FA Shield indisponibles"
+
+msgid "Shield PRO is not active. Accounts with 2FA keep signing in with it. Role requirements and policy changes return after you activate the licence."
+msgstr "Shield PRO n'est pas actif. Les comptes avec 2FA continuent de se connecter avec celle-ci. Les exigences par rôle et les modifications de politique reviendront après l'activation de la licence."
+
+msgid "Shield PRO is now licensed on this site."
+msgstr "Shield PRO est désormais sous licence sur ce site."
+
+msgid "Shield also sends it by itself after every change of your login address or username. It never contains the password."
+msgstr "Shield l'envoie aussi de lui-même après chaque changement de votre adresse de connexion ou de votre nom d'utilisateur. Il ne contient jamais le mot de passe."
+
+msgid "Shield is made by NETSENSAI. On our website you will find information about the plugin and our contact details."
+msgstr "Shield est développé par NETSENSAI. Vous trouverez sur notre site des informations sur l'extension et nos coordonnées."
+
+msgid "Shield runs on this site only. A sign-in on another site of the network skips the 2FA code here, because the session is shared. Activate Shield for the whole network."
+msgstr "Shield ne fonctionne que sur ce site. Une connexion sur un autre site du réseau ignore ici le code 2FA, car la session est partagée. Activez Shield pour l'ensemble du réseau."
+
+msgid "Shield sections"
+msgstr "Sections Shield"
+
+msgid "Show less"
+msgstr "Afficher moins"
+
+msgid "Show more"
+msgstr "Afficher plus"
+
+msgid "Show plugins"
+msgstr "Afficher les extensions"
+
+msgid "Shows where the attempts come from. It does not block anything."
+msgstr "Montre d'où viennent les tentatives. Ne bloque rien."
+
+msgid "Sign in with your username and password. You will be taken straight to the setup page, where your own QR code is shown. Scan it with an authenticator app, for example Microsoft Authenticator, Google Authenticator or 2FAS."
+msgstr "Connectez-vous avec votre nom d'utilisateur et votre mot de passe. Vous serez directement redirigé vers la page de configuration, où s'affiche votre propre code QR. Scannez-le avec une application d'authentification, par exemple Microsoft Authenticator, Google Authenticator ou 2FAS."
+
+msgid "Sign-in details sent"
+msgstr "Informations de connexion envoyées"
+
+msgid "Sign-in details were not sent"
+msgstr "Informations de connexion non envoyées"
+
+msgid "Sign-in without Shield"
+msgstr "Connexion sans Shield"
+
+msgid "Signing in"
+msgstr "Connexion"
+
+msgid "Skip to the map"
+msgstr "Passer et voir la carte"
+
+msgid "Someone who takes over an account cannot change plugin and theme code in the dashboard."
+msgstr "Une personne qui s'empare d'un compte ne peut pas modifier le code des extensions et des thèmes dans le tableau de bord."
+
+msgid "Someone who took over an account adds their own code in the dashboard."
+msgstr "Quelqu'un qui s'est emparé d'un compte ajoute son propre code dans le tableau de bord."
+
+msgid "Start with the license"
+msgstr "Commencez par la licence"
+
+msgid "Status"
+msgstr "Statut"
+
+msgid "Status is read without opening any key. Shield never shows another person’s key or QR code: each user sets up their own."
+msgstr "Le statut est lu sans ouvrir aucune clé. Shield n'affiche jamais la clé ou le code QR d'une autre personne : chaque utilisateur configure le sien."
+
+msgid "Stop fake accounts"
+msgstr "Arrêtez les faux comptes"
+
+msgid "Stop the animation"
+msgstr "Arrêter l'animation"
+
+msgid "Stops bots that create fake accounts in bulk."
+msgstr "Arrête les bots qui créent de faux comptes en masse."
+
+msgid "Stops floods of traffic before they reach your server. It works when the traffic goes through Cloudflare."
+msgstr "Arrête les afflux massifs de trafic avant qu'ils n'atteignent votre serveur. Fonctionne quand le trafic passe par Cloudflare."
+
+msgid "Stops password guessing: after a series of mistakes the address is blocked for 15 minutes."
+msgstr "Arrête les essais de mots de passe : après une série d'erreurs, l'adresse est bloquée pendant 15 minutes."
+
+msgid "Subscriber"
+msgstr "Abonné"
+
+msgid "Success"
+msgstr "Succès"
+
+msgid "Supported PHP"
+msgstr "PHP pris en charge"
+
+msgid "Switch to the new phone"
+msgstr "Passer au nouveau téléphone"
+
+msgid "Tells the browser what to refuse, for example showing your site inside a foreign page."
+msgstr "Indique au navigateur ce qu'il doit refuser, par exemple afficher votre site dans la page d'un autre site."
+
+msgid "The DNS service gave no clear answer. Try again later."
+msgstr "Le service DNS n’a pas donné de réponse claire. Réessayez plus tard."
+
+msgid "The Diagnostics tab shows the addresses and the number of attempts. The option records; it does not block."
+msgstr "L'onglet Diagnostic affiche les adresses et le nombre de tentatives. L'option enregistre ; elle ne bloque pas."
+
+msgid "The QR code is created in your browser. The key is not sent to any external service."
+msgstr "Le code QR est créé dans votre navigateur. La clé n'est envoyée à aucun service externe."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. An administrator can import its settings into Shield and then deactivate it."
+msgstr "L'extension Two-Factor est active et gère toujours la connexion. Un administrateur peut importer ses réglages dans Shield, puis la désactiver."
+
+msgid "The Two-Factor plugin is active and still handles sign-in. Import its data in Shield 2FA settings, then deactivate it."
+msgstr "L'extension Two-Factor est active et gère toujours la connexion. Importez ses données dans les réglages 2FA de Shield, puis désactivez-la."
+
+msgid "The Two-Factor plugin is active, so Shield asks nobody for a code. %d account with 2FA in Shield now signs in with its password alone, unless it is also set up in Two-Factor. Deactivate one of the two plugins."
+msgid_plural "The Two-Factor plugin is active, so Shield asks nobody for a code. %d accounts with 2FA in Shield now sign in with their password alone, unless they are also set up in Two-Factor. Deactivate one of the two plugins."
+msgstr[0] "L'extension Two-Factor est active, donc Shield ne demande de code à personne. %d compte avec 2FA dans Shield se connecte désormais avec son seul mot de passe, sauf s'il est aussi configuré dans Two-Factor. Désactivez l'une des deux extensions."
+msgstr[1] "L'extension Two-Factor est active, donc Shield ne demande de code à personne. %d comptes avec 2FA dans Shield se connectent désormais avec leur seul mot de passe, sauf s'ils sont aussi configurés dans Two-Factor. Désactivez l'une des deux extensions."
+
+msgid "The account password alone never works through XML-RPC or REST for users with 2FA."
+msgstr "Le seul mot de passe du compte ne fonctionne jamais via XML-RPC ou REST pour les utilisateurs avec 2FA."
+
+msgid "The administrator account could not be verified. No account was changed."
+msgstr "Le compte administrateur n'a pas pu être vérifié. Aucun compte n'a été modifié."
+
+msgid "The anonymous question is refused. Signed-in users work as before."
+msgstr "La requête anonyme est refusée. Rien ne change pour les utilisateurs connectés."
+
+msgid "The browser changes http to HTTPS and refuses the outdated objects and the swapped address."
+msgstr "Le navigateur remplace http par HTTPS et refuse les objets obsolètes et l'adresse falsifiée."
+
+msgid "The browser connects only over HTTPS, also to subdomains."
+msgstr "Le navigateur se connecte uniquement en HTTPS, y compris aux sous-domaines."
+
+msgid "The browser does not show your site inside a foreign page."
+msgstr "Le navigateur n'affiche pas votre site dans la page d'un autre site."
+
+msgid "The check is finished."
+msgstr "La vérification est terminée."
+
+msgid "The check sends only the name of your domain to the public Cloudflare DNS service."
+msgstr "La vérification envoie uniquement le nom de votre domaine au service DNS public de Cloudflare."
+
+msgid "The code could not be prepared. Try again."
+msgstr "Le code n'a pas pu être préparé. Réessayez."
+
+msgid "The code does not match. Check the time on your phone and enter the current code."
+msgstr "Le code ne correspond pas. Vérifiez l'heure de votre téléphone et saisissez le code actuel."
+
+msgid "The current password is not correct."
+msgstr "Le mot de passe actuel est incorrect."
+
+msgid "The custom login URL requires pretty permalinks. Until they are configured, the standard WordPress login remains available."
+msgstr "L'URL de connexion personnalisée nécessite des permaliens personnalisés. Tant qu'ils ne sont pas configurés, la connexion WordPress standard reste disponible."
+
+msgid "The daily check is off."
+msgstr "La vérification quotidienne est désactivée."
+
+msgid "The daily check is on."
+msgstr "La vérification quotidienne est activée."
+
+msgid "The database of this site does not allow a safe change of the username. No account was changed."
+msgstr "La base de données de ce site ne permet pas de changer le nom d’utilisateur en toute sécurité. Aucun compte n’a été modifié."
+
+msgid "The default \"admin\" username is a prime target for attackers. Changing this makes it significantly harder for attackers to exploit common login details. Leaving the default admin username active increases vulnerability to brute force attacks."
+msgstr "Le nom d'utilisateur « admin » par défaut est une cible privilégiée des attaquants. La modifier rend beaucoup plus difficile l'exploitation des identifiants courants. Conserver le nom d'utilisateur admin par défaut augmente la vulnérabilité aux attaques brute force."
+
+msgid "The device was removed. It will need a code at the next sign-in."
+msgstr "L'appareil a été supprimé. Il demandera un code lors de la prochaine connexion."
+
+msgid "The e-mail address of your account was changed, so sign-in codes are no longer sent by e-mail. Use your authenticator app or a backup code.\n\nIf you did not make this change, contact the site administrator now."
+msgstr "L'adresse e-mail de votre compte a été modifiée, donc les codes de connexion ne sont plus envoyés par e-mail. Utilisez votre application d'authentification ou un code de secours.\n\nSi vous n'êtes pas à l'origine de cette modification, contactez dès maintenant l'administrateur du site."
+
+msgid "The e-mail address was not changed."
+msgstr "L'adresse e-mail n'a pas été modifiée."
+
+msgid "The editor in the dashboard is off, so code cannot be changed there."
+msgstr "L'éditeur du tableau de bord est désactivé : impossible d'y modifier le code."
+
+msgid "The email could not be sent. Use your authenticator app or a backup code."
+msgstr "L'e-mail n'a pas pu être envoyé. Utilisez votre application d'authentification ou un code de secours."
+
+msgid "The existing protection keeps working. Changes will be possible after activation."
+msgstr "La protection existante continue de fonctionner. Les modifications seront possibles après l'activation."
+
+msgid "The interface is closed, so the attempts end with a refusal."
+msgstr "L'interface est fermée : les tentatives sont donc refusées."
+
+msgid "The license opens the PRO settings and updates. You will find the key in the message sent after the purchase."
+msgstr "La licence donne accès aux réglages PRO et aux mises à jour. Vous trouverez la clé dans le message envoyé après l'achat."
+
+msgid "The mail server refused the message. Check that the sender address in the e-mail settings of the site belongs to your mailbox."
+msgstr "Le serveur de messagerie a refusé le message. Vérifiez que l’adresse d’expédition dans les réglages e-mail du site appartient à votre boîte mail."
+
+msgid "The mail server refused the sign-in. Check the username and password in the e-mail settings of the site."
+msgstr "Le serveur de messagerie a refusé la connexion. Vérifiez l’identifiant et le mot de passe dans les réglages e-mail du site."
+
+msgid "The map shows settings, not the result of a test. The moving points are examples, not your traffic."
+msgstr "La carte montre les réglages, pas le résultat d'un test. Les points mobiles sont des exemples, pas votre trafic réel."
+
+msgid "The message goes to %s, the address of your account."
+msgstr "Le message sera envoyé à %s, l'adresse de votre compte."
+
+msgid "The message is on its way to %s. If it does not arrive within a few minutes, check the spam folder."
+msgstr "Le message est en route vers %s. S'il n'arrive pas dans quelques minutes, vérifiez le dossier des indésirables."
+
+msgid "The name admin exists, so only the password is left to guess."
+msgstr "Le nom admin existe : il ne reste plus qu'à deviner le mot de passe."
+
+msgid "The new phone is active and the old one no longer works. Trusted devices and your other sessions were ended. Save your new backup codes now — they are shown only once."
+msgstr "Le nouveau téléphone est actif et l'ancien ne fonctionne plus. Les appareils de confiance et vos autres sessions ont été fermés. Enregistrez dès maintenant vos nouveaux codes de secours : ils ne sont affichés qu'une seule fois."
+
+msgid "The new rules for user roles now apply."
+msgstr "Les nouvelles règles pour les rôles d'utilisateurs s'appliquent désormais."
+
+msgid "The old address answers 404 and you use your own. The option hides the page; it does not limit password guessing."
+msgstr "L'ancienne adresse renvoie une page 404 et vous utilisez la vôtre. L'option cache la page ; elle ne limite pas les essais de mots de passe."
+
+msgid "The operation could not be confirmed. Refresh the page and try again."
+msgstr "L'opération n'a pas pu être confirmée. Actualisez la page et réessayez."
+
+msgid "The password of this account was changed to a random one and the user received a reset link by email."
+msgstr "Le mot de passe de ce compte a été remplacé par un mot de passe aléatoire et l'utilisateur a reçu un lien de réinitialisation par e-mail."
+
+msgid "The password of this account was changed to a random one, but the reset link could not be sent. Use “Send password reset” on the Users screen."
+msgstr "Le mot de passe de ce compte a été remplacé par un mot de passe aléatoire, mais le lien de réinitialisation n'a pas pu être envoyé. Utilisez « Envoyer la réinitialisation du mot de passe » sur l'écran Utilisateurs."
+
+msgid "The phone change was cancelled. Your current app keeps working."
+msgstr "Le changement de téléphone a été annulé. Votre application actuelle continue de fonctionner."
+
+msgid "The preference could not be saved. Please retry."
+msgstr "La préférence n'a pas pu être enregistrée. Veuillez réessayer."
+
+msgid "The previous app and backup codes no longer work."
+msgstr "L'application précédente et les codes de secours ne fonctionnent plus."
+
+msgid "The previous backup codes no longer work."
+msgstr "Les codes de secours précédents ne fonctionnent plus."
+
+msgid "The request failed. Refresh the page and try again."
+msgstr "La demande a échoué. Actualisez la page et réessayez."
+
+msgid "The second sign-in step could not be started. Try again."
+msgstr "La deuxième étape de connexion n'a pas pu être démarrée. Réessayez."
+
+msgid "The server refuses to show the list. A file whose exact address is known can still be opened."
+msgstr "Le serveur refuse d'afficher la liste. Un fichier dont on connaît l'adresse exacte peut toujours être ouvert."
+
+msgid "The sign-in form expired. Sign in again."
+msgstr "Le formulaire de connexion a expiré. Reconnectez-vous."
+
+msgid "The site cannot connect to the mail server. Check its address, port and encryption in the e-mail settings of the site."
+msgstr "Le site ne peut pas se connecter au serveur de messagerie. Vérifiez son adresse, son port et le chiffrement dans les réglages e-mail du site."
+
+msgid "The username could not be changed. Please retry."
+msgstr "Le nom d'utilisateur n'a pas pu être modifié. Veuillez réessayer."
+
+msgid "The very first visit may still start with http."
+msgstr "La toute première visite peut encore commencer en http."
+
+msgid "The way around is closed too."
+msgstr "Ce détour est fermé lui aussi."
+
+msgid "Their sessions and trusted devices will be ended and their app key removed. They must set up 2FA again at the next sign-in."
+msgstr "Leurs sessions et appareils de confiance seront fermés et leur clé d'application supprimée. Ils devront configurer de nouveau la 2FA lors de la prochaine connexion."
+
+msgid "There has been no full check yet."
+msgstr "Aucune vérification complète n'a encore été effectuée."
+
+msgid "There is no account named admin. The attacker has to guess the name as well."
+msgstr "Aucun compte ne s'appelle admin. L'attaquant doit aussi deviner le nom."
+
+msgid "These options do not change the look of the site, but some need a check after saving."
+msgstr "Ces options ne changent pas l'apparence du site, mais certaines demandent une vérification après l'enregistrement."
+
+msgid "This account already has 2FA."
+msgstr "Ce compte dispose déjà de la 2FA."
+
+msgid "This account has no 2FA and no requirement to turn off."
+msgstr "Ce compte n'a ni 2FA ni exigence à désactiver."
+
+msgid "This account has no active 2FA to reset."
+msgstr "Ce compte n'a pas de 2FA active à réinitialiser."
+
+msgid "This account uses two-factor sign-in. Sign in through the login page or use an Application Password for integrations."
+msgstr "Ce compte utilise la connexion en deux étapes. Connectez-vous via la page de connexion ou utilisez un mot de passe d'application pour les intégrations."
+
+msgid "This device is no longer on the list."
+msgstr "Cet appareil ne figure plus dans la liste."
+
+msgid "This message contains no key, code or QR code. Nobody, including administrators, can see your key."
+msgstr "Ce message ne contient ni clé, ni code, ni code QR. Personne, y compris les administrateurs, ne peut voir votre clé."
+
+msgid "This message was generated by Netsensai Shield at the request of a website administrator."
+msgstr "Ce message a été généré par Netsensai Shield à la demande d'un administrateur du site."
+
+msgid "This page does not run an external security scan. Header effectiveness, Apache rules and preload membership are not verified here."
+msgstr "Cette page n'exécute aucune analyse de sécurité externe. L'efficacité des en-têtes, les règles Apache et l'inscription à la liste de préchargement ne sont pas vérifiées ici."
+
+msgid "This page is protected by NETSENSAI Shield."
+msgstr "Cette page est protégée par NETSENSAI Shield."
+
+msgid "This sign-in step has expired. Sign in again."
+msgstr "Cette étape de connexion a expiré. Reconnectez-vous."
+
+msgid "This sign-in was already completed or expired. Sign in again."
+msgstr "Cette connexion a déjà été terminée ou a expiré. Reconnectez-vous."
+
+msgid "This site has no e-mail setup that works. In Plugins > Add New search for SMTP, install such a plugin and enter the details of your mailbox."
+msgstr "Ce site n’a pas de configuration e-mail qui fonctionne. Dans Extensions > Ajouter une extension, cherchez « SMTP », installez une telle extension et saisissez les données de votre boîte mail."
+
+msgid "This site no longer uses the license."
+msgstr "Ce site n'utilise plus la licence."
+
+msgid "This step opens after the license is activated. Protection that already works stays on."
+msgstr "Cette étape s'ouvrira après l'activation de la licence. Les protections déjà en place restent actives."
+
+msgid "This username is already in use. No account was changed."
+msgstr "Ce nom d'utilisateur est déjà utilisé. Aucun compte n'a été modifié."
+
+msgid "This user’s role requires 2FA, so the setup will be requested again after the grace period."
+msgstr "Le rôle de cet utilisateur exige la 2FA ; la configuration sera donc de nouveau demandée après la période de grâce."
+
+msgid "Threat notifications"
+msgstr "Notifications de menaces"
+
+msgid "To replace: %d"
+msgstr "À remplacer : %d"
+
+msgid "Too many attempts for this sign-in. Sign in again."
+msgstr "Trop de tentatives pour cette connexion. Reconnectez-vous."
+
+msgid "Too many changes of this kind in the last hour. Try again later."
+msgstr "Trop de modifications de ce type au cours de la dernière heure. Réessayez plus tard."
+
+msgid "Too many codes are being checked at the same time. Wait a moment and try again."
+msgstr "Trop de codes sont vérifiés en même temps. Patientez un moment et réessayez."
+
+msgid "Too many codes were sent. Wait a few minutes or use another method."
+msgstr "Trop de codes ont été envoyés. Attendez quelques minutes ou utilisez une autre méthode."
+
+msgid "Too many failed codes (%1$d). Sign-in is locked. Try again in %2$s."
+msgstr "Trop de codes erronés (%1$d). La connexion est verrouillée. Réessayez dans %2$s."
+
+msgid "Too many failed sign-in attempts. Wait 15 minutes and try again."
+msgstr "Trop de tentatives de connexion échouées. Attendez 15 minutes et réessayez."
+
+msgid "Too many incorrect attempts. Wait a few minutes and try again."
+msgstr "Trop de tentatives incorrectes. Attendez quelques minutes et réessayez."
+
+msgid "Traffic through Cloudflare"
+msgstr "Trafic via Cloudflare"
+
+msgid "Trust this device for %d day"
+msgid_plural "Trust this device for %d days"
+msgstr[0] "Faire confiance à cet appareil pendant %d jour"
+msgstr[1] "Faire confiance à cet appareil pendant %d jours"
+
+msgid "Trust this device for 30 days"
+msgstr "Faire confiance à cet appareil pendant 30 jours"
+
+msgid "Trusted devices"
+msgstr "Appareils de confiance"
+
+msgid "Trusted devices (days, 0 = off)"
+msgstr "Appareils de confiance (jours, 0 = désactivé)"
+
+msgid "Trusted devices need HTTPS, so they are off on this site for now."
+msgstr "Les appareils de confiance nécessitent HTTPS ; ils sont donc désactivés sur ce site pour le moment."
+
+msgid "Trusted devices of this account were removed. A code is needed at its next sign-in."
+msgstr "Les appareils de confiance de ce compte ont été supprimés. Un code sera nécessaire lors de sa prochaine connexion."
+
+msgid "Trusted devices removed"
+msgstr "Appareils de confiance supprimés"
+
+msgid "Trusted devices removed by an administrator"
+msgstr "Appareils de confiance supprimés par un administrateur"
+
+msgid "Trusted devices were forgotten."
+msgstr "Les appareils de confiance ont été oubliés."
+
+msgid "Trusted since"
+msgstr "De confiance depuis"
+
+msgid "Tunnel or Authenticated Origin Pulls. Nobody gets around Cloudflare by connecting straight to the server."
+msgstr "Tunnel ou Authenticated Origin Pulls. Personne ne peut contourner Cloudflare en se connectant directement au serveur."
+
+msgid "Turn it on in Cloudflare under DNS, then add the DS record at the company where you bought the domain."
+msgstr "Activez-le dans Cloudflare, section DNS, puis ajoutez l’enregistrement DS chez le prestataire où vous avez acheté le domaine."
+
+msgid "Turn off 2FA"
+msgstr "Désactiver la 2FA"
+
+msgid "Turn off email codes"
+msgstr "Désactiver les codes par e-mail"
+
+msgid "Turn off two-factor sign-in"
+msgstr "Désactiver la connexion en deux étapes"
+
+msgid "Turn on email codes"
+msgstr "Activer les codes par e-mail"
+
+msgid "Turn on two-factor sign-in"
+msgstr "Activer la connexion en deux étapes"
+
+msgid "Turned off"
+msgstr "Désactivées"
+
+msgid "Turned off by the user"
+msgstr "Désactivée par l'utilisateur"
+
+msgid "Turned off: %s."
+msgstr "Désactivée : %s."
+
+msgid "Turned on"
+msgstr "Activée"
+
+msgid "Turned on: %s."
+msgstr "Activée : %s."
+
+msgid "Turning this off needs your password. Do it on the Protection tab."
+msgstr "Pour désactiver cette option, votre mot de passe est nécessaire. Faites-le dans l'onglet Protection."
+
+msgid "Turnstile checks who sends the form. Bots drop out, a person goes through."
+msgstr "Turnstile vérifie qui envoie le formulaire. Les bots sont écartés, les personnes passent."
+
+msgid "Turnstile is a free Cloudflare tool that checks whether a form is sent by a person or a bot."
+msgstr "Turnstile est un outil gratuit de Cloudflare qui vérifie si un formulaire est envoyé par une personne ou par un bot."
+
+msgid "Turnstile secret key"
+msgstr "Clé secrète Turnstile"
+
+msgid "Turnstile site key"
+msgstr "Clé de site Turnstile"
+
+msgid "Two-factor setup is required for this account, but it cannot start: this site has no usable encryption key. An administrator must define NETSENSAI_SHIELD_2FA_KEYS in wp-config.php."
+msgstr "La configuration de la connexion en deux étapes est requise pour ce compte, mais elle ne peut pas démarrer : ce site ne dispose d'aucune clé de chiffrement utilisable. Un administrateur doit définir NETSENSAI_SHIELD_2FA_KEYS dans wp-config.php."
+
+msgid "Two-factor setup is required for this account."
+msgstr "La configuration de la connexion en deux étapes est requise pour ce compte."
+
+msgid "Two-factor setup is required for this account. Sign in through the login page to set it up."
+msgstr "La configuration de la connexion en deux étapes est requise pour ce compte. Connectez-vous via la page de connexion pour la configurer."
+
+msgid "Two-factor sign-in"
+msgstr "Connexion en deux étapes"
+
+msgid "Two-factor sign-in (2FA)"
+msgstr "Connexion en deux étapes (2FA)"
+
+msgid "Two-factor sign-in (2FA): user table, invitations, trusted devices"
+msgstr "Connexion en deux étapes (2FA) : tableau des utilisateurs, invitations, appareils de confiance"
+
+msgid "Two-factor sign-in (Shield)"
+msgstr "Connexion en deux étapes (Shield)"
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Google Authenticator, Microsoft Authenticator, Authy, 1Password and other TOTP apps."
+msgstr "La connexion en deux étapes demande un code depuis votre téléphone après votre mot de passe. Elle fonctionne avec Google Authenticator, Microsoft Authenticator, Authy, 1Password et d'autres applications TOTP."
+
+msgid "Two-factor sign-in asks for a code from your phone after your password. It works with Microsoft Authenticator, Google Authenticator, 2FAS and other TOTP apps."
+msgstr "La connexion en deux étapes demande un code depuis votre téléphone après votre mot de passe. Elle fonctionne avec Microsoft Authenticator, Google Authenticator, 2FAS et d'autres applications TOTP."
+
+msgid "Two-factor sign-in is already on for this account."
+msgstr "La connexion en deux étapes est déjà activée pour ce compte."
+
+msgid "Two-factor sign-in is off for your account."
+msgstr "La connexion en deux étapes est désactivée pour votre compte."
+
+msgid "Two-factor sign-in is on."
+msgstr "La connexion en deux étapes est activée."
+
+msgid "Two-factor sign-in is on. Save your backup codes now — they are shown only once."
+msgstr "La connexion en deux étapes est activée. Enregistrez dès maintenant vos codes de secours : ils ne sont affichés qu'une seule fois."
+
+msgid "Two-factor sign-in is required for your account. Use “Change phone”, or ask an administrator to reset it."
+msgstr "La connexion en deux étapes est obligatoire pour votre compte. Utilisez « Changer de téléphone » ou demandez à un administrateur de la réinitialiser."
+
+msgid "Two-factor sign-in settings were retained so the account stays protected. The user or an administrator can turn them off."
+msgstr "Les réglages de la connexion en deux étapes ont été conservés pour que le compte reste protégé. L'utilisateur ou un administrateur peut les désactiver."
+
+msgid "Two-factor sign-in turned off"
+msgstr "Connexion en deux étapes désactivée"
+
+msgid "Two-factor sign-in turned on"
+msgstr "Connexion en deux étapes activée"
+
+msgid "Two-factor sign-in was reset"
+msgstr "La connexion en deux étapes a été réinitialisée"
+
+msgid "Two-step sign-in"
+msgstr "Connexion en deux étapes"
+
+msgid "Unknown device"
+msgstr "Appareil inconnu"
+
+msgid "Unknown language choice."
+msgstr "Choix de langue inconnu."
+
+msgid "Unknown update source"
+msgstr "Source inconnue"
+
+msgid "Unread: %d"
+msgstr "Non lues : %d"
+
+msgid "Up to date."
+msgstr "À jour."
+
+msgid "Up to date. Its last version is from %s."
+msgstr "À jour. Sa dernière version date du %s."
+
+msgid "Update available"
+msgstr "Mise à jour disponible"
+
+msgid "Update waiting"
+msgstr "Mise à jour en attente"
+
+msgid "Updates"
+msgstr "Mises à jour"
+
+msgid "Updates close known holes."
+msgstr "Les mises à jour corrigent les failles connues."
+
+msgid "Updates from its author"
+msgstr "Mises à jour par l'auteur"
+
+msgid "Updates waiting: %d"
+msgstr "Mises à jour : %d"
+
+msgid "Usage rights"
+msgstr "Droits d'utilisation"
+
+msgid "Use a backup code"
+msgstr "Utiliser un code de secours"
+
+msgid "Use a code sent by email"
+msgstr "Utiliser un code envoyé par e-mail"
+
+msgid "Use the authenticator app"
+msgstr "Utiliser l'application d'authentification"
+
+msgid "Use the details below the next time you sign in. The previous ones no longer work."
+msgstr "Utilisez les informations ci-dessous lors de votre prochaine connexion. Les précédentes ne fonctionnent plus."
+
+msgid "Useful when customers can create accounts on the site or in the store. Otherwise skip this step."
+msgstr "Utile si vos clients peuvent créer un compte sur le site ou dans la boutique. Sinon, passez cette étape."
+
+msgid "User"
+msgstr "Utilisateur"
+
+msgid "Username"
+msgstr "Nom d'utilisateur"
+
+msgid "Users"
+msgstr "Utilisateurs"
+
+msgid "Verify"
+msgstr "Vérifier"
+
+msgid "Version %s is available."
+msgstr "La version %s est disponible."
+
+msgid "View plans"
+msgstr "Voir les offres"
+
+msgid "Visible"
+msgstr "Visibles"
+
+msgid "Visitors cannot browse the folders on your server."
+msgstr "Les visiteurs ne peuvent pas parcourir les dossiers de votre serveur."
+
+msgid "Visitors connect to Cloudflare, and only Cloudflare connects to your server."
+msgstr "Les visiteurs se connectent à Cloudflare, et seul Cloudflare se connecte à votre serveur."
+
+msgid "Visitors do not see technical messages of the server."
+msgstr "Les visiteurs ne voient pas les messages techniques du serveur."
+
+msgid "WAF firewall"
+msgstr "Pare-feu WAF"
+
+msgid "Warning"
+msgstr "Avertissement"
+
+msgid "Warning:"
+msgstr "Avertissement :"
+
+msgid "Wazuh monitoring"
+msgstr "Monitoring Wazuh"
+
+msgid "Website"
+msgstr "Site"
+
+msgid "Website address"
+msgstr "Adresse du site"
+
+msgid "What does PRO add?"
+msgstr "Qu’apporte PRO ?"
+
+msgid "When"
+msgstr "Quand"
+
+msgid "When bots still fill in the registration form."
+msgstr "Quand des robots remplissent encore le formulaire d’inscription."
+
+msgid "When older content still uses http addresses."
+msgstr "Quand d’anciens contenus utilisent encore des adresses http."
+
+msgid "When several people work on the site."
+msgstr "Quand plusieurs personnes travaillent sur le site."
+
+msgid "When the domain is on the browser list, even the first visit is encrypted. The option prepares the domain; you submit it yourself."
+msgstr "Quand le domaine figure sur la liste des navigateurs, même la première visite est chiffrée. L'option prépare le domaine ; c'est à vous de le soumettre."
+
+msgid "When you also have subdomains, for example a shop."
+msgstr "Quand vous avez aussi des sous-domaines, par exemple une boutique."
+
+msgid "When you delete the plugin, its settings stay in WordPress. After you install it again, everything works as before."
+msgstr "Lorsque vous supprimez l'extension, ses réglages restent dans WordPress. Après une nouvelle installation, tout fonctionne comme avant."
+
+msgid "When you want to know where the attempts come from."
+msgstr "Quand vous voulez savoir d’où viennent les tentatives."
+
+msgid "When you want to see whether attacks are growing."
+msgstr "Quand vous voulez voir si les attaques augmentent."
+
+msgid "Whether this PHP version still gets security fixes. Your hosting provider can change the version."
+msgstr "Indique si cette version de PHP reçoit encore des correctifs de sécurité. Votre hébergeur peut changer la version."
+
+msgid "Will be saved:"
+msgstr "Sera enregistré :"
+
+msgid "With this option"
+msgstr "Avec cette option"
+
+msgid "Withdrawn"
+msgstr "Retirée"
+
+msgid "Without this option"
+msgstr "Sans cette option"
+
+msgid "WordPress could not send the message. Save the details to a file."
+msgstr "WordPress n’a pas pu envoyer le message. Enregistrez les données dans un fichier."
+
+msgid "WordPress has interfaces that many sites do not need. Leave on only what you use."
+msgstr "WordPress possède des interfaces dont beaucoup de sites n'ont pas besoin. Ne laissez actives que celles que vous utilisez."
+
+msgid "WordPress has not looked for updates yet."
+msgstr "WordPress n'a pas encore recherché de mises à jour."
+
+msgid "WordPress last looked for updates: %s."
+msgstr "Dernière recherche de mises à jour par WordPress : %s."
+
+msgid "WordPress should look for updates twice a day, but it has not done so for over 3 days. Its scheduled tasks may not be working."
+msgstr "WordPress devrait rechercher des mises à jour deux fois par jour, mais ne l'a pas fait depuis plus de 3 jours. Ses tâches planifiées ne fonctionnent peut-être pas."
+
+msgid "WordPress up to date"
+msgstr "WordPress à jour"
+
+msgid "WordPress.org closed this plugin because of a security problem."
+msgstr "WordPress.org a fermé cette extension en raison d'un problème de sécurité."
+
+msgid "WordPress.org closed this plugin on %s because of a security problem."
+msgstr "WordPress.org a fermé cette extension le %s en raison d'un problème de sécurité."
+
+msgid "WordPress.org closed this plugin on %s."
+msgstr "WordPress.org a fermé cette extension le %s."
+
+msgid "WordPress.org closed this plugin."
+msgstr "WordPress.org a fermé cette extension."
+
+msgid "WordPress.org did not answer every question. The earlier results stay. Try again later."
+msgstr "WordPress.org n'a pas répondu à toutes les demandes. Les résultats précédents sont conservés. Réessayez plus tard."
+
+msgid "WordPress.org has a different plugin under the same folder name: %s. An update would replace yours with it. Rename the folder of your plugin, or ask its author."
+msgstr "WordPress.org propose une autre extension sous le même nom de dossier : %s. Une mise à jour remplacerait la vôtre par celle-ci. Renommez le dossier de votre extension ou contactez son auteur."
+
+msgid "Works with Cloudflare"
+msgstr "Fonctionne avec Cloudflare"
+
+msgid "Worth turning on"
+msgstr "Utile à activer"
+
+msgid "Write the new address down before you leave the dashboard. The old one stops working."
+msgstr "Notez la nouvelle adresse avant de quitter le tableau de bord. L'ancienne cessera de fonctionner."
+
+msgid "Writes an Apache rule where supported. The server must allow .htaccess overrides; verify the response separately."
+msgstr "Écrit une règle Apache lorsque cela est pris en charge. Le serveur doit autoriser les surcharges .htaccess ; vérifiez la réponse séparément."
+
+msgid "XML-RPC blocked"
+msgstr "XML-RPC bloqué"
+
+msgid "You already have in Free"
+msgstr "Déjà inclus dans Free"
+
+msgid "You are not allowed to manage two-factor sign-in for this user."
+msgstr "Vous n'êtes pas autorisé à gérer la connexion en deux étapes de cet utilisateur."
+
+msgid "You are not allowed to perform this action."
+msgstr "Vous n'êtes pas autorisé à effectuer cette action."
+
+msgid "You came to this page through it. Check separately that it also covers wp-login.php."
+msgstr "Vous avez ouvert cette page en passant par Access. Vérifiez séparément qu’il couvre aussi wp-login.php."
+
+msgid "You cannot sign in?"
+msgstr "Vous ne pouvez pas vous connecter ?"
+
+msgid "You choose the roles that must use 2FA and give people time to set it up."
+msgstr "Vous choisissez les rôles qui doivent utiliser la 2FA et laissez le temps de la configurer."
+
+msgid "You do not have the phone with the sign-in codes"
+msgstr "Vous n'avez pas le téléphone avec les codes de connexion"
+
+msgid "You do not remember the login address"
+msgstr "Vous avez oublié l'adresse de connexion"
+
+msgid "You do not remember the password"
+msgstr "Vous avez oublié le mot de passe"
+
+msgid "You have signed in. You can continue your work."
+msgstr "Vous êtes connecté. Vous pouvez poursuivre votre travail."
+
+msgid "You have unsaved changes."
+msgstr "Vous avez des modifications non enregistrées."
+
+msgid "You have unsaved changes. Change the language and discard them?"
+msgstr "Vous avez des modifications non enregistrées. Changer de langue et les abandonner ?"
+
+msgid "You learn about a threat without opening the panel."
+msgstr "Vous êtes informé d'une menace sans ouvrir le panneau."
+
+msgid "You must be logged in to access this endpoint."
+msgstr "Vous devez être connecté pour accéder à ce point de terminaison."
+
+msgid "You need a free Cloudflare account and two keys. Your site does not have to go through Cloudflare. Turnstile sends visitor data to Cloudflare, so add it to your privacy policy."
+msgstr "Il vous faut un compte Cloudflare gratuit et deux clés. Votre site n'a pas besoin de passer par Cloudflare. Turnstile envoie des données de visiteurs à Cloudflare : mentionnez-le donc dans votre politique de confidentialité."
+
+msgid "You see that someone is trying, but not from where."
+msgstr "Vous voyez que quelqu'un essaie, mais pas d'où."
+
+msgid "Your access details"
+msgstr "Vos informations d'accès"
+
+msgid "Your account has no valid e-mail address. Add it in your WordPress profile."
+msgstr "Votre compte n'a pas d'adresse e-mail valide. Ajoutez-la dans votre profil WordPress."
+
+msgid "Your account is now protected by its password only."
+msgstr "Votre compte n'est désormais protégé que par son mot de passe."
+
+msgid "Your account now needs a code at every sign-in."
+msgstr "Votre compte nécessite désormais un code à chaque connexion."
+
+msgid "Your account was locked for 5 minutes. If this was not you, change your password."
+msgstr "Votre compte a été verrouillé pendant 5 minutes. Si ce n'était pas vous, changez votre mot de passe."
+
+msgid "Your backup codes"
+msgstr "Vos codes de secours"
+
+msgid "Your current plan"
+msgstr "Votre offre actuelle"
+
+msgid "Your new sign-in details are on their way to your e-mail address."
+msgstr "Vos nouvelles informations de connexion sont en route vers votre adresse e-mail."
+
+msgid "Your other sessions were ended."
+msgstr "Vos autres sessions ont été terminées."
+
+msgid "Your own account has no two-factor sign-in, so only your password protects these operations. Turn on 2FA for your account."
+msgstr "Votre propre compte n'a pas de connexion en deux étapes : seul votre mot de passe protège ces opérations. Activez la 2FA pour votre compte."
+
+msgid "Your password changed, so every device needs a code again."
+msgstr "Votre mot de passe a changé : chaque appareil nécessite de nouveau un code."
+
+msgid "Your password was not included in this email. Netsensai Shield never sends passwords, tokens, or session data."
+msgstr "Votre mot de passe n'est pas inclus dans cet e-mail. Netsensai Shield n'envoie jamais de mots de passe, de jetons ni de données de session."
+
+msgid "Your role requires two-factor sign-in. Set it up within %d day."
+msgid_plural "Your role requires two-factor sign-in. Set it up within %d days."
+msgstr[0] "Votre rôle exige la connexion en deux étapes. Configurez-la dans un délai de %d jour."
+msgstr[1] "Votre rôle exige la connexion en deux étapes. Configurez-la dans un délai de %d jours."
+
+msgid "Your sign-in code is: %1$s\n\nIt is valid for %2$d minutes and can be used once. If you did not try to sign in, change your password."
+msgstr "Votre code de connexion est : %1$s\n\nIl est valable %2$d minutes et ne peut être utilisé qu'une seule fois. Si vous n'avez pas tenté de vous connecter, changez votre mot de passe."
+
+msgid "Your sign-in details"
+msgstr "Vos informations de connexion"
+
+msgid "Your sign-in details have changed"
+msgstr "Vos informations de connexion ont changé"
+
+msgid "Your sign-in details have changed, but WordPress could not send the message. Save them to a file on the Help tab."
+msgstr "Vos informations de connexion ont changé, mais WordPress n'a pas pu envoyer le message. Enregistrez-les dans un fichier depuis l'onglet Aide."
+
+msgid "Your site"
+msgstr "Votre site"
+
+msgid "Your site shown inside a foreign page"
+msgstr "Votre site affiché dans la page d'un autre site"
+
+msgid "Your store"
+msgstr "Votre boutique"
+
+msgid "[%s] Set up two-factor sign-in"
+msgstr "[%s] Configurez la connexion en deux étapes"
+
+msgid "[%s] Sign-in code"
+msgstr "[%s] Code de connexion"
+
+msgid "[%s] Sign-in codes by e-mail turned off"
+msgstr "[%s] Codes de connexion par e-mail désactivés"
+
+msgid "[%s] Website access details"
+msgstr "[%s] Informations d'accès au site"
+
+msgid "[%s] Your sign-in details have changed"
+msgstr "[%s] Vos informations de connexion ont changé"
+
+msgid "already configured in Shield"
+msgstr "déjà configuré dans Shield"
+
+msgid "attack (example)"
+msgstr "attaque (exemple)"
+
+msgid "authenticator app not enabled in Two-Factor"
+msgstr "application d'authentification non activée dans Two-Factor"
+
+msgid "backup codes"
+msgstr "codes de secours"
+
+msgid "changed"
+msgstr "modifié"
+
+msgid "create new codes soon"
+msgstr "créez bientôt de nouveaux codes"
+
+msgid "database write failed"
+msgstr "échec de l'écriture dans la base de données"
+
+msgid "imported before; a later reset stays in force"
+msgstr "importé précédemment ; une réinitialisation ultérieure reste en vigueur"
+
+msgid "invalid authenticator key"
+msgstr "clé d'application d'authentification invalide"
+
+msgctxt "month abbreviation"
+msgid "Apr"
+msgstr "avr."
+
+msgctxt "month abbreviation"
+msgid "Aug"
+msgstr "août"
+
+msgctxt "month abbreviation"
+msgid "Dec"
+msgstr "déc."
+
+msgctxt "month abbreviation"
+msgid "Feb"
+msgstr "févr."
+
+msgctxt "month abbreviation"
+msgid "Jan"
+msgstr "janv."
+
+msgctxt "month abbreviation"
+msgid "Jul"
+msgstr "juil."
+
+msgctxt "month abbreviation"
+msgid "Jun"
+msgstr "juin"
+
+msgctxt "month abbreviation"
+msgid "Mar"
+msgstr "mars"
+
+msgctxt "month abbreviation"
+msgid "May"
+msgstr "mai"
+
+msgctxt "month abbreviation"
+msgid "Nov"
+msgstr "nov."
+
+msgctxt "month abbreviation"
+msgid "Oct"
+msgstr "oct."
+
+msgctxt "month abbreviation"
+msgid "Sep"
+msgstr "sept."
+
+msgctxt "month name"
+msgid "April"
+msgstr "avril"
+
+msgctxt "month name"
+msgid "August"
+msgstr "août"
+
+msgctxt "month name"
+msgid "December"
+msgstr "décembre"
+
+msgctxt "month name"
+msgid "February"
+msgstr "février"
+
+msgctxt "month name"
+msgid "January"
+msgstr "janvier"
+
+msgctxt "month name"
+msgid "July"
+msgstr "juillet"
+
+msgctxt "month name"
+msgid "June"
+msgstr "juin"
+
+msgctxt "month name"
+msgid "March"
+msgstr "mars"
+
+msgctxt "month name"
+msgid "May"
+msgstr "mai"
+
+msgctxt "month name"
+msgid "November"
+msgstr "novembre"
+
+msgctxt "month name"
+msgid "October"
+msgstr "octobre"
+
+msgctxt "month name"
+msgid "September"
+msgstr "septembre"
+
+msgid "no authenticator app (only email or backup codes) — must set up 2FA in Shield"
+msgstr "aucune application d'authentification (uniquement e-mail ou codes de secours) — la 2FA doit être configurée dans Shield"
+
+msgid "no encryption key configured"
+msgstr "aucune clé de chiffrement configurée"
+
+msgid "not known"
+msgstr "état inconnu"
+
+msgid "off"
+msgstr "désactivé"
+
+msgid "on"
+msgstr "activé"
+
+msgid "temporarily locked"
+msgstr "temporairement verrouillé"
+
+msgid "turned off"
+msgstr "désactivée"
+
+msgid "user no longer exists"
+msgstr "l'utilisateur n'existe plus"
+
+msgid "visitors"
+msgstr "visiteurs"
+
+msgctxt "weekday abbreviation"
+msgid "Fri"
+msgstr "ven."
+
+msgctxt "weekday abbreviation"
+msgid "Mon"
+msgstr "lun."
+
+msgctxt "weekday abbreviation"
+msgid "Sat"
+msgstr "sam."
+
+msgctxt "weekday abbreviation"
+msgid "Sun"
+msgstr "dim."
+
+msgctxt "weekday abbreviation"
+msgid "Thu"
+msgstr "jeu."
+
+msgctxt "weekday abbreviation"
+msgid "Tue"
+msgstr "mar."
+
+msgctxt "weekday abbreviation"
+msgid "Wed"
+msgstr "mer."
+
+msgctxt "weekday name"
+msgid "Friday"
+msgstr "vendredi"
+
+msgctxt "weekday name"
+msgid "Monday"
+msgstr "lundi"
+
+msgctxt "weekday name"
+msgid "Saturday"
+msgstr "samedi"
+
+msgctxt "weekday name"
+msgid "Sunday"
+msgstr "dimanche"
+
+msgctxt "weekday name"
+msgid "Thursday"
+msgstr "jeudi"
+
+msgctxt "weekday name"
+msgid "Tuesday"
+msgstr "mardi"
+
+msgctxt "weekday name"
+msgid "Wednesday"
+msgstr "mercredi"
